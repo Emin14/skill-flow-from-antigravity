@@ -10,6 +10,7 @@ import {
   buildDayWordInfo,
   summarizeDay,
 } from '@/entities/english';
+import { isFreshRetryStatus } from '@/entities/english/lib/reviewPresentation';
 import { subDays } from 'date-fns';
 
 export const dynamic = 'force-dynamic';
@@ -211,7 +212,9 @@ export async function GET(req: Request) {
             errorCount: p.errorCount,
             lastReviewedAt: p.lastReviewedAt ? new Date(p.lastReviewedAt).toISOString() : null,
           },
-          isNew: false,
+          // A forgotten word is due as a retry, but it should be shown like a
+          // new word: reveal the translation immediately instead of active recall.
+          isNew: isFreshRetryStatus(p.status),
         };
       })
       .filter(Boolean) as SessionWordCard[];
