@@ -524,6 +524,13 @@ export const EnglishPage: React.FC = () => {
         word={selectedWordForModal}
         isOpen={Boolean(selectedWordForModal)}
         onClose={() => setSelectedWordForModal(null)}
+        onReset={() => {
+          setSelectedWordForModal((current) =>
+            current ? { ...current, status: 'NEW', repetitions: 0 } : current
+          );
+          fetchSession();
+          searchDictionary(searchQuery, selectedLevel, selectedStatus, 1, selectedSort);
+        }}
         accent={settings.accent}
       />
     </div>

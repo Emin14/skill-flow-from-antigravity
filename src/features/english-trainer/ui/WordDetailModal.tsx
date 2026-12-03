@@ -15,6 +15,7 @@ import {
   ChevronLeft,
   ChevronRight,
   Layers,
+  RotateCcw,
 } from 'lucide-react';
 import styles from './WordDetailModal.module.css';
 
@@ -22,6 +23,7 @@ interface WordDetailModalProps {
   word: OxfordWord | null;
   isOpen: boolean;
   onClose: () => void;
+  onReset?: () => void;
   accent?: 'us' | 'uk';
 }
 
@@ -45,12 +47,14 @@ export const WordDetailModal: React.FC<WordDetailModalProps> = ({
   word,
   isOpen,
   onClose,
+  onReset,
   accent = 'us',
 }) => {
   const [meaningIndex, setMeaningIndex] = useState(0);
   const [showAllMeanings, setShowAllMeanings] = useState(false);
   const [historyLogs, setHistoryLogs] = useState<EnglishWordReviewLogItem[]>([]);
   const [progress, setProgress] = useState<EnglishWordProgressItem | null>(null);
+  const [isResetting, setIsResetting] = useState(false);
 
   const activePillRef = useRef<HTMLButtonElement | null>(null);
   const scrollContainerRef = useRef<HTMLDivElement | null>(null);
@@ -105,6 +109,32 @@ export const WordDetailModal: React.FC<WordDetailModalProps> = ({
       }
     } catch (err) {
       console.warn('Failed to load word history:', err);
+    }
+  };
+
+  const resetWord = async () => {
+    if (!word || isResetting) return;
+    const confirmed = window.confirm(
+      `Сбросить «${word.word}» полностью? Слово станет новым, а история повторений будет удалена.`
+    );
+    if (!confirmed) return;
+
+    setIsResetting(true);
+    try {
+      const res = await fetch('/api/english/reset-word', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ wordId: word.id }),
+      });
+      if (!res.ok) throw new Error('Failed to reset word');
+      setProgress(null);
+      setHistoryLogs([]);
+      onReset?.();
+    } catch (error) {
+      console.error('Failed to reset English word:', error);
+      window.alert('Не удалось сбросить слово. Попробуйте ещё раз.');
+    } finally {
+      setIsResetting(false);
     }
   };
 
@@ -466,6 +496,32 @@ export const WordDetailModal: React.FC<WordDetailModalProps> = ({
               })}
             </div>
           </div>
+
+          <button
+            type="button"
+            onClick={resetWord}
+            disabled={isResetting}
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              gap: '6px',
+              marginTop: '10px',
+              padding: '7px 10px',
+              borderRadius: '8px',
+              border: '1px solid rgba(239, 68, 68, 0.35)',
+              background: 'rgba(239, 68, 68, 0.08)',
+              color: '#dc2626',
+              cursor: isResetting ? 'wait' : 'pointer',
+              fontSize: '12px',
+              fontWeight: 600,
+              opacity: isResetting ? 0.65 : 1,
+            }}
+            title="Удалить весь прогресс и историю этого слова"
+          >
+            <RotateCcw size={13} />
+            <span>{isResetting ? 'Сбрасываем…' : 'Сбросить полностью'}</span>
+          </button>
 
           {/* Footer bottom: Recent ratings pill log */}
           {historyLogs.length > 0 && (
