@@ -1,10 +1,12 @@
 import { NextResponse } from 'next/server';
 import { prisma } from '@/shared/lib/prisma';
-import { getOxfordDictionary, SessionWordCard } from '@/entities/english';
+import { CEFRLevel, getOxfordDictionary, SessionWordCard } from '@/entities/english';
 import { getTodayStr, formatLocalDateStr } from '@/shared/lib/dateUtils';
 import { subDays } from 'date-fns';
 
 export const dynamic = 'force-dynamic';
+
+const CEFR_ORDER: readonly CEFRLevel[] = ['A1', 'A2', 'B1', 'B2', 'C1'];
 
 export async function GET(request: Request) {
   try {
@@ -28,6 +30,19 @@ export async function GET(request: Request) {
     const learnedIds = new Set(
       progressList.filter((p) => p.status !== 'NEW').map((p) => p.wordId)
     );
+
+    // Same level scope as the daily-norm session route: extra words come only
+    // from the user's active CEFR levels, with the same tolerant fallback.
+    let activeLevels: CEFRLevel[] = ['A1', 'A2', 'B1', 'B2', 'C1'];
+    try {
+      const settings = await prisma.englishSettings.findUnique({ where: { id: 'default' } });
+      const parsed = settings
+        ? JSON.parse(settings.activeLevels || '["A1","A2","B1","B2","C1"]')
+        : null;
+      if (Array.isArray(parsed) && parsed.length > 0) activeLevels = parsed;
+    } catch (e) {
+      console.warn('Prisma EnglishSettings fallback to all levels:', e);
+    }
 
     // Words rated «Не помню» today have no usable progress and are parked until
     // tomorrow, so an extra-word request cannot hand them out again immediately.
@@ -62,7 +77,19 @@ export async function GET(request: Request) {
       ? unlearned
       : dictionary.filter((w) => !resetTodayIds.has(w.id));
 
-    const selected = pool.slice(0, count);
+    // Extras follow the daily-norm ordering (session/route.ts): CEFR levels
+    // A1 -> C1, within a level ascending frequencyRank — not the alphabetical
+    // order of the dictionary file, so a rare word no longer leads a «+5» batch.
+    const inActiveLevels = pool.filter((w) => activeLevels.includes(w.cefrLevel));
+    const orderedPool = (inActiveLevels.length > 0 ? inActiveLevels : pool)
+      .sort((a, b) => {
+        const levelDiff = CEFR_ORDER.indexOf(a.cefrLevel) - CEFR_ORDER.indexOf(b.cefrLevel);
+        return levelDiff !== 0
+          ? levelDiff
+          : (a.frequencyRank || 9999) - (b.frequencyRank || 9999);
+      });
+
+    const selected = orderedPool.slice(0, count);
 
     const sessionCards: SessionWordCard[] = selected.map((w) => ({
       ...w,
