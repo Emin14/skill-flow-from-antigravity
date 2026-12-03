@@ -1,0 +1,230 @@
+{
+  "scope": "focused_unresolved_recheck_parent_apply",
+  "applied_count": 7,
+  "changes": [
+    {
+      "word": "organization",
+      "path": "meanings[5].partOfSpeech",
+      "before": "noun",
+      "after": "adjective",
+      "reason": "Restore source attr. POS organizational.",
+      "source_evidence": "Muller organization: attr. организационный.",
+      "confidence": "high"
+    },
+    {
+      "word": "Sunday",
+      "path": "meanings[1].partOfSpeech",
+      "before": "noun",
+      "after": "adjective",
+      "reason": "Restore source attr. POS Sunday.",
+      "source_evidence": "Muller Sunday: attr. воскресный.",
+      "confidence": "high"
+    },
+    {
+      "word": "closed",
+      "path": "meanings[0]",
+      "before": {
+        "partOfSpeech": "adjective",
+        "translation": "запертый, закрытый",
+        "examples": [
+          {
+            "en": "closed sea",
+            "ru": "внутреннее море (все берега которого принадлежат одному государству)"
+          },
+          {
+            "en": "closed work",
+            "ru": "подземные работы"
+          },
+          {
+            "en": "closed shop",
+            "ru": "предприятие, принимающее на работу только членов профсоюза (на основании договора с профсоюзом)"
+          },
+          {
+            "en": "closed economy",
+            "ru": "автаркическая экономия, автаркия"
+          },
+          {
+            "en": "closed season",
+            "ru": "время, когда запрещена охота"
+          }
+        ],
+        "register": [
+          "американский английский",
+          "горное дело"
+        ],
+        "id": 1,
+        "primary": true
+      },
+      "after": {
+        "partOfSpeech": "adjective",
+        "translation": "запертый, закрытый",
+        "examples": [
+          {
+            "en": "closed sea",
+            "ru": "внутреннее море (все берега которого принадлежат одному государству)"
+          },
+          {
+            "en": "closed work",
+            "ru": "подземные работы",
+            "register": [
+              "горное дело"
+            ]
+          },
+          {
+            "en": "closed shop",
+            "ru": "предприятие, принимающее на работу только членов профсоюза (на основании договора с профсоюзом)",
+            "register": [
+              "американский английский"
+            ]
+          },
+          {
+            "en": "closed economy",
+            "ru": "автаркическая экономия, автаркия"
+          },
+          {
+            "en": "closed season",
+            "ru": "время, когда запрещена охота"
+          }
+        ],
+        "register": [],
+        "id": 1,
+        "primary": true
+      },
+      "reason": "Scope source registers to exact constructions.",
+      "source_evidence": "Muller closed: closed work=горн.; closed shop=амер.",
+      "confidence": "high"
+    },
+    {
+      "word": "library",
+      "path": "meanings[1].examples",
+      "before": [
+        {
+          "en": "library reader",
+          "ru": "читатель библиотеки; аппарат для чтения микрофильмов"
+        },
+        {
+          "en": "library stock",
+          "ru": "библиотечный фонд"
+        }
+      ],
+      "after": [
+        {
+          "en": "library reader",
+          "ru": "читатель библиотеки"
+        },
+        {
+          "en": "library reader",
+          "ru": "аппарат для чтения микрофильмов"
+        },
+        {
+          "en": "library stock",
+          "ru": "библиотечный фонд"
+        }
+      ],
+      "reason": "Split glued source subentry.",
+      "source_evidence": "Muller library reader a/b; library stock.",
+      "confidence": "high"
+    },
+    {
+      "word": "screen",
+      "path": "meanings[*].id",
+      "before": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18
+      ],
+      "after": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "reason": "Repair non-sequential meaning IDs.",
+      "source_evidence": "Live canonical record had missing id 14.",
+      "confidence": "high"
+    },
+    {
+      "word": "trial",
+      "path": "meanings[0].examples",
+      "before": [
+        {
+          "en": "to bring to (or to put on) trial",
+          "ru": "привлекать к суду"
+        }
+      ],
+      "after": [
+        {
+          "en": "to bring to (or to put on) trial",
+          "ru": "привлекать к суду"
+        },
+        {
+          "en": "to give a fair trial",
+          "ru": "судить по закону, справедливо"
+        },
+        {
+          "en": "to be on one's trial, to stand (or to undergo) trial",
+          "ru": "быть под судом"
+        }
+      ],
+      "reason": "Move legal trial constructions into legal noun sense.",
+      "source_evidence": "Muller trial sense 1.",
+      "confidence": "high"
+    },
+    {
+      "word": "trial",
+      "path": "meanings[1].examples",
+      "before": [
+        {
+          "en": "to give a fair trial",
+          "ru": "судить по закону, справедливо"
+        },
+        {
+          "en": "to be on one's trial, to stand (or to undergo) trial",
+          "ru": "быть под судом"
+        }
+      ],
+      "after": [],
+      "reason": "Remove legal constructions from non-legal trial sense.",
+      "source_evidence": "Muller trial article places them under sense 1.",
+      "confidence": "high"
+    }
+  ],
+  "rejected": [
+    {
+      "word": "luck",
+      "reason": "The two devil’s own luck entries have different Russian translations; not an exact duplicate, so no deletion was applied without source wording."
+    }
+  ],
+  "deferred": [
+    "fan/fighting/latest/secret/senior/spring/wear; luck/marriage/necessary/rich/otherwise/primary/carry/northern/speech; screen broader structure; ice/speed/contact/cross/literally; project-wide pl-to-British policy."
+  ],
+  "before_sha256": "5532c6c8ac860d295cbf9a504414e88c55417bd45efd69bd9d318161e2fa225d",
+  "after_sha256": "9fb62a56be45e169a7b414c48956ab92311d3dcebad02b353d8d61b49375d21a"
+}

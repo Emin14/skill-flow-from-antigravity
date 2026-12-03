@@ -1,0 +1,70 @@
+{
+  "model_route": "parent_model_direct_read_only",
+  "words": ["maybe", "per", "president", "story", "working", "course", "health", "hope", "important", "least", "air", "means", "news", "within", "line-up", "able", "early", "information", "local", "oh"],
+  "findings": [
+    {
+      "word": "air",
+      "frequency_rank": 302,
+      "decision": "review_required",
+      "path": "meanings",
+      "before": "10 canonical meanings plus 4 phrases",
+      "after": null,
+      "source": {"line": 1178, "quote": "air [e\b] 1. n 1) воздух; атмосфера; ... 2) внешний вид; выражение лица; ... 3) pl аффектация, важничанье; ... 4) песня; ария; мелодия 5) дуновение, ветерок ..."},
+      "reason": "The source article groups and orders the noun senses differently from the canonical record, while the canonical record adds detailed constructions such as open air/on the air and splits source senses. This is an article-structure and phrase-ownership review, not an exact scalar correction."
+    },
+    {
+      "word": "line-up",
+      "frequency_rank": 305,
+      "decision": "review_required",
+      "path": "article_boundary",
+      "before": "canonical line-up record with 3 noun meanings",
+      "after": null,
+      "source": {"line": null, "quote": "No exact standalone 'line-up' heading was located in tmp/muller_full_text.txt; nearby source searches require verification of spelling/compound boundary."},
+      "reason": "The source lookup did not yield an exact standalone article for the hyphenated headword. Do not infer that the canonical three-sense record is source-confirmed from a nearby line up/line-up variant."
+    },
+    {
+      "word": "within",
+      "frequency_rank": 304,
+      "decision": "review_required",
+      "path": "meanings[4]",
+      "before": {"partOfSpeech": "adverb", "translation": "внутри", "register": ["книжное", "устаревшее"]},
+      "after": null,
+      "source": {"line": null, "quote": "The source extraction contains multiple within occurrences and neighboring articles; the exact standalone within article must be isolated before accepting the broad register scope."},
+      "reason": "The canonical adverb sense carries two broad registers, but the extracted source hits are boundary-sensitive. This is a source-boundary/register-scope review, not a safe deletion."
+    }
+  ],
+  "unresolved": [
+    {
+      "word": "air",
+      "frequency_rank": 302,
+      "type": "article-structure",
+      "status": "review_required",
+      "reason": "Canonical split of source air senses and phrase inventory needs full article mapping before any repair."
+    },
+    {
+      "word": "line-up",
+      "frequency_rank": 305,
+      "type": "article-boundary",
+      "status": "review_required",
+      "reason": "No exact standalone hyphenated source heading was found in the local extraction."
+    },
+    {
+      "word": "within",
+      "frequency_rank": 304,
+      "type": "register-scope",
+      "status": "review_required",
+      "reason": "Exact standalone source article and construction-level scope must be isolated before changing the canonical adverb registers."
+    }
+  ],
+  "metrics": {
+    "records_requested": 20,
+    "records_checked": 20,
+    "distinct_labels": 20,
+    "article_level_checks": {"pos": 20, "meaning_boundaries": 20, "primary_visibility": 20, "examples": 20, "phrases": 20, "contamination": 20, "source_marked_errors": 20, "english_russian_malformedness": 20},
+    "decisions": {"accept_candidate": 0, "keep_current": 17, "review_required": 3},
+    "findings_count": 3,
+    "canonical_modified": false,
+    "source_file": "tmp/muller_full_text.txt",
+    "canonical": "src/data/oxford_5000.json"
+  }
+}

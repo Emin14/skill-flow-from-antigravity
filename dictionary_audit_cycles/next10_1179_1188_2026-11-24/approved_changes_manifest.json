@@ -1,0 +1,77 @@
+{
+  "scope": "frequency_rank_1179_1188",
+  "model_route": "deepseek/deepseek-v4.1-flash-1017",
+  "source": "tmp/muller_full_text.txt",
+  "changes": [
+    {
+      "word": "arms",
+      "path": "meanings[0].examples[2].ru",
+      "before": "готовый к борьбе, сопротивлению",
+      "after": "готовый к борьбе, сопротивлению; охваченный восстанием",
+      "reason": "Restore the second source-confirmed gloss of up in arms.",
+      "source_line": 7480
+    },
+    {
+      "word": "estate",
+      "path": "meanings[5].translation",
+      "before": "агент по продаже домов, земельных участков и имений",
+      "after": "в роли определения (attr.)",
+      "reason": "Restore the attributive sense boundary; the previous value was a sub-gloss of estate agent.",
+      "source_line": 61082
+    },
+    {
+      "word": "estate",
+      "path": "meanings[5].examples[0].ru",
+      "before": "управляющий имением",
+      "after": "управляющий имением; агент по продаже домов, земельных участков и имений",
+      "reason": "Restore both source-confirmed sub-glosses of estate agent.",
+      "source_line": 61082
+    },
+    {
+      "word": "faith",
+      "path": "meanings[2].translation",
+      "before": "честность; верность, лояльность; добросовестно",
+      "after": "честность; верность, лояльность",
+      "reason": "Move the stranded phrase gloss to the in good faith example.",
+      "source_line": 65019
+    },
+    {
+      "word": "faith",
+      "path": "meanings[2].examples[0].ru",
+      "before": "честно",
+      "after": "честно; добросовестно",
+      "reason": "Restore the complete source translation of in good faith.",
+      "source_line": 65019
+    },
+    {
+      "word": "feature",
+      "path": "meanings[3].translation",
+      "before": "сенсационный материал (о статье, сообщении по или телевидению)",
+      "after": "сенсационный материал (о статье, сообщении по радио или телевидению)",
+      "reason": "Restore the missing word радио in the Russian gloss.",
+      "source_line": 66238
+    },
+    {
+      "word": "feature",
+      "path": "meanings[1].register",
+      "before": ["британское"],
+      "after": [],
+      "reason": "Remove unsupported British register; the source marks ordinary plural usage only.",
+      "source_line": 66237
+    },
+    {
+      "word": "feature",
+      "path": "meanings[3].register",
+      "before": ["радио"],
+      "after": [],
+      "reason": "Remove a register fabricated from the word радио inside the translation.",
+      "source_line": 66238
+    }
+  ],
+  "rejected": [],
+  "unresolved": [
+    {"word":"arms","issue":"Overlap with arm plus unique idioms; structural representation unresolved."},
+    {"word":"estate","issue":"Primary flags require project-level visibility policy."},
+    {"word":"failed","issue":"No standalone Muller article; current entry left unchanged."}
+  ]
+}

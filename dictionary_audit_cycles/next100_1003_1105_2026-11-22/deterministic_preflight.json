@@ -1,0 +1,5351 @@
+{
+ "scope": {
+  "frequency_min": 1003,
+  "frequency_max": 1105,
+  "actual_count": 100,
+  "batch_count": 5,
+  "canonical_sha256": "1664c4f89f73ac148eb97d983a6e2ee58c02adf1410ceeaa1f59182d973314ec",
+  "dataset_indices": [
+   2713,
+   2922,
+   3783,
+   4062,
+   4383,
+   4529,
+   4572,
+   4969,
+   764,
+   1118,
+   1289,
+   1321,
+   1361,
+   1402,
+   1947,
+   1976,
+   2034,
+   2663,
+   2985,
+   3119,
+   3278,
+   3451,
+   4049,
+   4635,
+   308,
+   397,
+   623,
+   637,
+   1066,
+   1454,
+   1671,
+   1916,
+   2129,
+   2685,
+   3279,
+   3593,
+   4193,
+   4915,
+   4947,
+   103,
+   128,
+   354,
+   491,
+   559,
+   677,
+   816,
+   1576,
+   1604,
+   2150,
+   2479,
+   1642,
+   2908,
+   3096,
+   3411,
+   3523,
+   3749,
+   3998,
+   4016,
+   4423,
+   4489,
+   121,
+   352,
+   602,
+   663,
+   777,
+   1406,
+   1442,
+   1567,
+   1645,
+   1840,
+   2057,
+   2718,
+   2743,
+   2827,
+   2954,
+   3312,
+   3318,
+   3865,
+   4228,
+   4495,
+   4626,
+   4645,
+   4850,
+   63,
+   228,
+   241,
+   782,
+   857,
+   889,
+   1357,
+   1602,
+   1817,
+   1888,
+   2098,
+   2400,
+   2577,
+   2626,
+   2627,
+   2888,
+   3535
+  ],
+  "words": [
+   "marriage",
+   "necessary",
+   "rich",
+   "skin",
+   "sweet",
+   "thus",
+   "touch",
+   "yesterday",
+   "closed",
+   "damage",
+   "directly",
+   "disease",
+   "doctor",
+   "driving",
+   "gay",
+   "glad",
+   "grow",
+   "machine",
+   "notice",
+   "overall",
+   "planning",
+   "professor",
+   "sit",
+   "trip",
+   "associated",
+   "basic",
+   "captain",
+   "carry",
+   "crime",
+   "effective",
+   "explain",
+   "fully",
+   "highly",
+   "male",
+   "plant",
+   "reality",
+   "spot",
+   "winter",
+   "worse",
+   "advice",
+   "agreement",
+   "award",
+   "block",
+   "broken",
+   "challenge",
+   "comment",
+   "equipment",
+   "eventually",
+   "holy",
+   "killing",
+   "excuse",
+   "nation",
+   "otherwise",
+   "primary",
+   "purpose",
+   "responsible",
+   "shop",
+   "sick",
+   "teacher",
+   "theory",
+   "agency",
+   "avoid",
+   "camera",
+   "cell",
+   "coast",
+   "drug",
+   "economy",
+   "environment",
+   "executive",
+   "foot",
+   "hall",
+   "mass",
+   "meaning",
+   "mission",
+   "nine",
+   "politics",
+   "pop",
+   "Saturday",
+   "status",
+   "therefore",
+   "trial",
+   "truly",
+   "weather",
+   "activity",
+   "app",
+   "application",
+   "coffee",
+   "complex",
+   "condition",
+   "division",
+   "evening",
+   "flight",
+   "freedom",
+   "heat",
+   "interview",
+   "library",
+   "located",
+   "location",
+   "murder",
+   "queen"
+  ]
+ },
+ "flags": [
+  {
+   "word": "marriage",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "word": "marriage",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "свадьба"
+  },
+  {
+   "word": "marriage",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "тесное единение, тесный союз"
+  },
+  {
+   "word": "marriage",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "реакт. стыковка ступеней ракеты; соединение"
+  },
+  {
+   "word": "marriage",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "марьяж"
+  },
+  {
+   "word": "necessary",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "word": "necessary",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "необходимый, нужный"
+  },
+  {
+   "word": "necessary",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "неизбежный"
+  },
+  {
+   "word": "necessary",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "вынужденный, недобровольный"
+  },
+  {
+   "word": "necessary",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "деньги"
+  },
+  {
+   "word": "rich",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    4,
+    10
+   ]
+  },
+  {
+   "word": "rich",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "богатый (in — чем-либо)"
+  },
+  {
+   "word": "rich",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "мягкий, низкий, глубокий (о тоне)"
+  },
+  {
+   "word": "rich",
+   "path": "meanings[5]",
+   "kind": "empty_examples",
+   "value": "густой, интенсивный, яркий (о цвете)"
+  },
+  {
+   "word": "rich",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "пряный; сильный (о запахе)"
+  },
+  {
+   "word": "rich",
+   "path": "meanings[7]",
+   "kind": "empty_examples",
+   "value": "сочный (о фруктах)"
+  },
+  {
+   "word": "rich",
+   "path": "meanings[9]",
+   "kind": "empty_examples",
+   "value": "при мн. ч.: богачи, богатые"
+  },
+  {
+   "word": "skin",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    7,
+    8
+   ]
+  },
+  {
+   "word": "skin",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "выделанная шкура (животного)"
+  },
+  {
+   "word": "skin",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "наружный слой, оболочка; плёнка"
+  },
+  {
+   "word": "skin",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "мех (для вина)"
+  },
+  {
+   "word": "skin",
+   "path": "meanings[5]",
+   "kind": "empty_examples",
+   "value": "обшивка (судна и т. п.)"
+  },
+  {
+   "word": "skin",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "ссадить, содрать кожу"
+  },
+  {
+   "word": "skin",
+   "path": "meanings[7]",
+   "kind": "empty_examples",
+   "value": "сдирать кожу, шкуру; снимать кожуру"
+  },
+  {
+   "word": "skin",
+   "path": "meanings[8]",
+   "kind": "empty_examples",
+   "value": "покрывать(ся) кожей (обыкн. skin over); зарубцеваться (обыкн. skin over)"
+  },
+  {
+   "word": "skin",
+   "path": "meanings[9]",
+   "kind": "empty_examples",
+   "value": "обобрать дочиста"
+  },
+  {
+   "word": "skin",
+   "path": "phrases[0]",
+   "kind": "phrase_empty_examples",
+   "value": "to jump out of one's skin"
+  },
+  {
+   "word": "skin",
+   "path": "phrases[1]",
+   "kind": "phrase_empty_examples",
+   "value": "to change one's skin"
+  },
+  {
+   "word": "skin",
+   "path": "phrases[2]",
+   "kind": "phrase_empty_examples",
+   "value": "to skin a flint"
+  },
+  {
+   "word": "skin",
+   "path": "phrases[3]",
+   "kind": "phrase_empty_examples",
+   "value": "to keep one's eyes skinned"
+  },
+  {
+   "word": "skin",
+   "path": "meanings[8].translation",
+   "kind": "mixed_latin_in_ru",
+   "value": "покрывать(ся) кожей (обыкн. skin over); зарубцеваться (обыкн. skin over)"
+  },
+  {
+   "word": "sweet",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    9,
+    10
+   ]
+  },
+  {
+   "word": "sweet",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "сладкий"
+  },
+  {
+   "word": "sweet",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "душистый"
+  },
+  {
+   "word": "sweet",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "мелодичный, благозвучный"
+  },
+  {
+   "word": "sweet",
+   "path": "meanings[7]",
+   "kind": "empty_examples",
+   "value": "плодородный (о почве)"
+  },
+  {
+   "word": "sweet",
+   "path": "meanings[8]",
+   "kind": "empty_examples",
+   "value": "леденец; конфета"
+  },
+  {
+   "word": "sweet",
+   "path": "meanings[9]",
+   "kind": "empty_examples",
+   "value": "сладкое (как блюдо)"
+  },
+  {
+   "word": "sweet",
+   "path": "meanings[10]",
+   "kind": "empty_examples",
+   "value": "сладость, сладкий вкус"
+  },
+  {
+   "word": "sweet",
+   "path": "meanings[12]",
+   "kind": "empty_examples",
+   "value": "при мн. ч.: ароматы"
+  },
+  {
+   "word": "sweet",
+   "path": "meanings[13]",
+   "kind": "empty_examples",
+   "value": "(обыкн. в обращении) дорогой, дорогая; милый, милая; любимый, любимая"
+  },
+  {
+   "word": "sweet",
+   "path": "phrases[0]",
+   "kind": "phrase_empty_examples",
+   "value": "at one's own sweet will"
+  },
+  {
+   "word": "sweet",
+   "path": "phrases[1]",
+   "kind": "phrase_empty_examples",
+   "value": "she's sweet"
+  },
+  {
+   "word": "thus",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2
+   ]
+  },
+  {
+   "word": "thus",
+   "path": "meanings[0].translation",
+   "kind": "mixed_latin_in_ru",
+   "value": "так, таким образом; поэтому (тж. thus and so)"
+  },
+  {
+   "word": "touch",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    5,
+    15,
+    16
+   ]
+  },
+  {
+   "word": "touch",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "манера, приёмы (художника и т. п.)"
+  },
+  {
+   "word": "touch",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "соприкосновение, общение"
+  },
+  {
+   "word": "touch",
+   "path": "meanings[9]",
+   "kind": "empty_examples",
+   "value": "вымогательство; получение денег обманным путём; жертва обмана"
+  },
+  {
+   "word": "touch",
+   "path": "meanings[11]",
+   "kind": "empty_examples",
+   "value": "салки (детская игра; тж. touch and run)"
+  },
+  {
+   "word": "touch",
+   "path": "meanings[12]",
+   "kind": "empty_examples",
+   "value": "туше"
+  },
+  {
+   "word": "touch",
+   "path": "meanings[15]",
+   "kind": "empty_examples",
+   "value": "трогать, волновать, задевать за живое"
+  },
+  {
+   "word": "touch",
+   "path": "meanings[16]",
+   "kind": "empty_examples",
+   "value": "слегка касаться, задевать"
+  },
+  {
+   "word": "touch",
+   "path": "meanings[19]",
+   "kind": "empty_examples",
+   "value": "касаться, слегка затрагивать (тему, вопрос)"
+  },
+  {
+   "word": "touch",
+   "path": "meanings[25]",
+   "kind": "empty_examples",
+   "value": "извлекать звук (на музыкальном инструменте), дотрагиваться до струн, клавиш"
+  },
+  {
+   "word": "touch",
+   "path": "meanings[27]",
+   "kind": "empty_examples",
+   "value": "получать (жалованье); he touches £6 a week он получает 6 фунтов в неделю"
+  },
+  {
+   "word": "touch",
+   "path": "phrases[0]",
+   "kind": "phrase_empty_examples",
+   "value": "touch down"
+  },
+  {
+   "word": "touch",
+   "path": "phrases[1]",
+   "kind": "phrase_empty_examples",
+   "value": "touch off"
+  },
+  {
+   "word": "touch",
+   "path": "phrases[2]",
+   "kind": "phrase_empty_examples",
+   "value": "touch on"
+  },
+  {
+   "word": "touch",
+   "path": "phrases[3]",
+   "kind": "phrase_empty_examples",
+   "value": "touch up"
+  },
+  {
+   "word": "touch",
+   "path": "phrases[4]",
+   "kind": "phrase_empty_examples",
+   "value": "to touch shore"
+  },
+  {
+   "word": "touch",
+   "path": "phrases[5]",
+   "kind": "phrase_empty_examples",
+   "value": "to touch the spot"
+  },
+  {
+   "word": "touch",
+   "path": "phrases[6]",
+   "kind": "phrase_empty_examples",
+   "value": "he touches six feet"
+  },
+  {
+   "word": "touch",
+   "path": "phrases[7]",
+   "kind": "phrase_empty_examples",
+   "value": "to touch wood"
+  },
+  {
+   "word": "touch",
+   "path": "phrases[8]",
+   "kind": "phrase_empty_examples",
+   "value": "touch at"
+  },
+  {
+   "word": "touch",
+   "path": "phrases[9]",
+   "kind": "phrase_empty_examples",
+   "value": "touch for"
+  },
+  {
+   "word": "touch",
+   "path": "meanings[11].translation",
+   "kind": "mixed_latin_in_ru",
+   "value": "салки (детская игра; тж. touch and run)"
+  },
+  {
+   "word": "touch",
+   "path": "meanings[27].translation",
+   "kind": "mixed_latin_in_ru",
+   "value": "получать (жалованье); he touches £6 a week он получает 6 фунтов в неделю"
+  },
+  {
+   "word": "touch",
+   "path": "meanings[28].examples[2].ru",
+   "kind": "latin_only_ru",
+   "value": "= touch on"
+  },
+  {
+   "word": "yesterday",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "word": "yesterday",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "совсем недавно"
+  },
+  {
+   "word": "closed",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "word": "closed",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "законченный"
+  },
+  {
+   "word": "closed",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "под током"
+  },
+  {
+   "word": "damage",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "word": "damage",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "вред; повреждение; убыток; ущерб"
+  },
+  {
+   "word": "damage",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "повреждать, портить; наносить ущерб, убыток"
+  },
+  {
+   "word": "damage",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "позорить, дискредитировать"
+  },
+  {
+   "word": "damage",
+   "path": "meanings[5]",
+   "kind": "empty_examples",
+   "value": "ушибить, повредить (о частях тела)"
+  },
+  {
+   "word": "directly",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "word": "directly",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "немедленно; тотчас; вскоре"
+  },
+  {
+   "word": "directly",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "непосредственно"
+  },
+  {
+   "word": "directly",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "точно, полностью"
+  },
+  {
+   "word": "directly",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "прямо"
+  },
+  {
+   "word": "directly",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "как только"
+  },
+  {
+   "word": "disease",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "болезнь"
+  },
+  {
+   "word": "doctor",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "word": "doctor",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "врач, доктор"
+  },
+  {
+   "word": "doctor",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "дантист; ветеринарный врач"
+  },
+  {
+   "word": "doctor",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "доктор (учёная степень)"
+  },
+  {
+   "word": "doctor",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "мастер по ремонту"
+  },
+  {
+   "word": "doctor",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "вспомогательный механизм"
+  },
+  {
+   "word": "doctor",
+   "path": "meanings[5]",
+   "kind": "empty_examples",
+   "value": "судовой повар"
+  },
+  {
+   "word": "doctor",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "искусственная муха (употр. для ужения)"
+  },
+  {
+   "word": "doctor",
+   "path": "meanings[8]",
+   "kind": "empty_examples",
+   "value": "ремонтировать, чинить на скорую руку"
+  },
+  {
+   "word": "doctor",
+   "path": "meanings[9]",
+   "kind": "empty_examples",
+   "value": "подделывать (документы)"
+  },
+  {
+   "word": "doctor",
+   "path": "meanings[10]",
+   "kind": "empty_examples",
+   "value": "фальсифицировать (пищу, вино)"
+  },
+  {
+   "word": "doctor",
+   "path": "meanings[11]",
+   "kind": "empty_examples",
+   "value": "присуждать степень доктора"
+  },
+  {
+   "word": "driving",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    6,
+    7
+   ]
+  },
+  {
+   "word": "driving",
+   "path": "meanings",
+   "kind": "primary_not_first",
+   "value": [
+    6,
+    7
+   ]
+  },
+  {
+   "word": "driving",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "катание; езда"
+  },
+  {
+   "word": "driving",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "вождение автомобиля"
+  },
+  {
+   "word": "driving",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "передача, привод"
+  },
+  {
+   "word": "driving",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "проходка штрека"
+  },
+  {
+   "word": "driving",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "дрейф"
+  },
+  {
+   "word": "driving",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "движущий, приводящий в движение"
+  },
+  {
+   "word": "driving",
+   "path": "meanings[7]",
+   "kind": "empty_examples",
+   "value": "приводной"
+  },
+  {
+   "word": "gay",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "word": "gay",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "весёлый; радостный"
+  },
+  {
+   "word": "gay",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "яркий, пёстрый; нарядный; блестящий"
+  },
+  {
+   "word": "gay",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "гомосексуальный"
+  },
+  {
+   "word": "gay",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "гей, гомосексуалист"
+  },
+  {
+   "word": "glad",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "word": "glad",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "приятный, утешительный"
+  },
+  {
+   "word": "glad",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "яркий, прекрасный"
+  },
+  {
+   "word": "glad",
+   "path": "meanings[0].translation",
+   "kind": "mixed_latin_in_ru",
+   "value": "predic. довольный"
+  },
+  {
+   "word": "grow",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "word": "grow",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "расти, произрастать"
+  },
+  {
+   "word": "grow",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "выращивать, разводить, культивировать"
+  },
+  {
+   "word": "grow",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "укорачиваться; отращивать (бороду, волосы и т. п.)"
+  },
+  {
+   "word": "grow",
+   "path": "phrases[0]",
+   "kind": "phrase_empty_examples",
+   "value": "grow into"
+  },
+  {
+   "word": "grow",
+   "path": "phrases[1]",
+   "kind": "phrase_empty_examples",
+   "value": "grow on"
+  },
+  {
+   "word": "grow",
+   "path": "phrases[2]",
+   "kind": "phrase_empty_examples",
+   "value": "grow out"
+  },
+  {
+   "word": "grow",
+   "path": "phrases[3]",
+   "kind": "phrase_empty_examples",
+   "value": "grow over"
+  },
+  {
+   "word": "grow",
+   "path": "phrases[4]",
+   "kind": "phrase_empty_examples",
+   "value": "grow together"
+  },
+  {
+   "word": "grow",
+   "path": "phrases[5]",
+   "kind": "phrase_empty_examples",
+   "value": "grow up"
+  },
+  {
+   "word": "grow",
+   "path": "phrases[6]",
+   "kind": "phrase_empty_examples",
+   "value": "he grew away from his family"
+  },
+  {
+   "word": "grow",
+   "path": "phrases[7].partOfSpeech",
+   "kind": "unknown_pos",
+   "value": "phrasal verb"
+  },
+  {
+   "word": "grow",
+   "path": "phrases[7]",
+   "kind": "phrase_empty_examples",
+   "value": "grow down"
+  },
+  {
+   "word": "grow",
+   "path": "phrases[0].translation",
+   "kind": "mixed_latin_in_ru",
+   "value": "врастать; she'll soon grow into this dress скоро это платье ей будет впору; превращаться"
+  },
+  {
+   "word": "machine",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "word": "machine",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "машина; станок"
+  },
+  {
+   "word": "machine",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "велосипед; автомобиль; самолёт"
+  },
+  {
+   "word": "machine",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "швейная машин(к)а"
+  },
+  {
+   "word": "machine",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "механизм"
+  },
+  {
+   "word": "machine",
+   "path": "meanings[5]",
+   "kind": "empty_examples",
+   "value": "организация или партия, контролирующая политическую жизнь страны"
+  },
+  {
+   "word": "machine",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "человек, работающий как машина или действующий машинально"
+  },
+  {
+   "word": "machine",
+   "path": "meanings[8]",
+   "kind": "empty_examples",
+   "value": "шить (на машине)"
+  },
+  {
+   "word": "machine",
+   "path": "meanings[9]",
+   "kind": "empty_examples",
+   "value": "печатать"
+  },
+  {
+   "word": "machine",
+   "path": "meanings[10]",
+   "kind": "empty_examples",
+   "value": "подвергать механической обработке; обрабатывать на станке"
+  },
+  {
+   "word": "notice",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    5,
+    6
+   ]
+  },
+  {
+   "word": "notice",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "внимание; извещение, уведомление"
+  },
+  {
+   "word": "notice",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "обозрение, рецензия"
+  },
+  {
+   "word": "notice",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "замечать, обращать внимание"
+  },
+  {
+   "word": "notice",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "предупреждать; уведомлять"
+  },
+  {
+   "word": "notice",
+   "path": "meanings[7]",
+   "kind": "empty_examples",
+   "value": "давать обзор, рецензировать"
+  },
+  {
+   "word": "notice",
+   "path": "phrases[0]",
+   "kind": "phrase_empty_examples",
+   "value": "to give notice"
+  },
+  {
+   "word": "overall",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "word": "overall",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "рабочий халат; спецодежда"
+  },
+  {
+   "word": "overall",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "широкие рабочие брюки; комбинезон"
+  },
+  {
+   "word": "overall",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "повсюду; повсеместно"
+  },
+  {
+   "word": "overall",
+   "path": "meanings[5]",
+   "kind": "empty_examples",
+   "value": "полностью, в общем и целом"
+  },
+  {
+   "word": "professor",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "word": "professor",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "профессор (университета)"
+  },
+  {
+   "word": "professor",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "преподаватель (университета)"
+  },
+  {
+   "word": "professor",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "исповедующий (религию)"
+  },
+  {
+   "word": "sit",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "word": "sit",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "сажать, усаживать"
+  },
+  {
+   "word": "sit",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "сидеть на яйцах (о птице)"
+  },
+  {
+   "word": "sit",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "сажать на яйца (птицу)"
+  },
+  {
+   "word": "sit",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "заседать (о суде или парламенте; тж. sit in session)"
+  },
+  {
+   "word": "sit",
+   "path": "meanings[5]",
+   "kind": "empty_examples",
+   "value": "занимать какой-либо пост, быть членом комиссии и т. п"
+  },
+  {
+   "word": "sit",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "позировать"
+  },
+  {
+   "word": "sit",
+   "path": "meanings[8]",
+   "kind": "empty_examples",
+   "value": "находиться, быть расположенным; стоять"
+  },
+  {
+   "word": "sit",
+   "path": "meanings[10]",
+   "kind": "empty_examples",
+   "value": "держаться на лошади"
+  },
+  {
+   "word": "sit",
+   "path": "meanings[12]",
+   "kind": "empty_examples",
+   "value": "иметь правильную позицию (о гребце)"
+  },
+  {
+   "word": "sit",
+   "path": "meanings[14]",
+   "kind": "empty_examples",
+   "value": "проживать; заседать; сидеть"
+  },
+  {
+   "word": "sit",
+   "path": "phrases[0]",
+   "kind": "phrase_empty_examples",
+   "value": "sit back"
+  },
+  {
+   "word": "sit",
+   "path": "phrases[1]",
+   "kind": "phrase_empty_examples",
+   "value": "sit down"
+  },
+  {
+   "word": "sit",
+   "path": "phrases[2]",
+   "kind": "phrase_empty_examples",
+   "value": "sit in"
+  },
+  {
+   "word": "sit",
+   "path": "phrases[3]",
+   "kind": "phrase_empty_examples",
+   "value": "sit on"
+  },
+  {
+   "word": "sit",
+   "path": "phrases[4]",
+   "kind": "phrase_empty_examples",
+   "value": "sit out"
+  },
+  {
+   "word": "sit",
+   "path": "phrases[5]",
+   "kind": "phrase_empty_examples",
+   "value": "sit through"
+  },
+  {
+   "word": "sit",
+   "path": "phrases[6]",
+   "kind": "phrase_empty_examples",
+   "value": "sit under"
+  },
+  {
+   "word": "sit",
+   "path": "phrases[7]",
+   "kind": "phrase_empty_examples",
+   "value": "sit up"
+  },
+  {
+   "word": "sit",
+   "path": "phrases[8]",
+   "kind": "phrase_empty_examples",
+   "value": "to sit in judgement"
+  },
+  {
+   "word": "sit",
+   "path": "phrases[9].partOfSpeech",
+   "kind": "unknown_pos",
+   "value": "phrasal verb"
+  },
+  {
+   "word": "sit",
+   "path": "phrases[9]",
+   "kind": "phrase_empty_examples",
+   "value": "sit for"
+  },
+  {
+   "word": "sit",
+   "path": "meanings[4].translation",
+   "kind": "mixed_latin_in_ru",
+   "value": "заседать (о суде или парламенте; тж. sit in session)"
+  },
+  {
+   "word": "sit",
+   "path": "phrases[1].translation",
+   "kind": "mixed_latin_in_ru",
+   "value": "садиться; сидеть; сажать, усаживать; приземляться, делать посадку (о самолёте); мириться, терпеть (under)"
+  },
+  {
+   "word": "sit",
+   "path": "phrases[7].translation",
+   "kind": "mixed_latin_in_ru",
+   "value": "приподняться, сесть (в постели); сидеть прямо; выпрямиться; не ложиться спать; засиживаться до поздней ночи; бодрствовать; (внезапно) заинтересоваться (or sit up and take notice)"
+  },
+  {
+   "word": "trip",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2
+   ]
+  },
+  {
+   "word": "trip",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "спотыкание, падение (зацепившись за что-либо)"
+  },
+  {
+   "word": "trip",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "ложный шаг, ошибка, обмолвка"
+  },
+  {
+   "word": "trip",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "быстрая лёгкая походка, лёгкий шаг"
+  },
+  {
+   "word": "trip",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "подножка"
+  },
+  {
+   "word": "trip",
+   "path": "meanings[5]",
+   "kind": "empty_examples",
+   "value": "галлюцинирование (под воздействием наркотика)"
+  },
+  {
+   "word": "trip",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "расцепляющее устройство"
+  },
+  {
+   "word": "trip",
+   "path": "meanings[7]",
+   "kind": "empty_examples",
+   "value": "состав (вагонеток)"
+  },
+  {
+   "word": "trip",
+   "path": "meanings[8]",
+   "kind": "empty_examples",
+   "value": "идти быстро и легко; бежать вприпрыжку"
+  },
+  {
+   "word": "trip",
+   "path": "meanings[11]",
+   "kind": "empty_examples",
+   "value": "поймать, уличить во лжи и т. п. (часто trip up)"
+  },
+  {
+   "word": "trip",
+   "path": "meanings[13]",
+   "kind": "empty_examples",
+   "value": "ставить подножку (тж. перен.)"
+  },
+  {
+   "word": "trip",
+   "path": "meanings[14]",
+   "kind": "empty_examples",
+   "value": "отправляться в путешествие, совершать экскурсию"
+  },
+  {
+   "word": "trip",
+   "path": "meanings[15]",
+   "kind": "empty_examples",
+   "value": "галлюцинировать (под воздействием наркотика)"
+  },
+  {
+   "word": "trip",
+   "path": "meanings[16]",
+   "kind": "empty_examples",
+   "value": "расцеплять; выключать"
+  },
+  {
+   "word": "trip",
+   "path": "meanings[17]",
+   "kind": "empty_examples",
+   "value": "выворачивать из грунта (якорь)"
+  },
+  {
+   "word": "trip",
+   "path": "meanings[11].translation",
+   "kind": "mixed_latin_in_ru",
+   "value": "поймать, уличить во лжи и т. п. (часто trip up)"
+  },
+  {
+   "word": "associated",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2
+   ]
+  },
+  {
+   "word": "associated",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "связанный; объединённый"
+  },
+  {
+   "word": "basic",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2
+   ]
+  },
+  {
+   "word": "basic",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "основный"
+  },
+  {
+   "word": "captain",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "word": "captain",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "капитан команды"
+  },
+  {
+   "word": "captain",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "лётчик гражданской авиации"
+  },
+  {
+   "word": "captain",
+   "path": "meanings[5]",
+   "kind": "empty_examples",
+   "value": "начальник полицейского округа"
+  },
+  {
+   "word": "captain",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "заведующий шахтой; штейгер"
+  },
+  {
+   "word": "captain",
+   "path": "meanings[7]",
+   "kind": "empty_examples",
+   "value": "староста (в школе)"
+  },
+  {
+   "word": "captain",
+   "path": "meanings[8]",
+   "kind": "empty_examples",
+   "value": "метрдотель"
+  },
+  {
+   "word": "captain",
+   "path": "meanings[9]",
+   "kind": "empty_examples",
+   "value": "полководец"
+  },
+  {
+   "word": "captain",
+   "path": "meanings[10]",
+   "kind": "empty_examples",
+   "value": "руководить, вести"
+  },
+  {
+   "word": "captain",
+   "path": "meanings[11]",
+   "kind": "empty_examples",
+   "value": "быть капитаном корабля"
+  },
+  {
+   "word": "captain",
+   "path": "meanings[12]",
+   "kind": "empty_examples",
+   "value": "быть капитаном спортивной команды"
+  },
+  {
+   "word": "carry",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4,
+    21,
+    22
+   ]
+  },
+  {
+   "word": "carry",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "нести, носить, переносить"
+  },
+  {
+   "word": "carry",
+   "path": "meanings[5]",
+   "kind": "empty_examples",
+   "value": "приносить (доход, процент)"
+  },
+  {
+   "word": "carry",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "держаться (о поведении; refl.)"
+  },
+  {
+   "word": "carry",
+   "path": "meanings[7]",
+   "kind": "empty_examples",
+   "value": "издавать (газеты, журналы)"
+  },
+  {
+   "word": "carry",
+   "path": "meanings[8]",
+   "kind": "empty_examples",
+   "value": "передавать (по, телевидению)"
+  },
+  {
+   "word": "carry",
+   "path": "meanings[10]",
+   "kind": "empty_examples",
+   "value": "достигать; доходить, доноситься; долетать (о снаряде, звуке); попадать в цель"
+  },
+  {
+   "word": "carry",
+   "path": "meanings[13]",
+   "kind": "empty_examples",
+   "value": "брать приступом (крепость и т. п.)"
+  },
+  {
+   "word": "carry",
+   "path": "meanings[14]",
+   "kind": "empty_examples",
+   "value": "победить на выборах (в штате или в округе)"
+  },
+  {
+   "word": "carry",
+   "path": "meanings[15]",
+   "kind": "empty_examples",
+   "value": "нести на себе тяжесть, поддерживать (о колоннах и т. п.)"
+  },
+  {
+   "word": "carry",
+   "path": "meanings[17]",
+   "kind": "empty_examples",
+   "value": "быть беременной"
+  },
+  {
+   "word": "carry",
+   "path": "meanings[18]",
+   "kind": "empty_examples",
+   "value": "продолжать, удлинять"
+  },
+  {
+   "word": "carry",
+   "path": "meanings[20]",
+   "kind": "empty_examples",
+   "value": "переноска; перевозка"
+  },
+  {
+   "word": "carry",
+   "path": "meanings[21]",
+   "kind": "empty_examples",
+   "value": "дальнобойность (орудия); дальность полёта (снаряда; мяча в гольфе)"
+  },
+  {
+   "word": "carry",
+   "path": "meanings[22]",
+   "kind": "empty_examples",
+   "value": "положение «на плечо»"
+  },
+  {
+   "word": "carry",
+   "path": "meanings[23]",
+   "kind": "empty_examples",
+   "value": "волок (лодки)"
+  },
+  {
+   "word": "carry",
+   "path": "phrases[1]",
+   "kind": "phrase_empty_examples",
+   "value": "carry back"
+  },
+  {
+   "word": "carry",
+   "path": "phrases[2]",
+   "kind": "phrase_empty_examples",
+   "value": "carry forward"
+  },
+  {
+   "word": "carry",
+   "path": "phrases[3]",
+   "kind": "phrase_empty_examples",
+   "value": "carry off"
+  },
+  {
+   "word": "carry",
+   "path": "phrases[4]",
+   "kind": "phrase_empty_examples",
+   "value": "carry on"
+  },
+  {
+   "word": "carry",
+   "path": "phrases[5]",
+   "kind": "phrase_empty_examples",
+   "value": "carry out"
+  },
+  {
+   "word": "carry",
+   "path": "phrases[6]",
+   "kind": "phrase_empty_examples",
+   "value": "carry over"
+  },
+  {
+   "word": "carry",
+   "path": "phrases[7]",
+   "kind": "phrase_empty_examples",
+   "value": "carry through"
+  },
+  {
+   "word": "carry",
+   "path": "phrases[8]",
+   "kind": "phrase_empty_examples",
+   "value": "to carry too many guns for one"
+  },
+  {
+   "word": "carry",
+   "path": "phrases[9]",
+   "kind": "phrase_empty_examples",
+   "value": "to carry the war into the enemy's country"
+  },
+  {
+   "word": "carry",
+   "path": "meanings[6].translation",
+   "kind": "mixed_latin_in_ru",
+   "value": "держаться (о поведении; refl.)"
+  },
+  {
+   "word": "crime",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "word": "crime",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "преступность"
+  },
+  {
+   "word": "crime",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "карать за нарушение устава"
+  },
+  {
+   "word": "effective",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2
+   ]
+  },
+  {
+   "word": "effective",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "эффектный; производящий впечатление, впечатляющий"
+  },
+  {
+   "word": "effective",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "имеющий хождение (о денежных знаках)"
+  },
+  {
+   "word": "effective",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "боец"
+  },
+  {
+   "word": "effective",
+   "path": "meanings[7]",
+   "kind": "empty_examples",
+   "value": "при мн. ч.: боевой состав"
+  },
+  {
+   "word": "explain",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2
+   ]
+  },
+  {
+   "word": "explain",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "объяснять, толковать (значение)"
+  },
+  {
+   "word": "explain",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "оправдывать, объяснять (поведение); представить объяснения (в своё оправдание)"
+  },
+  {
+   "word": "explain",
+   "path": "phrases[0]",
+   "kind": "phrase_empty_examples",
+   "value": "explain away"
+  },
+  {
+   "word": "highly",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "word": "highly",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "очень, весьма, чрезвычайно, сильно"
+  },
+  {
+   "word": "highly",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "благоприятно; благосклонно"
+  },
+  {
+   "word": "male",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "word": "male",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "мужчина"
+  },
+  {
+   "word": "male",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "самец"
+  },
+  {
+   "word": "plant",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    5,
+    6
+   ]
+  },
+  {
+   "word": "plant",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "урожай"
+  },
+  {
+   "word": "plant",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "подброшенная улика"
+  },
+  {
+   "word": "plant",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "поза, позиция"
+  },
+  {
+   "word": "plant",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "сажать (растения); засаживать ; насаждать (сад)"
+  },
+  {
+   "word": "plant",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "пускать (рыбу) для разведения"
+  },
+  {
+   "word": "plant",
+   "path": "meanings[7]",
+   "kind": "empty_examples",
+   "value": "ввести (своего человека в организацию); подсадить (осведомителя в тюремную камер"
+  },
+  {
+   "word": "plant",
+   "path": "meanings[8]",
+   "kind": "empty_examples",
+   "value": "внушать (мысль)"
+  },
+  {
+   "word": "plant",
+   "path": "meanings[9]",
+   "kind": "empty_examples",
+   "value": "наносить (удар)"
+  },
+  {
+   "word": "plant",
+   "path": "meanings[10]",
+   "kind": "empty_examples",
+   "value": "подбрасывать (инкриминирующие материалы)"
+  },
+  {
+   "word": "plant",
+   "path": "meanings[11]",
+   "kind": "empty_examples",
+   "value": "основывать (колонию и т. п.); заселять; поселять"
+  },
+  {
+   "word": "plant",
+   "path": "meanings[12]",
+   "kind": "empty_examples",
+   "value": "хоронить"
+  },
+  {
+   "word": "plant",
+   "path": "meanings[13]",
+   "kind": "empty_examples",
+   "value": "внедрять, насаждать"
+  },
+  {
+   "word": "plant",
+   "path": "meanings[14]",
+   "kind": "empty_examples",
+   "value": "всаживать, втыкать"
+  },
+  {
+   "word": "plant",
+   "path": "meanings[16]",
+   "kind": "empty_examples",
+   "value": "оборудование, установка; комплект машин"
+  },
+  {
+   "word": "plant",
+   "path": "meanings[17]",
+   "kind": "empty_examples",
+   "value": "агрегат"
+  },
+  {
+   "word": "plant",
+   "path": "phrases[0]",
+   "kind": "phrase_empty_examples",
+   "value": "plant on"
+  },
+  {
+   "word": "plant",
+   "path": "phrases[1]",
+   "kind": "phrase_empty_examples",
+   "value": "plant out"
+  },
+  {
+   "word": "reality",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "word": "reality",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "истинность; подлинная сущность"
+  },
+  {
+   "word": "reality",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "реализм"
+  },
+  {
+   "word": "reality",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "неподдельность"
+  },
+  {
+   "word": "spot",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    14,
+    15,
+    18
+   ]
+  },
+  {
+   "word": "spot",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "пятно; пятнышко; крапинка"
+  },
+  {
+   "word": "spot",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "место, должность"
+  },
+  {
+   "word": "spot",
+   "path": "meanings[5].translation",
+   "kind": "duplicate_translation",
+   "value": "позор, пятно"
+  },
+  {
+   "word": "spot",
+   "path": "meanings[5].examples[0].en",
+   "kind": "duplicate_example",
+   "value": "without a spot on his reputation"
+  },
+  {
+   "word": "spot",
+   "path": "meanings[7]",
+   "kind": "empty_examples",
+   "value": "капля (дождя)"
+  },
+  {
+   "word": "spot",
+   "path": "meanings[9]",
+   "kind": "empty_examples",
+   "value": "короткая теле- или радиопередача (между основными программами)"
+  },
+  {
+   "word": "spot",
+   "path": "meanings[10]",
+   "kind": "empty_examples",
+   "value": "наличный товар (готовый к сдаче)"
+  },
+  {
+   "word": "spot",
+   "path": "meanings[14]",
+   "kind": "empty_examples",
+   "value": "определить местонахождение, обнаружить"
+  },
+  {
+   "word": "spot",
+   "path": "meanings[16]",
+   "kind": "empty_examples",
+   "value": "пятнать, позорить"
+  },
+  {
+   "word": "spot",
+   "path": "meanings[18]",
+   "kind": "empty_examples",
+   "value": "выводить пятна"
+  },
+  {
+   "word": "spot",
+   "path": "meanings[19]",
+   "kind": "empty_examples",
+   "value": "корректировать стрельбу"
+  },
+  {
+   "word": "spot",
+   "path": "phrases[0]",
+   "kind": "phrase_empty_examples",
+   "value": "blind spot"
+  },
+  {
+   "word": "spot",
+   "path": "phrases[1]",
+   "kind": "phrase_empty_examples",
+   "value": "on the spot"
+  },
+  {
+   "word": "spot",
+   "path": "phrases[2]",
+   "kind": "phrase_empty_examples",
+   "value": "to be on the spot"
+  },
+  {
+   "word": "spot",
+   "path": "phrases[3]",
+   "kind": "phrase_empty_examples",
+   "value": "to act on the spot"
+  },
+  {
+   "word": "winter",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    5,
+    6
+   ]
+  },
+  {
+   "word": "winter",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "в роли определения: зимний"
+  },
+  {
+   "word": "winter",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "в роли определения: озимый"
+  },
+  {
+   "word": "winter",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "проводить зиму, зимовать"
+  },
+  {
+   "word": "winter",
+   "path": "meanings[5]",
+   "kind": "empty_examples",
+   "value": "перезимовать (о растениях)"
+  },
+  {
+   "word": "winter",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "содержать зимой (скот и т. п.)"
+  },
+  {
+   "word": "worse",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "word": "worse",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "худшее"
+  },
+  {
+   "word": "worse",
+   "path": "phrases[0]",
+   "kind": "phrase_empty_examples",
+   "value": "to be the worse for wear"
+  },
+  {
+   "word": "worse",
+   "path": "phrases[1]",
+   "kind": "phrase_empty_examples",
+   "value": "to be worse off"
+  },
+  {
+   "word": "worse",
+   "path": "meanings[1].translation",
+   "kind": "mixed_latin_in_ru",
+   "value": "(сравн. ст. от badly) хуже; сильнее"
+  },
+  {
+   "word": "advice",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "word": "advice",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "консультация (юриста, врача)"
+  },
+  {
+   "word": "advice",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "обыкн. при мн. ч.: сообщение"
+  },
+  {
+   "word": "agreement",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "word": "agreement",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "договор, соглашение"
+  },
+  {
+   "word": "agreement",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "согласование"
+  },
+  {
+   "word": "award",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "word": "award",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "присуждённое наказание, премия или стипендия"
+  },
+  {
+   "word": "award",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "решение (судей, арбитров)"
+  },
+  {
+   "word": "award",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "присуждать (что-либо); награждать (чем-либо)"
+  },
+  {
+   "word": "block",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    17,
+    19,
+    20
+   ]
+  },
+  {
+   "word": "block",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "чурбан, колода"
+  },
+  {
+   "word": "block",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "глыба (камня); блок (для стройки)"
+  },
+  {
+   "word": "block",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "квартал (города); жилищный массив"
+  },
+  {
+   "word": "block",
+   "path": "meanings[5]",
+   "kind": "empty_examples",
+   "value": "деревянная печатная форма"
+  },
+  {
+   "word": "block",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "болван, форма (для шляп)"
+  },
+  {
+   "word": "block",
+   "path": "meanings[7]",
+   "kind": "empty_examples",
+   "value": "блокнот"
+  },
+  {
+   "word": "block",
+   "path": "meanings[8]",
+   "kind": "empty_examples",
+   "value": "кубик (концентрата)"
+  },
+  {
+   "word": "block",
+   "path": "meanings[9]",
+   "kind": "empty_examples",
+   "value": "при мн. ч.: кубики; «строитель» (игрушка)"
+  },
+  {
+   "word": "block",
+   "path": "meanings[10]",
+   "kind": "empty_examples",
+   "value": "шашка (подрывная, дымовая)"
+  },
+  {
+   "word": "block",
+   "path": "meanings[11]",
+   "kind": "empty_examples",
+   "value": "преграда; затор (движения)"
+  },
+  {
+   "word": "block",
+   "path": "meanings[12]",
+   "kind": "empty_examples",
+   "value": "блокировка; блокпост"
+  },
+  {
+   "word": "block",
+   "path": "meanings[13]",
+   "kind": "empty_examples",
+   "value": "блок, шкив"
+  },
+  {
+   "word": "block",
+   "path": "meanings[14]",
+   "kind": "empty_examples",
+   "value": "целик"
+  },
+  {
+   "word": "block",
+   "path": "meanings[15]",
+   "kind": "empty_examples",
+   "value": "башка"
+  },
+  {
+   "word": "block",
+   "path": "meanings[16]",
+   "kind": "empty_examples",
+   "value": "болван, тупица"
+  },
+  {
+   "word": "block",
+   "path": "meanings[20]",
+   "kind": "empty_examples",
+   "value": "набрасывать вчерне, намечать план"
+  },
+  {
+   "word": "block",
+   "path": "meanings[21]",
+   "kind": "empty_examples",
+   "value": "набрасывать вчерне (обыкн. block in, block out)"
+  },
+  {
+   "word": "block",
+   "path": "meanings[22]",
+   "kind": "empty_examples",
+   "value": "блокировать, задерживать, замораживать"
+  },
+  {
+   "word": "block",
+   "path": "meanings[23]",
+   "kind": "empty_examples",
+   "value": "засорять(ся)"
+  },
+  {
+   "word": "block",
+   "path": "phrases[0]",
+   "kind": "phrase_empty_examples",
+   "value": "block in (or out)"
+  },
+  {
+   "word": "block",
+   "path": "meanings[18].translation",
+   "kind": "mixed_latin_in_ru",
+   "value": "преграждать; задерживать; блокировать (обыкн. block up)"
+  },
+  {
+   "word": "block",
+   "path": "meanings[21].translation",
+   "kind": "mixed_latin_in_ru",
+   "value": "набрасывать вчерне (обыкн. block in, block out)"
+  },
+  {
+   "word": "broken",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "разорённый, разорившийся"
+  },
+  {
+   "word": "broken",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "ломаный (о языке)"
+  },
+  {
+   "word": "broken",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "прерывистый (о голосе, сне)"
+  },
+  {
+   "word": "broken",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "нарушенный (о законе, обещании)"
+  },
+  {
+   "word": "broken",
+   "path": "meanings[5]",
+   "kind": "empty_examples",
+   "value": "выезженный (о лошади)"
+  },
+  {
+   "word": "broken",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "неустойчивый, переменчивый (о погоде)"
+  },
+  {
+   "word": "broken",
+   "path": "meanings[7]",
+   "kind": "empty_examples",
+   "value": "ослабленный, подорванный (о здоровье)"
+  },
+  {
+   "word": "broken",
+   "path": "phrases[0]",
+   "kind": "phrase_empty_examples",
+   "value": "broken money"
+  },
+  {
+   "word": "challenge",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    4,
+    6,
+    7
+   ]
+  },
+  {
+   "word": "challenge",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "вызов (на состязание, дуэль и т. п.)"
+  },
+  {
+   "word": "challenge",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "сложная задача, проблема"
+  },
+  {
+   "word": "challenge",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "оклик (часового)"
+  },
+  {
+   "word": "challenge",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "опознавательные (сигналы)"
+  },
+  {
+   "word": "challenge",
+   "path": "meanings[5]",
+   "kind": "empty_examples",
+   "value": "вызывать, бросать вызов"
+  },
+  {
+   "word": "challenge",
+   "path": "meanings[8]",
+   "kind": "empty_examples",
+   "value": "окликать (о часовом); спрашивать пароль, пропуск"
+  },
+  {
+   "word": "challenge",
+   "path": "meanings[9]",
+   "kind": "empty_examples",
+   "value": "требовать (внимания, уважения и т. п.)"
+  },
+  {
+   "word": "challenge",
+   "path": "meanings[10]",
+   "kind": "empty_examples",
+   "value": "давать отвод присяжным"
+  },
+  {
+   "word": "challenge",
+   "path": "meanings[11]",
+   "kind": "empty_examples",
+   "value": "показывать опознавательные сигналы"
+  },
+  {
+   "word": "comment",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "word": "comment",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "замечание, отзыв"
+  },
+  {
+   "word": "comment",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "толки, суждения"
+  },
+  {
+   "word": "comment",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "примечание, комментарий"
+  },
+  {
+   "word": "equipment",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "word": "equipment",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "оборудование; оснащение; арматура"
+  },
+  {
+   "word": "equipment",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "часто при мн. ч.: материальная часть; боевая техника"
+  },
+  {
+   "word": "equipment",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "подвижной состав"
+  },
+  {
+   "word": "equipment",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "оборудование, оснащение необходимым оборудованием"
+  },
+  {
+   "word": "eventually",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "в конечном счёте, в конце концов; со временем"
+  },
+  {
+   "word": "holy",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "word": "holy",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "святыня"
+  },
+  {
+   "word": "holy",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "праведный, безгрешный"
+  },
+  {
+   "word": "killing",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    4,
+    5
+   ]
+  },
+  {
+   "word": "killing",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "убийство"
+  },
+  {
+   "word": "killing",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "убой"
+  },
+  {
+   "word": "killing",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "большая прибыль"
+  },
+  {
+   "word": "killing",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "уморительный"
+  },
+  {
+   "word": "killing",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "восхитительный, умопомрачительный"
+  },
+  {
+   "word": "killing",
+   "path": "meanings[5]",
+   "kind": "empty_examples",
+   "value": "убийственный"
+  },
+  {
+   "word": "killing",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "смертельный"
+  },
+  {
+   "word": "excuse",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "word": "excuse",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "освобождение (от работы, занятий; записка об освобождении)"
+  },
+  {
+   "word": "excuse",
+   "path": "phrases[0].partOfSpeech",
+   "kind": "unknown_pos",
+   "value": "interjection"
+  },
+  {
+   "word": "excuse",
+   "path": "phrases[0]",
+   "kind": "phrase_empty_examples",
+   "value": "excuse me"
+  },
+  {
+   "word": "excuse",
+   "path": "meanings[5].translation",
+   "kind": "mixed_latin_in_ru",
+   "value": "освобождать (от обязанности, присутствия; from — от)"
+  },
+  {
+   "word": "nation",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "word": "nation",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "народ, нация; народность"
+  },
+  {
+   "word": "nation",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "при мн. ч.: язычники, неевреи"
+  },
+  {
+   "word": "nation",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "землячество (в средневековом университете)"
+  },
+  {
+   "word": "nation",
+   "path": "meanings[2].examples[0].ru",
+   "kind": "mixed_latin_in_ru",
+   "value": "наша страна, США (тж. this nation)"
+  },
+  {
+   "word": "otherwise",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "word": "otherwise",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "в других отношениях"
+  },
+  {
+   "word": "primary",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    8
+   ]
+  },
+  {
+   "word": "primary",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "что-либо, имеющее первостепенное значение"
+  },
+  {
+   "word": "primary",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "первичные, предварительные выборы, голосование для определения кандидата партии "
+  },
+  {
+   "word": "primary",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "основной цвет"
+  },
+  {
+   "word": "primary",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "планета, вращающаяся вокруг солнца"
+  },
+  {
+   "word": "primary",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "первичная обмотка (трансформатора)"
+  },
+  {
+   "word": "primary",
+   "path": "meanings[5]",
+   "kind": "empty_examples",
+   "value": "палеозойская эра"
+  },
+  {
+   "word": "primary",
+   "path": "meanings[8]",
+   "kind": "empty_examples",
+   "value": "простейший"
+  },
+  {
+   "word": "purpose",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "word": "responsible",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "word": "responsible",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "надёжный, достойный доверия"
+  },
+  {
+   "word": "responsible",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "платёжеспособный"
+  },
+  {
+   "word": "shop",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    6,
+    7
+   ]
+  },
+  {
+   "word": "shop",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "лавка, магазин"
+  },
+  {
+   "word": "shop",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "заведение, учреждение, предприятие"
+  },
+  {
+   "word": "shop",
+   "path": "meanings[5]",
+   "kind": "empty_examples",
+   "value": "делать покупки (обыкн. to go shopping)"
+  },
+  {
+   "word": "shop",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "рассматривать витрины, присматриваться к товарам"
+  },
+  {
+   "word": "shop",
+   "path": "meanings[7]",
+   "kind": "empty_examples",
+   "value": "сажать в тюрьму"
+  },
+  {
+   "word": "shop",
+   "path": "phrases[0]",
+   "kind": "phrase_empty_examples",
+   "value": "shop around"
+  },
+  {
+   "word": "shop",
+   "path": "phrases[1]",
+   "kind": "phrase_empty_examples",
+   "value": "all over the shop"
+  },
+  {
+   "word": "shop",
+   "path": "phrases[2]",
+   "kind": "phrase_empty_examples",
+   "value": "to shut up shop"
+  },
+  {
+   "word": "shop",
+   "path": "meanings[5].translation",
+   "kind": "mixed_latin_in_ru",
+   "value": "делать покупки (обыкн. to go shopping)"
+  },
+  {
+   "word": "sick",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2
+   ]
+  },
+  {
+   "word": "sick",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "больной"
+  },
+  {
+   "word": "sick",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "относящийся к больному; связанный с болезнью"
+  },
+  {
+   "word": "sick",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "раздосадованный"
+  },
+  {
+   "word": "sick",
+   "path": "meanings[8]",
+   "kind": "empty_examples",
+   "value": "бледный (о цвете и т. п.); слабый, вялый"
+  },
+  {
+   "word": "sick",
+   "path": "meanings[0].translation",
+   "kind": "mixed_latin_in_ru",
+   "value": "predic. чувствующий тошноту"
+  },
+  {
+   "word": "sick",
+   "path": "meanings[4].translation",
+   "kind": "mixed_latin_in_ru",
+   "value": "тоскующий (for — почему-либо)"
+  },
+  {
+   "word": "teacher",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "учитель(ница); преподаватель(ница)"
+  },
+  {
+   "word": "theory",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "word": "theory",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "теоретические основы, принципы"
+  },
+  {
+   "word": "agency",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "word": "agency",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "агентство"
+  },
+  {
+   "word": "agency",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "орган (учреждение, организация)"
+  },
+  {
+   "word": "agency",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "действие, деятельность"
+  },
+  {
+   "word": "agency",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "сила, фактор"
+  },
+  {
+   "word": "avoid",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "word": "avoid",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "избегать, сторониться"
+  },
+  {
+   "word": "avoid",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "уклоняться"
+  },
+  {
+   "word": "avoid",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "отменять, аннулировать"
+  },
+  {
+   "word": "camera",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "word": "camera",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "фотоаппарат"
+  },
+  {
+   "word": "camera",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "киноаппарат, кинокамера"
+  },
+  {
+   "word": "camera",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "камера"
+  },
+  {
+   "word": "camera",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "сводчатое покрытие или помещение"
+  },
+  {
+   "word": "cell",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2
+   ]
+  },
+  {
+   "word": "cell",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "келья"
+  },
+  {
+   "word": "cell",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "ячейка; ячея; ячейка"
+  },
+  {
+   "word": "cell",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "небольшой монастырь; обитель; скит"
+  },
+  {
+   "word": "cell",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "клетка; клеточка"
+  },
+  {
+   "word": "cell",
+   "path": "meanings[5]",
+   "kind": "empty_examples",
+   "value": "элемент"
+  },
+  {
+   "word": "cell",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "могила"
+  },
+  {
+   "word": "cell",
+   "path": "meanings[7]",
+   "kind": "empty_examples",
+   "value": "отсек, камера"
+  },
+  {
+   "word": "cell",
+   "path": "meanings[8]",
+   "kind": "empty_examples",
+   "value": "секция крыла"
+  },
+  {
+   "word": "cell",
+   "path": "meanings[9]",
+   "kind": "empty_examples",
+   "value": "помещать в клетку"
+  },
+  {
+   "word": "cell",
+   "path": "meanings[10]",
+   "kind": "empty_examples",
+   "value": "находиться в клетке"
+  },
+  {
+   "word": "cell",
+   "path": "meanings[11]",
+   "kind": "empty_examples",
+   "value": "сидеть за решёткой (в тюрьме)"
+  },
+  {
+   "word": "coast",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    5,
+    6,
+    8
+   ]
+  },
+  {
+   "word": "coast",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "морской берег, побережье"
+  },
+  {
+   "word": "coast",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "спуск под уклон с выключенным мотором или без педалей"
+  },
+  {
+   "word": "coast",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "спуск с горы на санках"
+  },
+  {
+   "word": "coast",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "снежная горка"
+  },
+  {
+   "word": "coast",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "спускаться под уклон с выключенным мотором или без педалей"
+  },
+  {
+   "word": "coast",
+   "path": "meanings[5]",
+   "kind": "empty_examples",
+   "value": "делать успехи без особого усилия"
+  },
+  {
+   "word": "coast",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "кататься с горы"
+  },
+  {
+   "word": "coast",
+   "path": "meanings[7]",
+   "kind": "empty_examples",
+   "value": "плавать вдоль побережья"
+  },
+  {
+   "word": "drug",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2
+   ]
+  },
+  {
+   "word": "drug",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "лекарство, медикамент"
+  },
+  {
+   "word": "drug",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "наркотик"
+  },
+  {
+   "word": "drug",
+   "path": "meanings[5]",
+   "kind": "empty_examples",
+   "value": "подмешивать наркотики или яд (в пищу)"
+  },
+  {
+   "word": "drug",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "давать наркотики"
+  },
+  {
+   "word": "drug",
+   "path": "meanings[7]",
+   "kind": "empty_examples",
+   "value": "употреблять наркотики"
+  },
+  {
+   "word": "drug",
+   "path": "meanings[8]",
+   "kind": "empty_examples",
+   "value": "притуплять (чувства)"
+  },
+  {
+   "word": "economy",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "word": "economy",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "хозяйство, экономика"
+  },
+  {
+   "word": "economy",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "экономия, бережливость"
+  },
+  {
+   "word": "economy",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "структура, организация"
+  },
+  {
+   "word": "environment",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2
+   ]
+  },
+  {
+   "word": "environment",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "окружение, окружающая обстановка"
+  },
+  {
+   "word": "environment",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "окружающая среда"
+  },
+  {
+   "word": "executive",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "word": "executive",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "исполнительная власть, исполнительный орган"
+  },
+  {
+   "word": "executive",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "начальник штаба (части); помощник командира"
+  },
+  {
+   "word": "foot",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "word": "foot",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "носок (чулка)"
+  },
+  {
+   "word": "foot",
+   "path": "meanings[5]",
+   "kind": "empty_examples",
+   "value": "стопа (в стихе)"
+  },
+  {
+   "word": "foot",
+   "path": "phrases[1]",
+   "kind": "phrase_empty_examples",
+   "value": "foot the bill"
+  },
+  {
+   "word": "foot",
+   "path": "phrases[2]",
+   "kind": "phrase_empty_examples",
+   "value": "put one's feet up"
+  },
+  {
+   "word": "foot",
+   "path": "phrases[3]",
+   "kind": "phrase_empty_examples",
+   "value": "set foot in"
+  },
+  {
+   "word": "foot",
+   "path": "meanings[6].translation",
+   "kind": "mixed_latin_in_ru",
+   "value": "идти пешком (в обороте foot it)"
+  },
+  {
+   "word": "foot",
+   "path": "meanings[7].translation",
+   "kind": "mixed_latin_in_ru",
+   "value": "оплачивать (счёт, расходы: foot the bill)"
+  },
+  {
+   "word": "hall",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2
+   ]
+  },
+  {
+   "word": "hall",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "холл; приёмная, вестибюль"
+  },
+  {
+   "word": "hall",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "коридор"
+  },
+  {
+   "word": "hall",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "общежитие при университете"
+  },
+  {
+   "word": "hall",
+   "path": "meanings[5]",
+   "kind": "empty_examples",
+   "value": "столовая университетского колледжа"
+  },
+  {
+   "word": "hall",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "обед в университетской столовой"
+  },
+  {
+   "word": "hall",
+   "path": "meanings[7]",
+   "kind": "empty_examples",
+   "value": "помещичий дом, усадьба"
+  },
+  {
+   "word": "hall",
+   "path": "meanings[8]",
+   "kind": "empty_examples",
+   "value": "чертог"
+  },
+  {
+   "word": "mass",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    5,
+    8,
+    9
+   ]
+  },
+  {
+   "word": "mass",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "масса"
+  },
+  {
+   "word": "mass",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "большая часть (чего-либо)"
+  },
+  {
+   "word": "mass",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "при мн. ч.: народные массы"
+  },
+  {
+   "word": "mass",
+   "path": "meanings[4].translation",
+   "kind": "duplicate_translation",
+   "value": "масса"
+  },
+  {
+   "word": "mass",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "масса"
+  },
+  {
+   "word": "mass",
+   "path": "meanings[7]",
+   "kind": "empty_examples",
+   "value": "собирать(ся) в кучу"
+  },
+  {
+   "word": "mass",
+   "path": "meanings[8]",
+   "kind": "empty_examples",
+   "value": "массировать, сосредоточивать"
+  },
+  {
+   "word": "meaning",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2
+   ]
+  },
+  {
+   "word": "meaning",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "значащий; (много)значительный, выразительный"
+  },
+  {
+   "word": "mission",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2
+   ]
+  },
+  {
+   "word": "mission",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "поручение, миссия"
+  },
+  {
+   "word": "mission",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "призвание, предназначение, цель (жизни)"
+  },
+  {
+   "word": "mission",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "командировка, поручение"
+  },
+  {
+   "word": "mission",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "(боевая) задача; задание"
+  },
+  {
+   "word": "mission",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "миссия, делегация"
+  },
+  {
+   "word": "mission",
+   "path": "meanings[5]",
+   "kind": "empty_examples",
+   "value": "миссионерская организация"
+  },
+  {
+   "word": "mission",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "миссионерская деятельность"
+  },
+  {
+   "word": "mission",
+   "path": "meanings[7]",
+   "kind": "empty_examples",
+   "value": "миссия, резиденция миссионера"
+  },
+  {
+   "word": "mission",
+   "path": "meanings[8]",
+   "kind": "empty_examples",
+   "value": "сборник миссионерских проповедей"
+  },
+  {
+   "word": "mission",
+   "path": "meanings[10]",
+   "kind": "empty_examples",
+   "value": "посылать с поручением"
+  },
+  {
+   "word": "mission",
+   "path": "meanings[11]",
+   "kind": "empty_examples",
+   "value": "вести миссионерскую работу"
+  },
+  {
+   "word": "nine",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "word": "nine",
+   "path": "meanings[0].partOfSpeech",
+   "kind": "unknown_pos",
+   "value": "numeral"
+  },
+  {
+   "word": "nine",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "девять"
+  },
+  {
+   "word": "nine",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "девятка"
+  },
+  {
+   "word": "nine",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "при мн. ч.: девятый номер (размер перчаток и т. п.)"
+  },
+  {
+   "word": "nine",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "команда из 9 человек (в бейсболе)"
+  },
+  {
+   "word": "nine",
+   "path": "phrases[0]",
+   "kind": "phrase_empty_examples",
+   "value": "the N."
+  },
+  {
+   "word": "nine",
+   "path": "phrases[1]",
+   "kind": "phrase_empty_examples",
+   "value": "dressed up to the nines"
+  },
+  {
+   "word": "nine",
+   "path": "phrases[2]",
+   "kind": "phrase_empty_examples",
+   "value": "nine tenths"
+  },
+  {
+   "word": "nine",
+   "path": "phrases[3]",
+   "kind": "phrase_empty_examples",
+   "value": "up to the nines"
+  },
+  {
+   "word": "politics",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "word": "politics",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "политика; политическая жизнь"
+  },
+  {
+   "word": "politics",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "политические махинации"
+  },
+  {
+   "word": "pop",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    11
+   ]
+  },
+  {
+   "word": "pop",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "отрывистый звук (хлопушки и т. п.)"
+  },
+  {
+   "word": "pop",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "шипучий напиток"
+  },
+  {
+   "word": "pop",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "выстрел"
+  },
+  {
+   "word": "pop",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "хлопать, выстреливать (о пробке)"
+  },
+  {
+   "word": "pop",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "внезапно спросить, огорошить вопросом"
+  },
+  {
+   "word": "pop",
+   "path": "meanings[5]",
+   "kind": "empty_examples",
+   "value": "поджаривать кукурузные зёрна"
+  },
+  {
+   "word": "pop",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "трескаться (о каштанах в огне и т. п.)"
+  },
+  {
+   "word": "pop",
+   "path": "meanings[8]",
+   "kind": "empty_examples",
+   "value": "закладывать"
+  },
+  {
+   "word": "pop",
+   "path": "meanings[11]",
+   "kind": "empty_examples",
+   "value": "папа"
+  },
+  {
+   "word": "pop",
+   "path": "meanings[12]",
+   "kind": "empty_examples",
+   "value": "папаша (в обращении)"
+  },
+  {
+   "word": "pop",
+   "path": "phrases[0]",
+   "kind": "phrase_empty_examples",
+   "value": "pop in"
+  },
+  {
+   "word": "pop",
+   "path": "phrases[1]",
+   "kind": "phrase_empty_examples",
+   "value": "pop off"
+  },
+  {
+   "word": "pop",
+   "path": "phrases[2]",
+   "kind": "phrase_empty_examples",
+   "value": "pop out"
+  },
+  {
+   "word": "pop",
+   "path": "phrases[3]",
+   "kind": "phrase_empty_examples",
+   "value": "pop up"
+  },
+  {
+   "word": "pop",
+   "path": "phrases[4]",
+   "kind": "phrase_empty_examples",
+   "value": "to pop the question"
+  },
+  {
+   "word": "pop",
+   "path": "phrases[1].translation",
+   "kind": "mixed_latin_in_ru",
+   "value": "умереть (or pop off the hooks); внезапно уйти"
+  },
+  {
+   "word": "Saturday",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "суббота"
+  },
+  {
+   "word": "status",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "word": "status",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "статус, общественное положение"
+  },
+  {
+   "word": "status",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "состояние, положение дел"
+  },
+  {
+   "word": "status",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "статус; гражданское состояние"
+  },
+  {
+   "word": "therefore",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "поэтому, следовательно"
+  },
+  {
+   "word": "trial",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "word": "trial",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "попытка"
+  },
+  {
+   "word": "trial",
+   "path": "meanings[5]",
+   "kind": "empty_examples",
+   "value": "разведка"
+  },
+  {
+   "word": "truly",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "word": "truly",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "правдиво; искренне"
+  },
+  {
+   "word": "truly",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "в самом деле, честно говоря"
+  },
+  {
+   "word": "truly",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "верно; лояльно"
+  },
+  {
+   "word": "truly",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "действительно, точно"
+  },
+  {
+   "word": "truly",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "поистине"
+  },
+  {
+   "word": "weather",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    5,
+    6
+   ]
+  },
+  {
+   "word": "weather",
+   "path": "meanings",
+   "kind": "primary_not_first",
+   "value": [
+    5,
+    6
+   ]
+  },
+  {
+   "word": "weather",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "наветренный"
+  },
+  {
+   "word": "weather",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "выветривать(ся), подвергать (-ся) атмосферным влияниям"
+  },
+  {
+   "word": "weather",
+   "path": "meanings[5]",
+   "kind": "empty_examples",
+   "value": "выдерживать (бурю, натиск, испытание и т. п.)"
+  },
+  {
+   "word": "weather",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "обходить с наветренной стороны"
+  },
+  {
+   "word": "weather",
+   "path": "phrases[0]",
+   "kind": "phrase_empty_examples",
+   "value": "weather on"
+  },
+  {
+   "word": "weather",
+   "path": "phrases[1]",
+   "kind": "phrase_empty_examples",
+   "value": "to make heavy weather of smth."
+  },
+  {
+   "word": "weather",
+   "path": "phrases[2]",
+   "kind": "phrase_empty_examples",
+   "value": "to keep one's weather eye open"
+  },
+  {
+   "word": "weather",
+   "path": "phrases[3]",
+   "kind": "phrase_empty_examples",
+   "value": "under the weather"
+  },
+  {
+   "word": "weather",
+   "path": "phrases[4].partOfSpeech",
+   "kind": "unknown_pos",
+   "value": "phrasal verb"
+  },
+  {
+   "word": "weather",
+   "path": "phrases[4]",
+   "kind": "phrase_empty_examples",
+   "value": "weather out"
+  },
+  {
+   "word": "weather",
+   "path": "phrases[5].partOfSpeech",
+   "kind": "unknown_pos",
+   "value": "phrasal verb"
+  },
+  {
+   "word": "weather",
+   "path": "phrases[5]",
+   "kind": "phrase_empty_examples",
+   "value": "weather through"
+  },
+  {
+   "word": "activity",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "word": "activity",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "активность; энергия"
+  },
+  {
+   "word": "activity",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "активность"
+  },
+  {
+   "word": "app",
+   "path": "meanings[0].translation",
+   "kind": "pos_gloss_conflict",
+   "value": "приложение, программа"
+  },
+  {
+   "word": "application",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "word": "application",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "прикладывание (горчичника, пластыря и т. п.)"
+  },
+  {
+   "word": "application",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "употребление (лекарства)"
+  },
+  {
+   "word": "application",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "применение; применимость"
+  },
+  {
+   "word": "application",
+   "path": "meanings[4].translation",
+   "kind": "pos_gloss_conflict",
+   "value": "прилежание, рвение, старание"
+  },
+  {
+   "word": "complex",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "word": "complex",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "комплекс, совокупность"
+  },
+  {
+   "word": "complex",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "комплекс; пунктик, заскок"
+  },
+  {
+   "word": "complex",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "сложный, трудный; запутанный"
+  },
+  {
+   "word": "complex",
+   "path": "meanings[5]",
+   "kind": "empty_examples",
+   "value": "сложноподчинённое предложение"
+  },
+  {
+   "word": "condition",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    4,
+    6,
+    7
+   ]
+  },
+  {
+   "word": "condition",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "переэкзаменовка; незачтённый предмет, «хвост»"
+  },
+  {
+   "word": "condition",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "доводить до кондиции"
+  },
+  {
+   "word": "condition",
+   "path": "meanings[7]",
+   "kind": "empty_examples",
+   "value": "кондиционировать (воздух)"
+  },
+  {
+   "word": "condition",
+   "path": "meanings[8]",
+   "kind": "empty_examples",
+   "value": "принимать меры к сохранению (чего-либо) в свежем состоянии"
+  },
+  {
+   "word": "condition",
+   "path": "meanings[10]",
+   "kind": "empty_examples",
+   "value": "испытывать (степень влажности шёлка, шерсти и т. п.)"
+  },
+  {
+   "word": "condition",
+   "path": "meanings[11]",
+   "kind": "empty_examples",
+   "value": "сдавать переэкзаменовку"
+  },
+  {
+   "word": "condition",
+   "path": "meanings[12]",
+   "kind": "empty_examples",
+   "value": "принимать или переводить с переэкзаменовкой"
+  },
+  {
+   "word": "division",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "word": "division",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "деление"
+  },
+  {
+   "word": "division",
+   "path": "meanings[2].translation",
+   "kind": "duplicate_translation",
+   "value": "деление"
+  },
+  {
+   "word": "division",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "деление"
+  },
+  {
+   "word": "division",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "расхождение во взглядах, разногласия"
+  },
+  {
+   "word": "division",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "разделение голосов во время голосования; голосование"
+  },
+  {
+   "word": "division",
+   "path": "meanings[5]",
+   "kind": "empty_examples",
+   "value": "часть, раздел"
+  },
+  {
+   "word": "division",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "отдел"
+  },
+  {
+   "word": "division",
+   "path": "meanings[7]",
+   "kind": "empty_examples",
+   "value": "перегородка; межа, граница; барьер"
+  },
+  {
+   "word": "division",
+   "path": "meanings[8]",
+   "kind": "empty_examples",
+   "value": "административный или избирательный округ"
+  },
+  {
+   "word": "division",
+   "path": "meanings[9]",
+   "kind": "empty_examples",
+   "value": "классификация, деление"
+  },
+  {
+   "word": "division",
+   "path": "meanings[10]",
+   "kind": "empty_examples",
+   "value": "дивизия"
+  },
+  {
+   "word": "division",
+   "path": "meanings[11]",
+   "kind": "empty_examples",
+   "value": "дивизион"
+  },
+  {
+   "word": "evening",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "word": "evening",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "вечер"
+  },
+  {
+   "word": "evening",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "вечеринка, вечер"
+  },
+  {
+   "word": "flight",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    4,
+    10,
+    15
+   ]
+  },
+  {
+   "word": "flight",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "перелёт"
+  },
+  {
+   "word": "flight",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "рейс"
+  },
+  {
+   "word": "flight",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "стая (птиц, насекомых)"
+  },
+  {
+   "word": "flight",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "лестничный марш; пролёт лестницы"
+  },
+  {
+   "word": "flight",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "расстояние полёта, перелёта"
+  },
+  {
+   "word": "flight",
+   "path": "meanings[7]",
+   "kind": "empty_examples",
+   "value": "град (стрел, пуль и т. п.) залп"
+  },
+  {
+   "word": "flight",
+   "path": "meanings[8]",
+   "kind": "empty_examples",
+   "value": "быстрое течение (времени)"
+  },
+  {
+   "word": "flight",
+   "path": "meanings[9]",
+   "kind": "empty_examples",
+   "value": "звено (самолётов)"
+  },
+  {
+   "word": "flight",
+   "path": "meanings[10]",
+   "kind": "empty_examples",
+   "value": "выводок (птиц)"
+  },
+  {
+   "word": "flight",
+   "path": "meanings[11]",
+   "kind": "empty_examples",
+   "value": "ряд барьеров (на скачках)"
+  },
+  {
+   "word": "flight",
+   "path": "meanings[12]",
+   "kind": "empty_examples",
+   "value": "ряд шлюзов (на канале)"
+  },
+  {
+   "word": "flight",
+   "path": "meanings[14]",
+   "kind": "empty_examples",
+   "value": "совершать перелёт; слетаться (о стае птиц)"
+  },
+  {
+   "word": "flight",
+   "path": "phrases[0]",
+   "kind": "phrase_empty_examples",
+   "value": "in the first flight"
+  },
+  {
+   "word": "flight",
+   "path": "meanings[13].translation",
+   "kind": "mixed_latin_in_ru",
+   "value": "в роли определения: flight path; направление полёта (самолёта); траектория полёта"
+  },
+  {
+   "word": "freedom",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "word": "freedom",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "свобода, независимость"
+  },
+  {
+   "word": "freedom",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "свободное пользование"
+  },
+  {
+   "word": "heat",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    4,
+    11,
+    12
+   ]
+  },
+  {
+   "word": "heat",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "жара, зной"
+  },
+  {
+   "word": "heat",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "жар"
+  },
+  {
+   "word": "heat",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "теплота"
+  },
+  {
+   "word": "heat",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "нагрев, накал"
+  },
+  {
+   "word": "heat",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "теплота чувств"
+  },
+  {
+   "word": "heat",
+   "path": "meanings[5]",
+   "kind": "empty_examples",
+   "value": "пыл, раздражение, гнев"
+  },
+  {
+   "word": "heat",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "разгар, накал"
+  },
+  {
+   "word": "heat",
+   "path": "meanings[8]",
+   "kind": "empty_examples",
+   "value": "при мн. ч.: отборочные соревнования"
+  },
+  {
+   "word": "heat",
+   "path": "meanings[9]",
+   "kind": "empty_examples",
+   "value": "период течки (у животных)"
+  },
+  {
+   "word": "heat",
+   "path": "meanings[10]",
+   "kind": "empty_examples",
+   "value": "нагревать(ся); разогревать; подогревать (часто heat up); согревать(ся)"
+  },
+  {
+   "word": "heat",
+   "path": "meanings[11]",
+   "kind": "empty_examples",
+   "value": "накаливать, накаляться"
+  },
+  {
+   "word": "heat",
+   "path": "meanings[12]",
+   "kind": "empty_examples",
+   "value": "нагревать, топить, согревать"
+  },
+  {
+   "word": "heat",
+   "path": "meanings[13]",
+   "kind": "empty_examples",
+   "value": "разгорячить; горячить; раздражать"
+  },
+  {
+   "word": "heat",
+   "path": "meanings[10].translation",
+   "kind": "mixed_latin_in_ru",
+   "value": "нагревать(ся); разогревать; подогревать (часто heat up); согревать(ся)"
+  },
+  {
+   "word": "interview",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "word": "interview",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "собеседование при приёме на работу, поступлении в учебное заведение и т. п"
+  },
+  {
+   "word": "interview",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "интервью (в газете)"
+  },
+  {
+   "word": "interview",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "иметь беседу, интервью; интервьюировать"
+  },
+  {
+   "word": "library",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2
+   ]
+  },
+  {
+   "word": "location",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2
+   ]
+  },
+  {
+   "word": "location",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "определение места (чего-либо); обнаружение, нахождение"
+  },
+  {
+   "word": "location",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "размещение; дислокация"
+  },
+  {
+   "word": "location",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "районы, отведённые для туземцев (в Южной Африке)"
+  },
+  {
+   "word": "location",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "поселение (на жительство)"
+  },
+  {
+   "word": "location",
+   "path": "meanings[5]",
+   "kind": "empty_examples",
+   "value": "сдача внаём"
+  },
+  {
+   "word": "location",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "ферма (в Австралии)"
+  },
+  {
+   "word": "murder",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "word": "murder",
+   "path": "meanings[0]",
+   "kind": "empty_examples",
+   "value": "убийство"
+  },
+  {
+   "word": "murder",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "убивать, совершать убийство"
+  },
+  {
+   "word": "murder",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "губить (плохим исполнением произведение и т. п.); коверкать (иностранный язык)"
+  },
+  {
+   "word": "murder",
+   "path": "phrases[0]",
+   "kind": "phrase_empty_examples",
+   "value": "to cry blue murder"
+  },
+  {
+   "word": "murder",
+   "path": "phrases[1]",
+   "kind": "phrase_empty_examples",
+   "value": "murder will out"
+  },
+  {
+   "word": "queen",
+   "path": "meanings",
+   "kind": "primary_count",
+   "value": [
+    1,
+    2,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "word": "queen",
+   "path": "meanings[1]",
+   "kind": "empty_examples",
+   "value": "матка (у пчёл)"
+  },
+  {
+   "word": "queen",
+   "path": "meanings[2]",
+   "kind": "empty_examples",
+   "value": "ферзь"
+  },
+  {
+   "word": "queen",
+   "path": "meanings[3]",
+   "kind": "empty_examples",
+   "value": "дама"
+  },
+  {
+   "word": "queen",
+   "path": "meanings[4]",
+   "kind": "empty_examples",
+   "value": "гомосексуалист (особ. пассивный)"
+  },
+  {
+   "word": "queen",
+   "path": "meanings[6]",
+   "kind": "empty_examples",
+   "value": "делать королевой"
+  },
+  {
+   "word": "queen",
+   "path": "meanings[8]",
+   "kind": "empty_examples",
+   "value": "проводить пешку или проходить в ферзи"
+  },
+  {
+   "word": "queen",
+   "path": "phrases[0]",
+   "kind": "phrase_empty_examples",
+   "value": "queen of hearts"
+  }
+ ],
+ "summary": [
+  {
+   "word": "marriage",
+   "frequency_rank": 1003,
+   "meanings": 6,
+   "phrases": 0,
+   "flags": 5
+  },
+  {
+   "word": "necessary",
+   "frequency_rank": 1004,
+   "meanings": 5,
+   "phrases": 0,
+   "flags": 5
+  },
+  {
+   "word": "rich",
+   "frequency_rank": 1005,
+   "meanings": 10,
+   "phrases": 0,
+   "flags": 7
+  },
+  {
+   "word": "skin",
+   "frequency_rank": 1006,
+   "meanings": 10,
+   "phrases": 4,
+   "flags": 14
+  },
+  {
+   "word": "sweet",
+   "frequency_rank": 1007,
+   "meanings": 14,
+   "phrases": 2,
+   "flags": 12
+  },
+  {
+   "word": "thus",
+   "frequency_rank": 1008,
+   "meanings": 2,
+   "phrases": 0,
+   "flags": 2
+  },
+  {
+   "word": "touch",
+   "frequency_rank": 1009,
+   "meanings": 29,
+   "phrases": 10,
+   "flags": 24
+  },
+  {
+   "word": "yesterday",
+   "frequency_rank": 1010,
+   "meanings": 3,
+   "phrases": 0,
+   "flags": 2
+  },
+  {
+   "word": "closed",
+   "frequency_rank": 1011,
+   "meanings": 4,
+   "phrases": 0,
+   "flags": 3
+  },
+  {
+   "word": "damage",
+   "frequency_rank": 1012,
+   "meanings": 6,
+   "phrases": 0,
+   "flags": 5
+  },
+  {
+   "word": "directly",
+   "frequency_rank": 1013,
+   "meanings": 5,
+   "phrases": 0,
+   "flags": 6
+  },
+  {
+   "word": "disease",
+   "frequency_rank": 1014,
+   "meanings": 1,
+   "phrases": 0,
+   "flags": 1
+  },
+  {
+   "word": "doctor",
+   "frequency_rank": 1015,
+   "meanings": 12,
+   "phrases": 0,
+   "flags": 12
+  },
+  {
+   "word": "driving",
+   "frequency_rank": 1018,
+   "meanings": 8,
+   "phrases": 0,
+   "flags": 9
+  },
+  {
+   "word": "gay",
+   "frequency_rank": 1020,
+   "meanings": 5,
+   "phrases": 0,
+   "flags": 5
+  },
+  {
+   "word": "glad",
+   "frequency_rank": 1021,
+   "meanings": 4,
+   "phrases": 0,
+   "flags": 4
+  },
+  {
+   "word": "grow",
+   "frequency_rank": 1022,
+   "meanings": 5,
+   "phrases": 8,
+   "flags": 14
+  },
+  {
+   "word": "machine",
+   "frequency_rank": 1023,
+   "meanings": 11,
+   "phrases": 0,
+   "flags": 10
+  },
+  {
+   "word": "notice",
+   "frequency_rank": 1024,
+   "meanings": 8,
+   "phrases": 1,
+   "flags": 7
+  },
+  {
+   "word": "overall",
+   "frequency_rank": 1025,
+   "meanings": 6,
+   "phrases": 0,
+   "flags": 5
+  },
+  {
+   "word": "planning",
+   "frequency_rank": 1026,
+   "meanings": 1,
+   "phrases": 0,
+   "flags": 0
+  },
+  {
+   "word": "professor",
+   "frequency_rank": 1027,
+   "meanings": 3,
+   "phrases": 0,
+   "flags": 4
+  },
+  {
+   "word": "sit",
+   "frequency_rank": 1028,
+   "meanings": 15,
+   "phrases": 10,
+   "flags": 25
+  },
+  {
+   "word": "trip",
+   "frequency_rank": 1029,
+   "meanings": 18,
+   "phrases": 0,
+   "flags": 16
+  },
+  {
+   "word": "associated",
+   "frequency_rank": 1030,
+   "meanings": 2,
+   "phrases": 0,
+   "flags": 2
+  },
+  {
+   "word": "basic",
+   "frequency_rank": 1031,
+   "meanings": 2,
+   "phrases": 0,
+   "flags": 2
+  },
+  {
+   "word": "captain",
+   "frequency_rank": 1032,
+   "meanings": 13,
+   "phrases": 0,
+   "flags": 11
+  },
+  {
+   "word": "carry",
+   "frequency_rank": 1033,
+   "meanings": 24,
+   "phrases": 10,
+   "flags": 26
+  },
+  {
+   "word": "crime",
+   "frequency_rank": 1034,
+   "meanings": 3,
+   "phrases": 0,
+   "flags": 3
+  },
+  {
+   "word": "effective",
+   "frequency_rank": 1035,
+   "meanings": 8,
+   "phrases": 0,
+   "flags": 5
+  },
+  {
+   "word": "explain",
+   "frequency_rank": 1036,
+   "meanings": 2,
+   "phrases": 1,
+   "flags": 4
+  },
+  {
+   "word": "fully",
+   "frequency_rank": 1037,
+   "meanings": 1,
+   "phrases": 0,
+   "flags": 0
+  },
+  {
+   "word": "highly",
+   "frequency_rank": 1038,
+   "meanings": 4,
+   "phrases": 0,
+   "flags": 3
+  },
+  {
+   "word": "male",
+   "frequency_rank": 1039,
+   "meanings": 4,
+   "phrases": 0,
+   "flags": 3
+  },
+  {
+   "word": "plant",
+   "frequency_rank": 1040,
+   "meanings": 18,
+   "phrases": 2,
+   "flags": 18
+  },
+  {
+   "word": "reality",
+   "frequency_rank": 1041,
+   "meanings": 4,
+   "phrases": 0,
+   "flags": 4
+  },
+  {
+   "word": "spot",
+   "frequency_rank": 1042,
+   "meanings": 20,
+   "phrases": 4,
+   "flags": 16
+  },
+  {
+   "word": "winter",
+   "frequency_rank": 1043,
+   "meanings": 7,
+   "phrases": 0,
+   "flags": 6
+  },
+  {
+   "word": "worse",
+   "frequency_rank": 1044,
+   "meanings": 3,
+   "phrases": 2,
+   "flags": 5
+  },
+  {
+   "word": "advice",
+   "frequency_rank": 1045,
+   "meanings": 4,
+   "phrases": 0,
+   "flags": 3
+  },
+  {
+   "word": "agreement",
+   "frequency_rank": 1046,
+   "meanings": 3,
+   "phrases": 0,
+   "flags": 3
+  },
+  {
+   "word": "award",
+   "frequency_rank": 1047,
+   "meanings": 4,
+   "phrases": 0,
+   "flags": 4
+  },
+  {
+   "word": "block",
+   "frequency_rank": 1048,
+   "meanings": 24,
+   "phrases": 1,
+   "flags": 23
+  },
+  {
+   "word": "broken",
+   "frequency_rank": 1049,
+   "meanings": 9,
+   "phrases": 1,
+   "flags": 8
+  },
+  {
+   "word": "challenge",
+   "frequency_rank": 1050,
+   "meanings": 12,
+   "phrases": 0,
+   "flags": 10
+  },
+  {
+   "word": "comment",
+   "frequency_rank": 1051,
+   "meanings": 4,
+   "phrases": 0,
+   "flags": 4
+  },
+  {
+   "word": "equipment",
+   "frequency_rank": 1052,
+   "meanings": 4,
+   "phrases": 0,
+   "flags": 5
+  },
+  {
+   "word": "eventually",
+   "frequency_rank": 1053,
+   "meanings": 1,
+   "phrases": 0,
+   "flags": 1
+  },
+  {
+   "word": "holy",
+   "frequency_rank": 1054,
+   "meanings": 4,
+   "phrases": 0,
+   "flags": 3
+  },
+  {
+   "word": "killing",
+   "frequency_rank": 1055,
+   "meanings": 7,
+   "phrases": 0,
+   "flags": 8
+  },
+  {
+   "word": "excuse",
+   "frequency_rank": 1056,
+   "meanings": 6,
+   "phrases": 1,
+   "flags": 5
+  },
+  {
+   "word": "nation",
+   "frequency_rank": 1056,
+   "meanings": 5,
+   "phrases": 0,
+   "flags": 5
+  },
+  {
+   "word": "otherwise",
+   "frequency_rank": 1057,
+   "meanings": 4,
+   "phrases": 0,
+   "flags": 2
+  },
+  {
+   "word": "primary",
+   "frequency_rank": 1058,
+   "meanings": 9,
+   "phrases": 0,
+   "flags": 8
+  },
+  {
+   "word": "purpose",
+   "frequency_rank": 1059,
+   "meanings": 4,
+   "phrases": 0,
+   "flags": 1
+  },
+  {
+   "word": "responsible",
+   "frequency_rank": 1060,
+   "meanings": 4,
+   "phrases": 0,
+   "flags": 3
+  },
+  {
+   "word": "shop",
+   "frequency_rank": 1061,
+   "meanings": 9,
+   "phrases": 3,
+   "flags": 10
+  },
+  {
+   "word": "sick",
+   "frequency_rank": 1062,
+   "meanings": 9,
+   "phrases": 0,
+   "flags": 7
+  },
+  {
+   "word": "teacher",
+   "frequency_rank": 1063,
+   "meanings": 1,
+   "phrases": 0,
+   "flags": 1
+  },
+  {
+   "word": "theory",
+   "frequency_rank": 1064,
+   "meanings": 3,
+   "phrases": 0,
+   "flags": 2
+  },
+  {
+   "word": "agency",
+   "frequency_rank": 1065,
+   "meanings": 5,
+   "phrases": 0,
+   "flags": 5
+  },
+  {
+   "word": "avoid",
+   "frequency_rank": 1066,
+   "meanings": 3,
+   "phrases": 0,
+   "flags": 4
+  },
+  {
+   "word": "camera",
+   "frequency_rank": 1067,
+   "meanings": 4,
+   "phrases": 0,
+   "flags": 5
+  },
+  {
+   "word": "cell",
+   "frequency_rank": 1069,
+   "meanings": 12,
+   "phrases": 0,
+   "flags": 12
+  },
+  {
+   "word": "coast",
+   "frequency_rank": 1070,
+   "meanings": 8,
+   "phrases": 0,
+   "flags": 9
+  },
+  {
+   "word": "drug",
+   "frequency_rank": 1071,
+   "meanings": 9,
+   "phrases": 0,
+   "flags": 7
+  },
+  {
+   "word": "economy",
+   "frequency_rank": 1072,
+   "meanings": 4,
+   "phrases": 0,
+   "flags": 4
+  },
+  {
+   "word": "environment",
+   "frequency_rank": 1073,
+   "meanings": 2,
+   "phrases": 0,
+   "flags": 3
+  },
+  {
+   "word": "executive",
+   "frequency_rank": 1074,
+   "meanings": 5,
+   "phrases": 0,
+   "flags": 3
+  },
+  {
+   "word": "foot",
+   "frequency_rank": 1075,
+   "meanings": 8,
+   "phrases": 4,
+   "flags": 8
+  },
+  {
+   "word": "hall",
+   "frequency_rank": 1076,
+   "meanings": 9,
+   "phrases": 0,
+   "flags": 8
+  },
+  {
+   "word": "mass",
+   "frequency_rank": 1077,
+   "meanings": 9,
+   "phrases": 0,
+   "flags": 8
+  },
+  {
+   "word": "meaning",
+   "frequency_rank": 1078,
+   "meanings": 2,
+   "phrases": 0,
+   "flags": 2
+  },
+  {
+   "word": "mission",
+   "frequency_rank": 1079,
+   "meanings": 12,
+   "phrases": 0,
+   "flags": 12
+  },
+  {
+   "word": "nine",
+   "frequency_rank": 1080,
+   "meanings": 4,
+   "phrases": 4,
+   "flags": 10
+  },
+  {
+   "word": "politics",
+   "frequency_rank": 1081,
+   "meanings": 4,
+   "phrases": 0,
+   "flags": 3
+  },
+  {
+   "word": "pop",
+   "frequency_rank": 1082,
+   "meanings": 13,
+   "phrases": 5,
+   "flags": 17
+  },
+  {
+   "word": "Saturday",
+   "frequency_rank": 1083,
+   "meanings": 1,
+   "phrases": 0,
+   "flags": 1
+  },
+  {
+   "word": "status",
+   "frequency_rank": 1084,
+   "meanings": 3,
+   "phrases": 0,
+   "flags": 4
+  },
+  {
+   "word": "therefore",
+   "frequency_rank": 1085,
+   "meanings": 1,
+   "phrases": 0,
+   "flags": 1
+  },
+  {
+   "word": "trial",
+   "frequency_rank": 1086,
+   "meanings": 7,
+   "phrases": 0,
+   "flags": 3
+  },
+  {
+   "word": "truly",
+   "frequency_rank": 1087,
+   "meanings": 5,
+   "phrases": 0,
+   "flags": 6
+  },
+  {
+   "word": "weather",
+   "frequency_rank": 1088,
+   "meanings": 7,
+   "phrases": 6,
+   "flags": 14
+  },
+  {
+   "word": "activity",
+   "frequency_rank": 1089,
+   "meanings": 3,
+   "phrases": 0,
+   "flags": 3
+  },
+  {
+   "word": "app",
+   "frequency_rank": 1090,
+   "meanings": 1,
+   "phrases": 0,
+   "flags": 1
+  },
+  {
+   "word": "application",
+   "frequency_rank": 1091,
+   "meanings": 5,
+   "phrases": 0,
+   "flags": 5
+  },
+  {
+   "word": "coffee",
+   "frequency_rank": 1092,
+   "meanings": 1,
+   "phrases": 0,
+   "flags": 0
+  },
+  {
+   "word": "complex",
+   "frequency_rank": 1093,
+   "meanings": 6,
+   "phrases": 0,
+   "flags": 5
+  },
+  {
+   "word": "condition",
+   "frequency_rank": 1094,
+   "meanings": 13,
+   "phrases": 0,
+   "flags": 8
+  },
+  {
+   "word": "division",
+   "frequency_rank": 1095,
+   "meanings": 12,
+   "phrases": 0,
+   "flags": 13
+  },
+  {
+   "word": "evening",
+   "frequency_rank": 1096,
+   "meanings": 3,
+   "phrases": 0,
+   "flags": 3
+  },
+  {
+   "word": "flight",
+   "frequency_rank": 1097,
+   "meanings": 15,
+   "phrases": 1,
+   "flags": 15
+  },
+  {
+   "word": "freedom",
+   "frequency_rank": 1098,
+   "meanings": 4,
+   "phrases": 0,
+   "flags": 3
+  },
+  {
+   "word": "heat",
+   "frequency_rank": 1099,
+   "meanings": 14,
+   "phrases": 0,
+   "flags": 15
+  },
+  {
+   "word": "interview",
+   "frequency_rank": 1100,
+   "meanings": 4,
+   "phrases": 0,
+   "flags": 4
+  },
+  {
+   "word": "library",
+   "frequency_rank": 1101,
+   "meanings": 2,
+   "phrases": 0,
+   "flags": 1
+  },
+  {
+   "word": "located",
+   "frequency_rank": 1102,
+   "meanings": 1,
+   "phrases": 0,
+   "flags": 0
+  },
+  {
+   "word": "location",
+   "frequency_rank": 1103,
+   "meanings": 7,
+   "phrases": 0,
+   "flags": 7
+  },
+  {
+   "word": "murder",
+   "frequency_rank": 1104,
+   "meanings": 3,
+   "phrases": 2,
+   "flags": 6
+  },
+  {
+   "word": "queen",
+   "frequency_rank": 1105,
+   "meanings": 9,
+   "phrases": 1,
+   "flags": 8
+  }
+ ],
+ "note": "Deterministic preflight only; article-level source review pending."
+}

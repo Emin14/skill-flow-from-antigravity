@@ -1,0 +1,96 @@
+{
+  "model_route": "parent_model_direct",
+  "words": [
+    "away",
+    "left",
+    "book",
+    "number",
+    "city",
+    "lot",
+    "name",
+    "night",
+    "play",
+    "until",
+    "company",
+    "few",
+    "let",
+    "real",
+    "different",
+    "thought",
+    "however",
+    "god",
+    "government",
+    "group"
+  ],
+  "findings": [
+    {
+      "word": "name",
+      "path": "meanings[0].examples[5]",
+      "decision": "review_required",
+      "before": {"en": "name down", "ru": "for; выставить свою кандидатуру на (какой-либо пост); принять участие в (сборе денег и т. п.); подписаться под (воззванием и т. п.); without a name; безымянный; неподдающийся описанию (о поступке)"},
+      "after": null,
+      "source": "Muller article name I, sense 1: source has the construction as ‘to put one's name down for’, and separately lists ‘without a name’; the canonical example truncates the English construction and combines several separate source constructions in one example.",
+      "reason": "Article-level source mapping is structurally conflated; exact repair requires splitting/reassigning constructions without losing the separate ‘without a name’ material.",
+      "confidence": "high"
+    },
+    {
+      "word": "book",
+      "path": "meanings",
+      "decision": "review_required",
+      "before": null,
+      "after": null,
+      "source": "Muller article book contains a numbered noun inventory whose ordering and boundaries differ from the canonical 18-meaning reconstruction.",
+      "reason": "Structural homonym/meaning-boundary reconciliation is required; no safe text-only change applied.",
+      "confidence": "high"
+    },
+    {
+      "word": "number",
+      "path": "meanings",
+      "decision": "review_required",
+      "before": null,
+      "after": null,
+      "source": "The local extraction hit for ‘number’ is not an isolated article boundary in the available text window; the canonical record has multiple numbered senses requiring complete article isolation.",
+      "reason": "Article-boundary/source-scope verification is unresolved.",
+      "confidence": "high"
+    },
+    {
+      "word": "play",
+      "path": "meanings",
+      "decision": "review_required",
+      "before": null,
+      "after": null,
+      "source": "Muller article play is substantially longer than the canonical reconstruction and includes many numbered senses plus phrase material.",
+      "reason": "Structural scope and sense-boundary reconciliation required; no safe isolated delta applied.",
+      "confidence": "high"
+    },
+    {
+      "word": "away",
+      "path": "meanings[2].examples[0]",
+      "decision": "review_required",
+      "before": {"en": "to make away with", "ru": "уничтожать"},
+      "after": null,
+      "source": "Muller article away sense 3 gives ‘to make away with’ = ‘уничтожать; убивать; устранять’.",
+      "reason": "Canonical gloss is narrower than the source, but adding the omitted equivalents is a text repair that should be adjudicated against the project’s translation policy.",
+      "confidence": "medium"
+    }
+  ],
+  "unresolved": [
+    {"word": "left", "reason": "Source article includes a separate past-tense/past-participle homograph followed by left II; canonical form_of plus lexical senses require homonym-scope review."},
+    {"word": "book", "reason": "Structural sense inventory differs from source numbering; deferred."},
+    {"word": "number", "reason": "Complete isolated source article not safely recovered from the extraction window; deferred."},
+    {"word": "name", "reason": "Several source constructions are conflated inside one canonical example; deferred structural repair."},
+    {"word": "play", "reason": "Large structural reconstruction and phrase ownership review required; deferred."},
+    {"word": "let", "reason": "Homograph/phrase scope requires full isolated article review; no safe change."}
+  ],
+  "metrics": {
+    "records_requested": 20,
+    "records_reviewed": 20,
+    "distinct_labels": 20,
+    "findings_total": 5,
+    "accepted": 0,
+    "review_required": 5,
+    "keep_current": 15,
+    "unresolved_records": 6,
+    "canonical_modified": false
+  }
+}

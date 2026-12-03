@@ -1,0 +1,238 @@
+{
+  "model_route": "parent_model_direct_read_only",
+  "words": [
+    "research",
+    "room",
+    "several",
+    "university",
+    "win",
+    "wrong",
+    "along",
+    "draw",
+    "anyone",
+    "else",
+    "girl",
+    "matter",
+    "figure",
+    "pretty",
+    "remember",
+    "bit",
+    "friend",
+    "hit",
+    "nice",
+    "probably"
+  ],
+  "findings": [
+    {
+      "word": "research",
+      "path": "meanings[2].register",
+      "decision": "accept_candidate",
+      "before": ["научное"],
+      "after": [],
+      "reason": "The source marks sense 3 as attributive (attr.) and gives исследовательский/research work, but does not mark it as scientific. The broad register label is unsupported.",
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": 148665,
+        "quote": "research ... 3) attr. исследовательский; ~ work (научно-)исследовательская работа"
+      }
+    },
+    {
+      "word": "draw",
+      "path": "meanings[2].register",
+      "decision": "accept_candidate",
+      "before": ["спортивное"],
+      "after": [],
+      "reason": "The source gives the noun sense as игра вничью, ничья without a sports register marker. The register is not source-backed at the broad meaning level.",
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": 49380,
+        "quote": "draw ... 5) игра вничью, ничья"
+      }
+    },
+    {
+      "word": "draw",
+      "path": "meanings[3].register",
+      "decision": "accept_candidate",
+      "before": ["театр"],
+      "after": [],
+      "reason": "The source defines this noun sense as то, что привлекает, нравится; приманка and illustrates it with the play-is-a-draw construction, but does not label the sense театр.",
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": 49380,
+        "quote": "draw ... 2) то, что привлекает, нравится; приманка; the play is a ~ эта пьеса имеет успех"
+      }
+    },
+    {
+      "word": "draw",
+      "path": "meanings[5].register",
+      "decision": "accept_candidate",
+      "before": [],
+      "after": ["американский английский"],
+      "reason": "The source explicitly marks the bridge sense as American (амер. разводная часть моста). The canonical translation is the corresponding sense, so its missing regional register is a scalar omission.",
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": 49380,
+        "quote": "draw ... 8) амер. разводная часть моста"
+      }
+    },
+    {
+      "word": "nice",
+      "path": "meanings[4].register",
+      "decision": "accept_candidate",
+      "before": ["жаргон"],
+      "after": [],
+      "reason": "The source lists sense 5 simply as сладкий, вкусный and supplies no slang marker. This is the known false register extraction class, not a source-backed slang label.",
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": 112814,
+        "quote": "nice ... 5) сладкий, вкусный"
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "word": "room",
+      "type": "review_required",
+      "scope": "article-level structure",
+      "reason": "The canonical record splits the compact source noun/verb article into seven meanings and adds construction detail; no further scalar correction is safe without full mapping."
+    },
+    {
+      "word": "win",
+      "type": "review_required",
+      "scope": "article-level sense and phrase structure",
+      "reason": "The canonical record expands the source verb into several construction-specific meanings and phrases; ownership and register changes require structural adjudication."
+    },
+    {
+      "word": "wrong",
+      "type": "review_required",
+      "scope": "article-level sense splitting",
+      "reason": "The source groups adjective senses differently from the canonical record and places several constructions under one numbered block; no safe scalar change accepted."
+    },
+    {
+      "word": "along",
+      "type": "review_required",
+      "scope": "article-level phrase and register scope",
+      "reason": "The source has a dense adverb/preposition article with many phrase blocks; the geological construction and phrase ownership need structural review."
+    },
+    {
+      "word": "draw",
+      "type": "review_required",
+      "scope": "article-level sense mapping",
+      "reason": "The source draw article has substantially different numbering and grouping from the canonical record; accepted register-only deltas do not resolve the structural mapping."
+    },
+    {
+      "word": "matter",
+      "type": "review_required",
+      "scope": "article-level phrase/meaning structure",
+      "reason": "The canonical record separates source constructions into meanings and phrases, including no matter and what's the matter; no additional scalar correction accepted."
+    },
+    {
+      "word": "figure",
+      "type": "review_required",
+      "scope": "article-level sense ordering and phrase structure",
+      "reason": "The source orders and groups figure senses differently, and figure of speech/cut a figure are represented as separate phrase records; no scalar correction accepted."
+    },
+    {
+      "word": "pretty",
+      "type": "review_required",
+      "scope": "article-level register and phrase structure",
+      "reason": "The source has three POS blocks and construction-specific register markings; no additional scalar correction accepted."
+    },
+    {
+      "word": "hit",
+      "type": "review_required",
+      "scope": "construction-level register scope",
+      "reason": "The source marks sports only on the below-the-belt construction, while the canonical sports register is attached to the broad hit meaning. This requires phrase/meaning scope repair, not a blind scalar deletion."
+    },
+    {
+      "word": "bit",
+      "type": "review_required",
+      "scope": "homonym/article-level structure",
+      "reason": "The source separates bit I, bit II, bit III, and bit IV; the canonical record combines the noun senses and the past-form/binary homonyms."
+    },
+    {
+      "word": "friend",
+      "type": "review_required",
+      "scope": "article-level POS/register structure",
+      "reason": "The source marks the verb poetic and the canonical record retains it, but the compact source article and phrase inventory require full article-level read-back before any further change."
+    },
+    {
+      "word": "girl",
+      "type": "review_required",
+      "scope": "article-level register and attributive structure",
+      "reason": "The source has construction-level old/derogatory/affectionate material beyond the canonical eight meanings; no scalar correction accepted."
+    },
+    {
+      "word": "research",
+      "type": "review_required",
+      "scope": "article-level POS/attributive structure",
+      "reason": "The source article has noun, attributive, and verb blocks; the accepted register correction does not adjudicate the canonical POS/translation mapping."
+    },
+    {
+      "word": "several",
+      "type": "review_required",
+      "scope": "article-level POS structure",
+      "reason": "The source has adjective and noun blocks with multiple constructions; no safe scalar correction accepted."
+    },
+    {
+      "word": "university",
+      "type": "review_required",
+      "scope": "article-level attributive structure",
+      "reason": "The source marks the final block attr.; the canonical adjective mapping is plausible but should be handled as structural POS review, not an unverified scalar change."
+    },
+    {
+      "word": "anyone",
+      "type": "review_required",
+      "scope": "article-level pronoun structure",
+      "reason": "The source includes pronoun indef. marking and the canonical record omits it; this is schema/metadata scope rather than a safe translation correction."
+    },
+    {
+      "word": "else",
+      "type": "review_required",
+      "scope": "article-level POS/construction structure",
+      "reason": "The source distinguishes adverb and pronoun blocks; canonical construction grouping requires structural review."
+    },
+    {
+      "word": "remember",
+      "type": "review_required",
+      "scope": "article-level construction structure",
+      "reason": "The source article is compact but has three distinct verb constructions; no scalar correction accepted."
+    },
+    {
+      "word": "nice",
+      "type": "review_required",
+      "scope": "article-level register/POS structure",
+      "reason": "The source has twelve adjective senses with an obsolete final sense and construction-level nice and; the accepted register correction does not resolve broader structure."
+    },
+    {
+      "word": "probably",
+      "type": "review_required",
+      "scope": "article boundary",
+      "reason": "The source article is a short standalone adverb immediately followed by probate; no scalar defect established, but article-level boundary was checked and retained."
+    }
+  ],
+  "metrics": {
+    "records_requested": 20,
+    "records_audited": 20,
+    "distinct_words_audited": 20,
+    "article_level_checks": {
+      "pos": 20,
+      "meaning_boundaries": 20,
+      "primary_visibility": 20,
+      "examples": 20,
+      "phrases": 20,
+      "contamination": 20,
+      "source_marked_errors": 20,
+      "english_russian_malformedness": 20
+    },
+    "keep_current_records": 0,
+    "records_with_findings": 3,
+    "accept_candidate_count": 5,
+    "review_required_count": 20,
+    "unresolved_count": 20,
+    "canonical_modified": false,
+    "source_file": "tmp/muller_full_text.txt",
+    "canonical_file": "src/data/oxford_5000.json",
+    "input_file": "dictionary_audit_cycles/recheck_first500_2026-11-24/batch_19/input.json"
+  }
+}

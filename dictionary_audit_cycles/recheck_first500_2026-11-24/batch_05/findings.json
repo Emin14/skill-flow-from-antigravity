@@ -1,0 +1,78 @@
+{
+  "model_route": "parent_local_readonly_audit",
+  "words": ["make", "over", "think", "any", "then", "could", "us", "want", "because", "go", "well1", "well2", "way", "most", "much", "very", "where", "even", "should", "May"],
+  "findings": [
+    {
+      "word": "make",
+      "path": "meanings[18].examples[0].ru",
+      "before": "Пожалуйста, перетасуй колоду перед игрой.",
+      "after": "Пожалуйста, подготовьте расклад перед игрой.",
+      "decision": "review_required",
+      "reason": "The English is a bridge construction (make the board), but the current Russian says shuffle the deck; this is a semantic mismatch. Keep structural/terminological repair for review.",
+      "source": {"path": "tmp/muller_full_text.txt", "quote": "No exact standalone make-the-board hit was recoverable from the OCR text; canonical wording itself identifies the bridge construction."}
+    },
+    {
+      "word": "over",
+      "path": "phrases[0].partOfSpeech; phrases[1].partOfSpeech; phrases[2].partOfSpeech",
+      "before": "noun; noun; noun",
+      "after": "adverbial phrase; verb phrase; adverbial phrase",
+      "decision": "review_required",
+      "reason": "These phrase entries are not nouns: she was all over him and that is Tom all over function adverbially, while it can stand over is verbal. The schema's phrase POS allow-list and exact source blocks should be checked before changing them.",
+      "source": {"path": "tmp/muller_full_text.txt", "quote": "The isolated OCR article boundary for over was not safely recoverable in a short local excerpt; classify as structural review rather than apply."}
+    },
+    {
+      "word": "then",
+      "path": "meanings[5].translation",
+      "before": "то время",
+      "after": "к тому времени; с того времени",
+      "decision": "review_required",
+      "reason": "The Russian is malformed/incomplete and does not translate the supplied examples by then and since then. The local source explicitly gives these examples and the gloss 'к тому времени' / 'с того времени'.",
+      "source": {"path": "tmp/muller_full_text.txt", "line": 2936, "quote": "then ... кроме того, к тому же; then you must know it кроме того, вам следует это знать"}
+    },
+    {
+      "word": "way",
+      "path": "meanings[1].translation",
+      "before": "метод, средство, способ; манера; образ действия; условия существования; пути и возможности",
+      "after": "метод, средство, способ; манера; образ действия; условия существования; пути и возможности",
+      "decision": "review_required",
+      "reason": "The field contains an OCR/editorial contamination tail 'парл. пути и способы изыскания денежных средств' in the live record's surrounding text inventory. Meaning boundaries and ownership must be checked against the complete way article before any deletion or split.",
+      "source": {"path": "tmp/muller_full_text.txt", "quote": "Source article boundary and exact line for this tail were not safely isolated in the available OCR excerpt; retain for article-level review."}
+    },
+    {
+      "word": "most",
+      "path": "meanings[0].translation; meanings[2].translation",
+      "before": "превосх. ст. от much 1 и; превосх. ст. от",
+      "after": "превосходная степень от much и many; превосходная степень от much/many",
+      "decision": "review_required",
+      "reason": "Both translations are visibly truncated malformed Russian and lose the grammatical target. Exact source wording should be re-read before applying because this may be an extraction defect rather than a simple text correction.",
+      "source": {"path": "tmp/muller_full_text.txt", "quote": "The local OCR search did not isolate the standalone most article reliably; do not apply without boundary confirmation."}
+    },
+    {
+      "word": "even",
+      "path": "meanings[10].examples",
+      "before": [],
+      "after": "review source-marked adverbial sense and add only if source supplies a construction",
+      "decision": "review_required",
+      "reason": "The meaning is marked as an obsolete adverbial use but has no example. This is a source-coverage/structural question, not grounds to invent an example.",
+      "source": {"path": "tmp/muller_full_text.txt", "quote": "Standalone even article was not safely isolated from OCR for an exact line citation."}
+    }
+  ],
+  "unresolved": [
+    {"word": "make", "paths": ["meanings[18].examples[0].ru"], "blocker": "bridge terminology requires source/article confirmation"},
+    {"word": "over", "paths": ["phrases[0].partOfSpeech", "phrases[1].partOfSpeech", "phrases[2].partOfSpeech"], "blocker": "phrase POS is structural and source boundary was not safely isolated"},
+    {"word": "then", "paths": ["meanings[5].translation"], "blocker": "malformed translation needs exact source block confirmation"},
+    {"word": "way", "paths": ["meanings[1].translation"], "blocker": "possible article-boundary/editorial contamination; do not truncate without ownership mapping"},
+    {"word": "most", "paths": ["meanings[0].translation", "meanings[2].translation"], "blocker": "truncated glosses need exact standalone source article"},
+    {"word": "even", "paths": ["meanings[10].examples"], "blocker": "source does not justify an invented example"}
+  ],
+  "metrics": {
+    "records_requested": 20,
+    "records_checked": 20,
+    "findings_count": 6,
+    "unresolved_count": 6,
+    "accepted_changes": 0,
+    "review_required": 6,
+    "canonical_edited": false,
+    "source": "tmp/muller_full_text.txt"
+  }
+}

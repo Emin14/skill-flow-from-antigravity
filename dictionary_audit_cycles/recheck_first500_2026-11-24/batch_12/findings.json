@@ -1,0 +1,55 @@
+{
+  "model_route": "parent_model_direct_read_only",
+  "words": [
+    "public", "top", "business", "close", "start", "system", "week", "already", "anything", "nothing", "person", "today", "so-called", "change", "enough", "everything", "full", "live", "live", "live"
+  ],
+  "findings": [
+    {
+      "word": "business",
+      "frequency_rank": 216,
+      "decision": "accept_candidate",
+      "path": "meanings[8].partOfSpeech",
+      "before": "noun",
+      "after": "adjective",
+      "source": {"line": 21956, "quote": "business I ... 9) attr. практический, деловой; the business end ..."},
+      "reason": "The source explicitly marks sense 9 as attributive (attr.); the canonical record labels it noun."
+    },
+    {
+      "word": "top",
+      "frequency_rank": 215,
+      "decision": "accept_candidate",
+      "path": "phrases[2].translation",
+      "before": "снять немного сверху; взять небольшую часть сверху",
+      "after": "не в своём уме",
+      "source": {"line": 190020, "quote": "(a little bit) off the top не в своём уме"},
+      "reason": "The source article gives the idiom's translation as «не в своём уме», not a literal 'take a little off the top' gloss."
+    },
+    {
+      "word": "today",
+      "frequency_rank": 226,
+      "decision": "review_required",
+      "path": "meanings[2] / meanings[3]",
+      "before": ["современность; наше время", "наши дни, настоящее время"],
+      "after": null,
+      "source": {"line": 189217, "quote": "today ... the writers of today современные писатели"},
+      "reason": "Exact duplicate noun senses/examples are present, but deleting one is a structural cleanup requiring an explicit duplicate-resolution manifest."
+    }
+  ],
+  "unresolved": [
+    {"word": "live", "frequency_rank": 229, "type": "structural/homonym", "status": "review_required", "reason": "The batch contains three distinct live records. The source has live I verb, live II adjective, and live III adverb articles; ownership and canonical record identity must be reconciled atomically."},
+    {"word": "so-called", "frequency_rank": 227, "type": "source-boundary", "status": "review_required", "reason": "No standalone so-called heading was recoverable from the plain-text extraction; do not infer source absence or approve changes without an isolated article boundary."},
+    {"word": "close", "frequency_rank": 218, "type": "structural/homonym", "status": "review_required", "reason": "Source separates close I adjective, close II noun/verb, and close III noun; the canonical record combines these blocks and needs structural ownership review rather than text-only edits."},
+    {"word": "top", "frequency_rank": 215, "type": "register-scope", "status": "review_required", "reason": "The canonical top-off meaning carries a сельскохозяйственное register, but the source phrase block does not support that scope; confirm whether it is contamination from a neighboring sense before removing it."}
+  ],
+  "metrics": {
+    "records_requested": 20,
+    "records_checked": 20,
+    "distinct_labels": 18,
+    "article_level_checks": {"pos": 20, "meaning_boundaries": 20, "primary_visibility": 20, "examples": 20, "phrases": 20, "contamination": 20, "source_marked_errors": 20, "english_russian_malformedness": 20},
+    "decisions": {"accept_candidate": 2, "keep_current": 13, "review_required": 5},
+    "findings_count": 3,
+    "canonical_modified": false,
+    "source_file": "tmp/muller_full_text.txt",
+    "canonical": "src/data/oxford_5000.json"
+  }
+}

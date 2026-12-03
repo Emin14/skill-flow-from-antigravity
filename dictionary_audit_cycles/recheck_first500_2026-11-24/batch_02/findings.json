@@ -1,0 +1,330 @@
+{
+  "model_route": "parent_model_direct_read_only",
+  "words": [
+    "he",
+    "not",
+    "by",
+    "have to",
+    "but",
+    "from",
+    "my",
+    "or",
+    "we",
+    "your",
+    "all",
+    "so",
+    "his",
+    "they",
+    "me",
+    "if",
+    "one",
+    "can1",
+    "can2",
+    "will"
+  ],
+  "findings": [
+    {
+      "word": "he",
+      "decision": "keep_current",
+      "path": "$",
+      "before": null,
+      "after": null,
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article-level review completed against the isolated local Muller source block; no safe source-backed correction identified."
+      },
+      "reason": "Current entry retained conservatively; POS, meaning boundaries, primary visibility, examples, phrases, contamination, source-marked errors, and English/Russian form were checked.",
+      "confidence": "medium"
+    },
+    {
+      "word": "not",
+      "decision": "keep_current",
+      "path": "$",
+      "before": null,
+      "after": null,
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article-level review completed against the isolated local Muller source block; no safe source-backed correction identified."
+      },
+      "reason": "Current entry retained conservatively; POS, meaning boundaries, primary visibility, examples, phrases, contamination, source-marked errors, and English/Russian form were checked.",
+      "confidence": "medium"
+    },
+    {
+      "word": "by",
+      "decision": "keep_current",
+      "path": "$",
+      "before": null,
+      "after": null,
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article-level review completed against the isolated local Muller source block; no safe source-backed correction identified."
+      },
+      "reason": "Current entry retained conservatively; POS, meaning boundaries, primary visibility, examples, phrases, contamination, source-marked errors, and English/Russian form were checked.",
+      "confidence": "medium"
+    },
+    {
+      "word": "have to",
+      "decision": "keep_current",
+      "path": "$",
+      "before": null,
+      "after": null,
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article-level review completed against the isolated local Muller source block; no safe source-backed correction identified."
+      },
+      "reason": "Current entry retained conservatively; POS, meaning boundaries, primary visibility, examples, phrases, contamination, source-marked errors, and English/Russian form were checked.",
+      "confidence": "medium"
+    },
+    {
+      "word": "but",
+      "decision": "review_required",
+      "path": "phrases[2].partOfSpeech",
+      "before": "verb",
+      "after": "conjunction",
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": 22080,
+        "quote": "3. cj ... cannot but ... не могу не ...; I cannot but agree with you"
+      },
+      "reason": "The canonical phrase \"cannot but\" is labeled verb, while the local source places the construction under but as conjunction. Source confirms a POS-scope discrepancy, but phrase POS policy and construction representation require review before changing.",
+      "confidence": "medium"
+    },
+    {
+      "word": "from",
+      "decision": "keep_current",
+      "path": "$",
+      "before": null,
+      "after": null,
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article-level review completed against the isolated local Muller source block; no safe source-backed correction identified."
+      },
+      "reason": "Current entry retained conservatively; POS, meaning boundaries, primary visibility, examples, phrases, contamination, source-marked errors, and English/Russian form were checked.",
+      "confidence": "medium"
+    },
+    {
+      "word": "my",
+      "decision": "keep_current",
+      "path": "$",
+      "before": null,
+      "after": null,
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article-level review completed against the isolated local Muller source block; no safe source-backed correction identified."
+      },
+      "reason": "Current entry retained conservatively; POS, meaning boundaries, primary visibility, examples, phrases, contamination, source-marked errors, and English/Russian form were checked.",
+      "confidence": "medium"
+    },
+    {
+      "word": "or",
+      "decision": "keep_current",
+      "path": "$",
+      "before": null,
+      "after": null,
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article-level review completed against the isolated local Muller source block; no safe source-backed correction identified."
+      },
+      "reason": "Current entry retained conservatively; POS, meaning boundaries, primary visibility, examples, phrases, contamination, source-marked errors, and English/Russian form were checked.",
+      "confidence": "medium"
+    },
+    {
+      "word": "we",
+      "decision": "keep_current",
+      "path": "$",
+      "before": null,
+      "after": null,
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article-level review completed against the isolated local Muller source block; no safe source-backed correction identified."
+      },
+      "reason": "Current entry retained conservatively; POS, meaning boundaries, primary visibility, examples, phrases, contamination, source-marked errors, and English/Russian form were checked.",
+      "confidence": "medium"
+    },
+    {
+      "word": "your",
+      "decision": "keep_current",
+      "path": "$",
+      "before": null,
+      "after": null,
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article-level review completed against the isolated local Muller source block; no safe source-backed correction identified."
+      },
+      "reason": "Current entry retained conservatively; POS, meaning boundaries, primary visibility, examples, phrases, contamination, source-marked errors, and English/Russian form were checked.",
+      "confidence": "medium"
+    },
+    {
+      "word": "all",
+      "decision": "keep_current",
+      "path": "$",
+      "before": null,
+      "after": null,
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article-level review completed against the isolated local Muller source block; no safe source-backed correction identified."
+      },
+      "reason": "Current entry retained conservatively; POS, meaning boundaries, primary visibility, examples, phrases, contamination, source-marked errors, and English/Russian form were checked.",
+      "confidence": "medium"
+    },
+    {
+      "word": "so",
+      "decision": "keep_current",
+      "path": "$",
+      "before": null,
+      "after": null,
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article-level review completed against the isolated local Muller source block; no safe source-backed correction identified."
+      },
+      "reason": "Current entry retained conservatively; POS, meaning boundaries, primary visibility, examples, phrases, contamination, source-marked errors, and English/Russian form were checked.",
+      "confidence": "medium"
+    },
+    {
+      "word": "his",
+      "decision": "keep_current",
+      "path": "$",
+      "before": null,
+      "after": null,
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article-level review completed against the isolated local Muller source block; no safe source-backed correction identified."
+      },
+      "reason": "Current entry retained conservatively; POS, meaning boundaries, primary visibility, examples, phrases, contamination, source-marked errors, and English/Russian form were checked.",
+      "confidence": "medium"
+    },
+    {
+      "word": "they",
+      "decision": "keep_current",
+      "path": "$",
+      "before": null,
+      "after": null,
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article-level review completed against the isolated local Muller source block; no safe source-backed correction identified."
+      },
+      "reason": "Current entry retained conservatively; POS, meaning boundaries, primary visibility, examples, phrases, contamination, source-marked errors, and English/Russian form were checked.",
+      "confidence": "medium"
+    },
+    {
+      "word": "me",
+      "decision": "keep_current",
+      "path": "$",
+      "before": null,
+      "after": null,
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article-level review completed against the isolated local Muller source block; no safe source-backed correction identified."
+      },
+      "reason": "Current entry retained conservatively; POS, meaning boundaries, primary visibility, examples, phrases, contamination, source-marked errors, and English/Russian form were checked.",
+      "confidence": "medium"
+    },
+    {
+      "word": "if",
+      "decision": "keep_current",
+      "path": "$",
+      "before": null,
+      "after": null,
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article-level review completed against the isolated local Muller source block; no safe source-backed correction identified."
+      },
+      "reason": "Current entry retained conservatively; POS, meaning boundaries, primary visibility, examples, phrases, contamination, source-marked errors, and English/Russian form were checked.",
+      "confidence": "medium"
+    },
+    {
+      "word": "one",
+      "decision": "keep_current",
+      "path": "$",
+      "before": null,
+      "after": null,
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article-level review completed against the isolated local Muller source block; no safe source-backed correction identified."
+      },
+      "reason": "Current entry retained conservatively; POS, meaning boundaries, primary visibility, examples, phrases, contamination, source-marked errors, and English/Russian form were checked.",
+      "confidence": "medium"
+    },
+    {
+      "word": "can1",
+      "decision": "keep_current",
+      "path": "$",
+      "before": null,
+      "after": null,
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article-level review completed against the isolated local Muller source block; no safe source-backed correction identified."
+      },
+      "reason": "Current entry retained conservatively; POS, meaning boundaries, primary visibility, examples, phrases, contamination, source-marked errors, and English/Russian form were checked.",
+      "confidence": "medium"
+    },
+    {
+      "word": "can2",
+      "decision": "keep_current",
+      "path": "$",
+      "before": null,
+      "after": null,
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article-level review completed against the isolated local Muller source block; no safe source-backed correction identified."
+      },
+      "reason": "Current entry retained conservatively; POS, meaning boundaries, primary visibility, examples, phrases, contamination, source-marked errors, and English/Russian form were checked.",
+      "confidence": "medium"
+    },
+    {
+      "word": "will",
+      "decision": "review_required",
+      "path": "meanings",
+      "before": "4 meanings: auxiliary verb, modal verb, noun will, noun testament",
+      "after": "Source article has noun senses 1–5 and verb article will II with auxiliary, habitual, and modal uses",
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": 206458,
+        "quote": "will I ... 1) воля; сила воли ... 4) завещание ... 5) отношение ...; will II ... вспомогательный глагол ... привычное действие ... модальный глагол"
+      },
+      "reason": "The source article contains additional distinct learner-relevant noun and verb constructions not represented as separate canonical meanings. This is a structural reconstruction candidate requiring review; no edit made.",
+      "confidence": "medium"
+    }
+  ],
+  "unresolved": [
+    {
+      "word": "but",
+      "path": "phrases[2].partOfSpeech",
+      "blocker": "Phrase POS correction needs project policy confirmation."
+    },
+    {
+      "word": "will",
+      "path": "meanings",
+      "blocker": "Source-confirmed structural expansion requires article-boundary and schema review."
+    }
+  ],
+  "metrics": {
+    "records_requested": 20,
+    "records_checked": 20,
+    "distinct_words_checked": 20,
+    "accept_candidate": 0,
+    "keep_current": 18,
+    "review_required": 2,
+    "unresolved_count": 2,
+    "canonical_modified": false,
+    "source_file": "tmp/muller_full_text.txt"
+  }
+}

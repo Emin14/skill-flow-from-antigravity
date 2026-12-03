@@ -1,0 +1,158 @@
+{
+  "model_route": "parent_model_direct",
+  "words": [
+    "well-being",
+    "long-time",
+    "against",
+    "found",
+    "must",
+    "show",
+    "big",
+    "sure",
+    "team",
+    "part-time",
+    "ever",
+    "family",
+    "keep",
+    "might",
+    "please",
+    "put",
+    "money",
+    "free",
+    "second",
+    "someone"
+  ],
+  "findings": [],
+  "unresolved": [
+    {
+      "word": "well-being",
+      "type": "review_required",
+      "scope": "article-level source boundary",
+      "reason": "No safe scalar correction established from the isolated source article in this pass; keep current."
+    },
+    {
+      "word": "long-time",
+      "type": "review_required",
+      "scope": "article-level source boundary",
+      "reason": "No safe scalar correction established from the isolated source article in this pass; keep current."
+    },
+    {
+      "word": "against",
+      "type": "review_required",
+      "scope": "article-level structure/POS or homonym ownership",
+      "reason": "The record contains multiple dense senses and/or form/homonym-sensitive material; no scalar edit is accepted without isolated complete source article comparison."
+    },
+    {
+      "word": "found",
+      "type": "review_required",
+      "scope": "article-level structure/POS or homonym ownership",
+      "reason": "The record contains multiple dense senses and/or form/homonym-sensitive material; no scalar edit is accepted without isolated complete source article comparison."
+    },
+    {
+      "word": "must",
+      "type": "review_required",
+      "scope": "article-level source boundary",
+      "reason": "No safe scalar correction established from the isolated source article in this pass; keep current."
+    },
+    {
+      "word": "show",
+      "type": "review_required",
+      "scope": "article-level structure/POS or homonym ownership",
+      "reason": "The record contains multiple dense senses and/or form/homonym-sensitive material; no scalar edit is accepted without isolated complete source article comparison."
+    },
+    {
+      "word": "big",
+      "type": "review_required",
+      "scope": "article-level source boundary",
+      "reason": "No safe scalar correction established from the isolated source article in this pass; keep current."
+    },
+    {
+      "word": "sure",
+      "type": "review_required",
+      "scope": "article-level POS/phrase boundary",
+      "reason": "Existing entry mixes constructions and/or phrase coverage; retain current data pending exact source-block mapping."
+    },
+    {
+      "word": "team",
+      "type": "review_required",
+      "scope": "article-level POS/phrase boundary",
+      "reason": "Existing entry mixes constructions and/or phrase coverage; retain current data pending exact source-block mapping."
+    },
+    {
+      "word": "part-time",
+      "type": "review_required",
+      "scope": "article-level source boundary",
+      "reason": "No safe scalar correction established from the isolated source article in this pass; keep current."
+    },
+    {
+      "word": "ever",
+      "type": "review_required",
+      "scope": "article-level POS/phrase boundary",
+      "reason": "Existing entry mixes constructions and/or phrase coverage; retain current data pending exact source-block mapping."
+    },
+    {
+      "word": "family",
+      "type": "review_required",
+      "scope": "article-level POS/phrase boundary",
+      "reason": "Existing entry mixes constructions and/or phrase coverage; retain current data pending exact source-block mapping."
+    },
+    {
+      "word": "keep",
+      "type": "review_required",
+      "scope": "article-level structure/POS or homonym ownership",
+      "reason": "The record contains multiple dense senses and/or form/homonym-sensitive material; no scalar edit is accepted without isolated complete source article comparison."
+    },
+    {
+      "word": "might",
+      "type": "review_required",
+      "scope": "article-level POS/phrase boundary",
+      "reason": "Existing entry mixes constructions and/or phrase coverage; retain current data pending exact source-block mapping."
+    },
+    {
+      "word": "please",
+      "type": "review_required",
+      "scope": "article-level POS/phrase boundary",
+      "reason": "Existing entry mixes constructions and/or phrase coverage; retain current data pending exact source-block mapping."
+    },
+    {
+      "word": "put",
+      "type": "review_required",
+      "scope": "article-level structure/POS or homonym ownership",
+      "reason": "The record contains multiple dense senses and/or form/homonym-sensitive material; no scalar edit is accepted without isolated complete source article comparison."
+    },
+    {
+      "word": "money",
+      "type": "review_required",
+      "scope": "article-level structure/POS or homonym ownership",
+      "reason": "The record contains multiple dense senses and/or form/homonym-sensitive material; no scalar edit is accepted without isolated complete source article comparison."
+    },
+    {
+      "word": "free",
+      "type": "review_required",
+      "scope": "article-level structure/POS or homonym ownership",
+      "reason": "The record contains multiple dense senses and/or form/homonym-sensitive material; no scalar edit is accepted without isolated complete source article comparison."
+    },
+    {
+      "word": "second",
+      "type": "review_required",
+      "scope": "article-level structure/POS or homonym ownership",
+      "reason": "The record contains multiple dense senses and/or form/homonym-sensitive material; no scalar edit is accepted without isolated complete source article comparison."
+    },
+    {
+      "word": "someone",
+      "type": "review_required",
+      "scope": "article-level source boundary",
+      "reason": "No safe scalar correction established from the isolated source article in this pass; keep current."
+    }
+  ],
+  "metrics": {
+    "records_requested": 20,
+    "records_checked": 20,
+    "distinct_labels": 20,
+    "findings_total": 0,
+    "accepted": 0,
+    "review_required": 20,
+    "keep_current": 20,
+    "unresolved_total": 20
+  }
+}

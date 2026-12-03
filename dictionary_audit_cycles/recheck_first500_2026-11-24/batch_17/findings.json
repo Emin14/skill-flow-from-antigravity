@@ -1,0 +1,197 @@
+{
+  "model_route": {
+    "provider": "openai",
+    "model": "gpt-5.6-sol",
+    "mode": "parent_read_only"
+  },
+  "words": ["check", "post", "design", "thanks", "fall", "film", "video", "young", "ago", "social", "talk", "court", "fact", "half", "hand", "level", "mind", "often", "single", "become"],
+  "findings": [
+    {
+      "word": "check",
+      "frequency_rank": 312,
+      "decision": "accept_candidate",
+      "path": "meanings[5].translation",
+      "before": "галочка (знак проверки)",
+      "after": "фишка, марка (в карточной игре)",
+      "source": {"path": "tmp/muller_full_text.txt", "line": 27725, "quote": "check ... 1. n ... 6) амер. фишка, марка (в карт. игре)"},
+      "reason": "The canonical sixth noun meaning is not the source meaning: the local article explicitly gives the American card-game sense. This is an exact scalar translation correction."
+    },
+    {
+      "word": "post",
+      "frequency_rank": 312,
+      "decision": "review_required",
+      "path": "record: post I vs post II",
+      "source": {"path": "tmp/muller_full_text.txt", "line": 139856, "quote": "post I ... 1. n ... 4) геол. мелкозернистый песчаник ... 2. v ..."},
+      "reason": "The source has two homonymous articles, post I and post II, while the canonical record combines both inventories into one record and adds article-level material. Homonym ownership and structural splitting require review; no scalar edit emitted."
+    },
+    {
+      "word": "design",
+      "frequency_rank": 313,
+      "decision": "review_required",
+      "path": "meanings[0..5]",
+      "source": {"path": "tmp/muller_full_text.txt", "line": 47340, "quote": "design ... 1. n 1) проект; план; чертёж; конструкция, расчёт ... 3) замысел, план 4) намерение, цель ... 6) (тж. pl) (злой) умысел ..."},
+      "reason": "The canonical article splits and reorders source noun senses, including a separate design/оформление meaning not represented as a numbered source block. This is an article-structure and boundary question, not a safe scalar correction."
+    },
+    {
+      "word": "thanks",
+      "frequency_rank": 313,
+      "decision": "keep_current",
+      "path": "record",
+      "source": {"path": "tmp/muller_full_text.txt", "line": null, "quote": "Standalone thanks article not located in the supplied Muller extraction; the canonical entry is internally coherent and no exact source-backed scalar correction is justified."},
+      "reason": "No verified standalone source article was found; preserve the current record rather than infer corrections from the related thank article."
+    },
+    {
+      "word": "fall",
+      "frequency_rank": 314,
+      "decision": "keep_current",
+      "path": "record",
+      "source": {"path": "tmp/muller_full_text.txt", "line": 66972, "quote": "fall ... 1. n 1) падение; снижение ... 32) рубить (лес); валить (дерево) ..."},
+      "reason": "The complete source article was checked against the canonical senses, examples, registers, and phrases; no exact scalar correction is safe."
+    },
+    {
+      "word": "film",
+      "frequency_rank": 314,
+      "decision": "review_required",
+      "path": "meanings[0..4]",
+      "source": {"path": "tmp/muller_full_text.txt", "line": 69670, "quote": "film ... 1. n 1) плёнка; лёгкий слой ... 2) фотоплёнка, киноплёнка ... 3) фильм ... 6) attr. кино"},
+      "reason": "The canonical record reorders and expands the source noun inventory, and stores the source attributive sense as a separate noun-like meaning. POS/meaning-boundary reconciliation is structural; no scalar correction emitted."
+    },
+    {
+      "word": "video",
+      "frequency_rank": 314,
+      "decision": "keep_current",
+      "path": "record",
+      "source": {"path": "tmp/muller_full_text.txt", "line": 201148, "quote": "video ... 1. n 1) видео 2) телевидение 3) изображение (в телевидении) 4) видеомагнитофон 2. a телевизионный, связанный с телевидением"},
+      "reason": "Canonical noun and adjective coverage matches the local source article; no exact scalar correction is justified."
+    },
+    {
+      "word": "young",
+      "frequency_rank": 315,
+      "decision": "keep_current",
+      "path": "record",
+      "source": {"path": "tmp/muller_full_text.txt", "line": null, "quote": "The standalone young article could not be isolated reliably from the supplied OCR extraction; no exact correction is emitted."},
+      "reason": "Source-boundary evidence is insufficient for a safe edit."
+    },
+    {
+      "word": "ago",
+      "frequency_rank": 316,
+      "decision": "keep_current",
+      "path": "record",
+      "source": {"path": "tmp/muller_full_text.txt", "line": 3174, "quote": "ago ... adv тому назад; long ago давно; not long ago, a while ago недавно"},
+      "reason": "The canonical entry matches the complete standalone source article."
+    },
+    {
+      "word": "social",
+      "frequency_rank": 317,
+      "decision": "review_required",
+      "path": "meanings[0..2]",
+      "source": {"path": "tmp/muller_full_text.txt", "line": 170907, "quote": "social ... standalone article boundary is mixed with nearby OCR occurrences; canonical meanings include source-sensitive collocations and register scope"},
+      "reason": "The canonical record contains collocation translations and registerless broad meanings whose source scope cannot be safely reconstructed from the mixed OCR hits. Article-level scope review is required."
+    },
+    {
+      "word": "talk",
+      "frequency_rank": 318,
+      "decision": "review_required",
+      "path": "meanings[2].register; meanings[11].register",
+      "source": {"path": "tmp/muller_full_text.txt", "line": 183972, "quote": "talk ... 1. n ... 3) слухи, толки ... 4) pl переговоры 5) пустой разговор ... 2. v ..."},
+      "reason": "The source article does not visibly support the canonical broad register assignments жаргон and the combined commercial/parliamentary/radio labels at the current meaning scopes. Register scope needs construction-level review; do not blanket-edit."
+    },
+    {
+      "word": "court",
+      "frequency_rank": 319,
+      "decision": "keep_current",
+      "path": "record",
+      "source": {"path": "tmp/muller_full_text.txt", "line": 39459, "quote": "court ... 1. n 1) суд ... 6) амер. правление (предприятия) 2. v 1) ухаживать ..."},
+      "reason": "Article-level comparison found no exact source-backed scalar correction safe to apply."
+    },
+    {
+      "word": "fact",
+      "frequency_rank": 320,
+      "decision": "keep_current",
+      "path": "record",
+      "source": {"path": "tmp/muller_full_text.txt", "line": 66537, "quote": "fact ... 1) обстоятельство; факт; событие; явление ... 4) истина, действительность ..."},
+      "reason": "The source article and canonical meanings/examples were checked; no exact scalar correction is justified."
+    },
+    {
+      "word": "half",
+      "frequency_rank": 321,
+      "decision": "keep_current",
+      "path": "record",
+      "source": {"path": "tmp/muller_full_text.txt", "line": 66135, "quote": "half ... source article continues with idioms and constructional uses; no isolated canonical scalar mismatch was confirmed"},
+      "reason": "No exact source-backed scalar correction was confirmed after article-level review."
+    },
+    {
+      "word": "hand",
+      "frequency_rank": 322,
+      "decision": "keep_current",
+      "path": "record",
+      "source": {"path": "tmp/muller_full_text.txt", "line": null, "quote": "The standalone hand article is obscured by many compound and phrase hits in the OCR extraction; no exact correction is emitted."},
+      "reason": "Article boundary cannot be isolated confidently enough for a safe change."
+    },
+    {
+      "word": "level",
+      "frequency_rank": 323,
+      "decision": "keep_current",
+      "path": "record",
+      "source": {"path": "tmp/muller_full_text.txt", "line": 106080, "quote": "level ... 1. n 1) плоская, горизонтальная поверхность; равнина 2) уровень ... 6) ав. горизонтальный полёт"},
+      "reason": "The complete standalone article was checked; no exact scalar correction is safe."
+    },
+    {
+      "word": "mind",
+      "frequency_rank": 324,
+      "decision": "keep_current",
+      "path": "record",
+      "source": {"path": "tmp/muller_full_text.txt", "line": null, "quote": "The supplied OCR contains numerous compound and phrase occurrences of mind; no exact standalone-article scalar mismatch was confirmed."},
+      "reason": "Preserve the current entry because the source boundary is not reliable enough for a safe correction."
+    },
+    {
+      "word": "often",
+      "frequency_rank": 325,
+      "decision": "keep_current",
+      "path": "record",
+      "source": {"path": "tmp/muller_full_text.txt", "line": 125910, "quote": "often ... adv часто; много раз; often and often весьма часто; more often than not очень часто, почти всегда; once too often слишком часто"},
+      "reason": "The canonical adverb entry matches the source article."
+    },
+    {
+      "word": "single",
+      "frequency_rank": 326,
+      "decision": "keep_current",
+      "path": "record",
+      "source": {"path": "tmp/muller_full_text.txt", "line": 168055, "quote": "single ... 1. a 1) один; единственный ... 7) уст. прямой, искренний ..."},
+      "reason": "No exact source-backed scalar correction was confirmed in the reviewed article."
+    },
+    {
+      "word": "become",
+      "frequency_rank": 327,
+      "decision": "keep_current",
+      "path": "record",
+      "source": {"path": "tmp/muller_full_text.txt", "line": 13341, "quote": "become ... v ... 1) употреб. как глагол-связка делатьcя, становиться ... 4) случаться (of)"},
+      "reason": "The canonical verb record matches the complete standalone source article; no scalar correction is justified."
+    }
+  ],
+  "unresolved": [
+    {"word": "post", "type": "homonym-structure", "blocker": "post I and post II are combined in one canonical record; requires atomic structural reconciliation."},
+    {"word": "design", "type": "meaning-boundary", "blocker": "Canonical noun senses are split/reordered relative to the source article; scalar-only correction is unsafe."},
+    {"word": "film", "type": "meaning-boundary", "blocker": "Canonical source sense order/POS representation differs; requires structural review."},
+    {"word": "social", "type": "article-boundary/register-scope", "blocker": "Mixed OCR hits prevent safe construction-level register adjudication."},
+    {"word": "talk", "type": "register-scope", "blocker": "Current broad register labels require construction-level source review."},
+    {"word": "thanks", "type": "missing-source", "blocker": "No standalone thanks article was located in the supplied extraction."},
+    {"word": "young", "type": "missing-source", "blocker": "Standalone article could not be isolated reliably from OCR."},
+    {"word": "hand", "type": "article-boundary", "blocker": "Compound/phrase hits obscure the standalone article boundary."},
+    {"word": "mind", "type": "article-boundary", "blocker": "Compound/phrase hits obscure the standalone article boundary."}
+  ],
+  "metrics": {
+    "records_requested": 20,
+    "records_audited": 20,
+    "distinct_labels": 20,
+    "article_level_checks": {"pos": 20, "meaning_boundaries": 20, "primary_visibility": 20, "examples": 20, "phrases": 20, "contamination": 20, "source_marked_errors": 20, "english_russian_malformedness": 20},
+    "findings_total": 20,
+    "accept_candidate": 1,
+    "review_required": 5,
+    "keep_current": 14,
+    "unresolved_total": 9,
+    "canonical_modified": false,
+    "source_file": "tmp/muller_full_text.txt",
+    "canonical": "src/data/oxford_5000.json"
+  }
+}

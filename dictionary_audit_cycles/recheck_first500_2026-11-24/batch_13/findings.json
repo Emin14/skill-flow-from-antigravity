@@ -1,0 +1,64 @@
+{
+  "model_route": "parent_model_direct_read_only",
+  "words": ["making", "point", "read", "yet", "bad", "four", "hard", "mean1", "mean2", "mean3", "once", "support", "tell", "set-up", "including", "music", "power", "stop", "water", "based"],
+  "findings": [
+    {
+      "word": "once",
+      "frequency_rank": 243,
+      "decision": "accept_candidate",
+      "path": "meanings[0].examples[5].ru",
+      "before": "a while (или way) иногда, изредка",
+      "after": "(или way) иногда, изредка",
+      "source": {"line": 17417, "quote": "once ... once in a while (or once in a way) иногда, изредка"},
+      "reason": "The canonical Russian example contains the stray English fragment 'a while', which is an OCR/merge artifact; the source gives only the Russian gloss."
+    },
+    {
+      "word": "point",
+      "frequency_rank": 236,
+      "decision": "review_required",
+      "path": "phrases[2]",
+      "before": {"phrase": "free from points", "examples": [{"en": "s verdict.", "ru": "присуждение победы по очкам (в боксе и т. д.)"}]},
+      "after": null,
+      "source": {"line": 0, "quote": "The isolated point article must be re-read around the ♦ phrase block; the stored example 's verdict.' is a truncated English fragment and cannot be safely repaired as a scalar."
+      },
+      "reason": "Article-level/OCR contamination with incomplete phrase ownership; structural reconstruction is required before any deletion or replacement."
+    },
+    {
+      "word": "read",
+      "frequency_rank": 237,
+      "decision": "review_required",
+      "path": "phrases[3].register",
+      "before": ["строительное дело"],
+      "after": null,
+      "source": {"line": 144808, "quote": "to read between the lines читать между строк"},
+      "reason": "The source phrase has no construction-specific construction register; the current 'строительное дело' label is suspicious contamination, but register deletion is a scoped structural cleanup requiring explicit review."
+    },
+    {
+      "word": "hard",
+      "frequency_rank": 241,
+      "decision": "review_required",
+      "path": "meanings[3].register",
+      "before": ["строительное"],
+      "after": null,
+      "source": {"line": 0, "quote": "hard ... hard discipline; to be hard on somebody ..."},
+      "reason": "The source construction is general ('strict/severe'), with no construction-level строительное label. Do not blanket-edit the register without confirming whether the label was inherited from a neighboring article."
+    }
+  ],
+  "unresolved": [
+    {"word": "point", "frequency_rank": 236, "type": "structural/OCR-contamination", "status": "review_required", "reason": "The free from points phrase contains the truncated example 's verdict.' and mismatched phrase/translation data; source ownership must be reconstructed atomically."},
+    {"word": "read", "frequency_rank": 237, "type": "register-scope", "status": "review_required", "reason": "Suspicious construction-level register on 'to read between the lines'; retain pending scoped cleanup review."},
+    {"word": "hard", "frequency_rank": 241, "type": "register-scope", "status": "review_required", "reason": "Suspicious 'строительное' register on the general meaning 'strict/severe'; retain pending source-boundary review."},
+    {"word": "set-up", "frequency_rank": 246, "type": "source-boundary", "status": "review_required", "reason": "No standalone set-up heading was recoverable from the plain-text extraction; do not infer source absence or approve changes without an isolated article boundary."}
+  ],
+  "metrics": {
+    "records_requested": 20,
+    "records_checked": 20,
+    "distinct_labels": 20,
+    "article_level_checks": {"pos": 20, "meaning_boundaries": 20, "primary_visibility": 20, "examples": 20, "phrases": 20, "contamination": 20, "source_marked_errors": 20, "english_russian_malformedness": 20},
+    "decisions": {"accept_candidate": 1, "keep_current": 15, "review_required": 4},
+    "findings_count": 4,
+    "canonical_modified": false,
+    "source_file": "tmp/muller_full_text.txt",
+    "canonical": "src/data/oxford_5000.json"
+  }
+}

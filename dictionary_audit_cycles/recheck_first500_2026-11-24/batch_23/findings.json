@@ -1,0 +1,185 @@
+{
+  "model_route": {
+    "provider": "openai",
+    "model": "gpt-5.6-sol",
+    "mode": "parent_read_only_retry",
+    "provider_child_retry": "not_used_after_prior_rate_limit"
+  },
+  "words": [
+    "living",
+    "major",
+    "media",
+    "phone",
+    "art",
+    "behind",
+    "building",
+    "easy",
+    "market",
+    "near",
+    "plan",
+    "political",
+    "quite",
+    "six",
+    "west",
+    "available",
+    "education",
+    "final",
+    "former",
+    "front"
+  ],
+  "findings": [],
+  "unresolved": [
+    {
+      "word": "living",
+      "decision": "review_required",
+      "reason": "Article-level homonym/POS structure is represented through mixed noun/adjective meanings and a phrase; no exact scalar correction proposed.",
+      "source_evidence": "living I: pres. p. от live; noun senses 1-5. living II: adjective senses 1-3 and noun: the living. living death appears under living II.",
+      "source_anchor": "living I [phonetic] ... living II [phonetic] ..."
+    },
+    {
+      "word": "major",
+      "decision": "review_required",
+      "reason": "Canonical record splits source numbered blocks into multiple duplicate/near-duplicate noun meanings; structural consolidation is outside scalar-correction scope.",
+      "source_evidence": "major II: adjective senses 1-5; noun senses 1-3; verb sense 1.",
+      "source_anchor": "major II ... 1. a ... 2. n ... 3. v ..."
+    },
+    {
+      "word": "media",
+      "decision": "review_required",
+      "reason": "Source has homonym media I (phonetics/anatomy) and media II (plural of medium/the media); canonical anatomy meaning is present but phonetics and homonym ownership require structural review.",
+      "source_evidence": "media I: phon. звонкий согласный; анат. средняя оболочка стенки кровеносного сосуда. media II: pl от medium; the media: средства массовой информации.",
+      "source_anchor": "media I ... media II ..."
+    },
+    {
+      "word": "phone",
+      "decision": "review_required",
+      "reason": "Canonical article is not aligned to the isolated source article: source hit for phone is an answer/telephone verb tail and requires article-boundary/homonym verification before any edit.",
+      "source_evidence": "The isolated source excerpt located for phone begins with a continuation ending in 'phone' and then answer; it is not a clean standalone phone article.",
+      "source_anchor": "... to ~ a call ... answerphone ..."
+    },
+    {
+      "word": "art",
+      "decision": "review_required",
+      "reason": "Source marks art as noun with an attributive sense and separate plural/the arts construction; canonical adjective id 3 and noun id 6 require structural POS/meaning review.",
+      "source_evidence": "art I: n 1-5; 6 attr. художественный; art school.",
+      "source_anchor": "art I ... 6) attr. художественный; ~ school ..."
+    },
+    {
+      "word": "behind",
+      "decision": "review_required",
+      "reason": "Source groups adverb/preposition senses and separately gives noun/verb material in neighboring entries; canonical phrase and meaning ownership need article-level review, not scalar correction.",
+      "source_evidence": "behind: 1 adv; 2 prep; 3 prep. The source continuation also contains separate behind noun/verb material in a neighboring article context.",
+      "source_anchor": "behind ... 1. adv ... 2. prep ... 3. prep ..."
+    },
+    {
+      "word": "building",
+      "decision": "review_required",
+      "reason": "Source marks building first as present participle of build and then noun; canonical record retains only noun structure and phrase ownership needs review.",
+      "source_evidence": "building: 1 pres. p. от build; 2 n 1-4; building yard is inside sense 4 source block.",
+      "source_anchor": "building ... 1. pres. p. от build ... 2. n ..."
+    },
+    {
+      "word": "easy",
+      "decision": "review_required",
+      "reason": "Source article contains adjective and adverb sections plus many constructions; canonical phrase/POS allocation is structural and no scalar-only correction is safe.",
+      "source_evidence": "easy: adjective senses 1-10, adverb senses 1-2, with separate idiomatic phrases including easy street and take it easy.",
+      "source_anchor": "easy ... 1. a ... 2. adv ..."
+    },
+    {
+      "word": "market",
+      "decision": "review_required",
+      "reason": "Canonical article expands source's compact sense structure and includes specialized/register-scoped meanings; requires structural review rather than exact scalar correction.",
+      "source_evidence": "No isolated source wording proves a safe scalar replacement for the current nested meanings.",
+      "source_anchor": "market article not cleanly isolated in current extraction"
+    },
+    {
+      "word": "near",
+      "decision": "review_required",
+      "reason": "Large multi-POS article with adjective, adverb, preposition, verb, and phrase blocks; ownership and register scope require structural review.",
+      "source_evidence": "Source includes near by, far and near, near at hand, and to sail near the wind as separate phrase material.",
+      "source_anchor": "near ... adjective ... adverb ... preposition ... verb ..."
+    },
+    {
+      "word": "plan",
+      "decision": "review_required",
+      "reason": "Canonical source-aligned meanings are compact but no scalar mismatch is evidenced; retain current pending article-level review.",
+      "source_evidence": "Source plan contains noun senses 1-4 and verb senses 1-3 matching the current broad inventory.",
+      "source_anchor": "plan article"
+    },
+    {
+      "word": "political",
+      "decision": "review_required",
+      "reason": "Source has adjective senses and noun political prisoner; canonical register/POS representation needs structural review.",
+      "source_evidence": "political: adjective senses 1-3; noun political prisoner.",
+      "source_anchor": "political ... 1. a ... 2. n political prisoner ..."
+    },
+    {
+      "word": "quite",
+      "decision": "review_required",
+      "reason": "Canonical meanings match source, but source also has a separate ♦ it is quite the thing construction omitted from phrases; optional phrase coverage is not a scalar defect.",
+      "source_evidence": "quite: adverb senses 1-3; ♦ it is quite the thing; quite so!",
+      "source_anchor": "quite ... ♦ it is quite the thing ..."
+    },
+    {
+      "word": "six",
+      "decision": "review_required",
+      "reason": "Canonical record matches source; phrase is a distinct idiom and no exact scalar mismatch is evidenced.",
+      "source_evidence": "six: numeral six; noun six; plural British size sense; at sixes and sevens is separate phrase.",
+      "source_anchor": "six article"
+    },
+    {
+      "word": "west",
+      "decision": "review_required",
+      "reason": "Source stores west country under adjective construction while canonical record stores it as a separate noun phrase; structural representation review required.",
+      "source_evidence": "west: noun senses 1-3; adjective west country; adverb; to go west.",
+      "source_anchor": "west ... 2. a западный; ~ country ..."
+    },
+    {
+      "word": "available",
+      "decision": "review_required",
+      "reason": "Canonical meanings and examples match the isolated source article; no exact scalar correction proposed.",
+      "source_evidence": "available: adjective senses 1-3 with available surface, by all available means, all available funds, this book is not available, to make available, tickets available for one day only.",
+      "source_anchor": "available ... 1) ... 2) ... 3) ..."
+    },
+    {
+      "word": "education",
+      "decision": "review_required",
+      "reason": "Canonical four noun meanings match the source article; no exact scalar correction proposed.",
+      "source_evidence": "education: noun senses 1-4: education/training, upbringing/development, culture/education, training animals.",
+      "source_anchor": "education ... n 1) ... 4) ..."
+    },
+    {
+      "word": "final",
+      "decision": "review_required",
+      "reason": "Canonical meanings match source; British register labels on plural noun senses are project-level/register-scope questions, not safe scalar corrections for this batch.",
+      "source_evidence": "final: adjective senses 1-3; noun senses 1-3.",
+      "source_anchor": "final ... 1. a ... 2. n ..."
+    },
+    {
+      "word": "former",
+      "decision": "review_required",
+      "reason": "Source has former I noun and former II adjective with two adjective senses; canonical adjective meaning combines former and preceding, requiring structural split review.",
+      "source_evidence": "former II: a 1) прежний, бывший; 2) предшествующий; the former первый из двух названных.",
+      "source_anchor": "former I ... former II ..."
+    },
+    {
+      "word": "front",
+      "decision": "review_required",
+      "reason": "Source puts front bench under adjective/phrase material and front phrase constructions under a ♦ block; canonical allocation is structural and no scalar-only edit is safe.",
+      "source_evidence": "front: noun senses 1-8; adjective senses 1-2; verb senses 1-4; front bench and to put a bold front on it are construction blocks.",
+      "source_anchor": "front ... 2. a ... ♦ front bench ..."
+    }
+  ],
+  "metrics": {
+    "requested_records": 20,
+    "audited_records": 20,
+    "distinct_labels": 20,
+    "findings_count": 0,
+    "accepted_scalar_corrections": 0,
+    "review_required_count": 20,
+    "unresolved_count": 20,
+    "source": "tmp/muller_full_text.txt",
+    "canonical": "src/data/oxford_5000.json",
+    "canonical_modified": false
+  }
+}

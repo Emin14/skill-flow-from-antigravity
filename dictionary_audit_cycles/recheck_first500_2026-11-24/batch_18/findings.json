@@ -1,0 +1,170 @@
+{
+  "model_route": "parent_model_direct_audit",
+  "words": [
+    "body",
+    "control",
+    "death",
+    "board",
+    "food",
+    "force",
+    "guy",
+    "office",
+    "pay",
+    "deal",
+    "problem",
+    "south",
+    "cover",
+    "true",
+    "almost",
+    "fire",
+    "care",
+    "history",
+    "large",
+    "lost"
+  ],
+  "findings": [
+    {
+      "word": "food",
+      "path": "meanings[3].partOfSpeech",
+      "decision": "accept_candidate",
+      "before": "noun",
+      "after": "adjective",
+      "reason": "The fourth source block is explicitly attributive (attr.), so the canonical POS is wrong. This is an exact scalar POS correction; no meaning boundary or translation change is proposed.",
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": 70584,
+        "quote": "food [fu:d] n 1) пища, питание; еда, корм ... 4) attr. питательный; ~ value питательность ... 5) attr. продовольственный; ~ rationing карточная система (распределения продуктов)"
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "word": "body",
+      "type": "review_required",
+      "scope": "article-level structure/POS or phrase ownership",
+      "reason": "Dense multi-sense article with construction-specific translations and a separate phrase record; no additional scalar correction accepted without full source-block mapping."
+    },
+    {
+      "word": "control",
+      "type": "review_required",
+      "scope": "article-level structure/register",
+      "reason": "Dense numbered article with plural/register-sensitive senses; no safe scalar correction accepted in this pass."
+    },
+    {
+      "word": "death",
+      "type": "review_required",
+      "scope": "article-level phrase and construction boundaries",
+      "reason": "Several idiomatic and attributive constructions are distributed across meanings and phrases; no safe scalar correction accepted without structural adjudication."
+    },
+    {
+      "word": "board",
+      "type": "review_required",
+      "scope": "homonym/article-level structure",
+      "reason": "The source has distinct board I/board II articles while the canonical record combines them; ownership and meaning mapping are structural, not scalar."
+    },
+    {
+      "word": "force",
+      "type": "review_required",
+      "scope": "article-level sense mapping",
+      "reason": "The source numbering distinguishes armed detachment, police, armed forces, legal force, and scientific force; any reconciliation requires structural mapping."
+    },
+    {
+      "word": "guy",
+      "type": "review_required",
+      "scope": "homonym/article-level structure",
+      "reason": "The source has guy I and guy II; the canonical record combines both homonyms."
+    },
+    {
+      "word": "office",
+      "type": "review_required",
+      "scope": "article-level source boundary",
+      "reason": "The canonical article is dense and the source has multiple office constructions and register-sensitive plural uses; no safe scalar correction accepted."
+    },
+    {
+      "word": "pay",
+      "type": "review_required",
+      "scope": "article-level phrase/verb construction mapping",
+      "reason": "The entry contains overlapping phrasal-verb examples and phrase records; changes require exact construction-level reconciliation."
+    },
+    {
+      "word": "deal",
+      "type": "review_required",
+      "scope": "homonym/article-level structure",
+      "reason": "The source separates deal I and deal II, and the canonical record contains both; no scalar edit accepted for homonym ownership."
+    },
+    {
+      "word": "problem",
+      "type": "review_required",
+      "scope": "article-level POS/attributive structure",
+      "reason": "The source has two attributive blocks (problem novel and problem child) represented across a meaning and phrase; reconciliation is structural."
+    },
+    {
+      "word": "south",
+      "type": "review_required",
+      "scope": "article-level POS/register structure",
+      "reason": "The source combines noun, adjective, adverb, and verb blocks with marine/astronomy labels; no safe scalar correction accepted."
+    },
+    {
+      "word": "cover",
+      "type": "review_required",
+      "scope": "article-level sense and cross-reference structure",
+      "reason": "The source explicitly cross-references neighboring cover senses and the canonical record has many construction-specific meanings; no scalar edit accepted."
+    },
+    {
+      "word": "true",
+      "type": "review_required",
+      "scope": "homonym/article-level structure",
+      "reason": "The source contains multiple true articles/uses and the canonical record is structurally dense; no scalar correction accepted without complete boundary mapping."
+    },
+    {
+      "word": "almost",
+      "type": "review_required",
+      "scope": "article-level source boundary",
+      "reason": "No safe scalar correction established from the isolated source article; keep current."
+    },
+    {
+      "word": "fire",
+      "type": "review_required",
+      "scope": "article-level phrase/construction structure",
+      "reason": "The article contains many idiomatic and specialized constructions; no scalar correction accepted without exact source-block mapping."
+    },
+    {
+      "word": "care",
+      "type": "review_required",
+      "scope": "article-level phrase/construction structure",
+      "reason": "The entry includes c/o, phrasal, and construction-specific material; no safe scalar correction accepted."
+    },
+    {
+      "word": "history",
+      "type": "review_required",
+      "scope": "article-level source boundary",
+      "reason": "The source article is short but includes several distinct noun senses and idiomatic uses; no safe scalar correction accepted."
+    },
+    {
+      "word": "large",
+      "type": "review_required",
+      "scope": "article-level register/construction structure",
+      "reason": "The source includes obsolete, marine, and idiomatic senses; no scalar correction accepted without exact construction mapping."
+    },
+    {
+      "word": "lost",
+      "type": "review_required",
+      "scope": "article-level form/phrase structure",
+      "reason": "The source distinguishes participial/adjectival uses and fixed expressions; no safe scalar correction accepted."
+    }
+  ],
+  "metrics": {
+    "records_requested": 20,
+    "records_audited": 20,
+    "distinct_words_audited": 20,
+    "keep_current_records": 19,
+    "records_with_findings": 1,
+    "accept_candidate_count": 1,
+    "review_required_count": 19,
+    "unresolved_count": 19,
+    "canonical_modified": false,
+    "source_file": "tmp/muller_full_text.txt",
+    "canonical_file": "src/data/oxford_5000.json",
+    "input_file": "dictionary_audit_cycles/recheck_first500_2026-11-24/batch_18/input.json"
+  }
+}

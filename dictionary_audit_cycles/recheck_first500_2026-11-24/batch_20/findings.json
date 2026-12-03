@@ -1,0 +1,159 @@
+{
+  "model_route": "parent_model_direct",
+  "words": [
+    "understand",
+    "yeah",
+    "class",
+    "idea",
+    "international",
+    "past",
+    "possible",
+    "clear",
+    "due",
+    "drink",
+    "happy",
+    "human",
+    "move",
+    "question",
+    "series",
+    "wait",
+    "woman",
+    "ask",
+    "community",
+    "data"
+  ],
+  "findings": [
+    {
+      "word": "due",
+      "path": "meanings[8].translation",
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "before": "due to (употр. как prep) из-за, вследствие",
+      "after": "due to (употр. как prep) благодаря",
+      "reason": "The canonical gloss contradicts the isolated source article, which gives the construction as due to (used as a preposition) благодаря.",
+      "source_evidence": {
+        "source_path": "tmp/muller_full_text.txt",
+        "anchor": "due [dju:]",
+        "quote": "6): due to (употр. как prep) благодаря"
+      }
+    },
+    {
+      "word": "data",
+      "path": "meanings[0].translation",
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "before": "при мн. ч.: от datum",
+      "after": "pl от datum",
+      "reason": "Use the exact source wording for the plural-of-datum note; this is a scalar textual correction, not a semantic reconstruction.",
+      "source_evidence": {
+        "source_path": "tmp/muller_full_text.txt",
+        "anchor": "data [",
+        "quote": "data [detə] n pl 1) pl от datum"
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "word": "class",
+      "decision": "review_required",
+      "reason": "The canonical record contains source-aligned senses but requires article-level structural review of the large noun/verb inventory and the class with example; no scalar correction was accepted without a clean isolated source block."
+    },
+    {
+      "word": "move",
+      "decision": "review_required",
+      "reason": "The canonical record duplicates several source phrasal-verb constructions both in meanings[16].examples and phrases[]. This is a representation/ownership issue, not a safe scalar correction."
+    },
+    {
+      "word": "woman",
+      "decision": "review_required",
+      "reason": "The source has one attr. block for женский, while the canonical record splits attributive material across meanings[3] and meanings[6]. Structural reconciliation is required."
+    },
+    {
+      "word": "community",
+      "decision": "review_required",
+      "reason": "The source combines the attributive construction as community centre/theatre under an attr. block; the canonical record separates generic attributive and общественный material. Requires structural/POS-scope review."
+    },
+    {
+      "word": "wait",
+      "decision": "review_required",
+      "reason": "The canonical entry carries a британское register on the plural христославы sense, while the source marks only уст.; project guidance identifies this as a broader pl/register mapping issue, so it is not changed per-word."
+    },
+    {
+      "word": "clear",
+      "decision": "review_required",
+      "reason": "The source article boundary and the canonical record's broad sense/phrase inventory require a complete article-level structural read-back; no exact scalar defect was established from the isolated source article."
+    },
+    {
+      "word": "past",
+      "decision": "review_required",
+      "reason": "The source groups the grammatical past-time sense under noun and the past participle under adjective; the canonical record splits these into separate adjective senses. This is a structural/POS representation question."
+    },
+    {
+      "word": "understand",
+      "decision": "keep_current",
+      "reason": "All seven canonical senses and their examples match the isolated source article; no scalar correction established."
+    },
+    {
+      "word": "yeah",
+      "decision": "keep_current",
+      "reason": "Canonical adverb, translation, and conversational register match the source."
+    },
+    {
+      "word": "idea",
+      "decision": "keep_current",
+      "reason": "Canonical senses and examples match the source, including both translations for what's the big idea?."
+    },
+    {
+      "word": "international",
+      "decision": "keep_current",
+      "reason": "Canonical adjective and two noun senses match the source; marine scope is correctly nested on the salute example."
+    },
+    {
+      "word": "possible",
+      "decision": "keep_current",
+      "reason": "Canonical adjective and noun senses match the source article."
+    },
+    {
+      "word": "drink",
+      "decision": "keep_current",
+      "reason": "Canonical senses and phrase coverage match the source article; no scalar correction established."
+    },
+    {
+      "word": "happy",
+      "decision": "keep_current",
+      "reason": "Canonical senses match the source; the source's happy hunting ground gloss is represented by the existing example translation and is not changed without a policy decision on generated/expanded gloss wording."
+    },
+    {
+      "word": "human",
+      "decision": "keep_current",
+      "reason": "Canonical two adjective senses and noun sense match the source article."
+    },
+    {
+      "word": "question",
+      "decision": "keep_current",
+      "reason": "Canonical noun and verb senses match the isolated source article."
+    },
+    {
+      "word": "series",
+      "decision": "keep_current",
+      "reason": "All four source senses, including geology and electrical engineering registers, are represented."
+    },
+    {
+      "word": "ask",
+      "decision": "keep_current",
+      "reason": "Canonical seven verb senses match the source article."
+    }
+  ],
+  "metrics": {
+    "requested_records": 20,
+    "audited_records": 20,
+    "distinct_words": 20,
+    "accepted_findings": 2,
+    "review_required": 7,
+    "keep_current": 11,
+    "unresolved_count": 18,
+    "source": "tmp/muller_full_text.txt",
+    "canonical": "src/data/oxford_5000.json",
+    "canonical_modified": false
+  }
+}

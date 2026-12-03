@@ -1,0 +1,63 @@
+{
+  "model_route": "parent_model_direct_read_only",
+  "words": ["list", "ready", "sometimes", "son", "street", "according to", "bring", "college", "current", "example", "experience", "meet", "program", "type", "baby", "chance", "father", "March", "march", "process"],
+  "findings": [
+    {
+      "word": "current",
+      "frequency_rank": 447,
+      "decision": "review_required",
+      "path": "meanings[3].translation/register",
+      "before": {"translation": "гидр. течение, поток", "register": []},
+      "after": null,
+      "source": {"line": 41982, "quote": "current ... 4) гидр. течение, поток"},
+      "reason": "The source abbreviation гидр. scopes the sense as hydrology; mapping it into the project's register vocabulary is a register-scope correction, not a safe scalar text edit. Defer rather than invent a normalized label."
+    },
+    {
+      "word": "meet",
+      "frequency_rank": 450,
+      "decision": "review_required",
+      "path": "meanings/phrases",
+      "before": "12 canonical meaning blocks plus 3 phrases",
+      "after": null,
+      "source": {"line": 113800, "quote": "meet [mi:t] 1. v (met) ... ¬ meet together ...; 2. n ..."},
+      "reason": "The canonical record places meet together both as a verb meaning example and as a phrase, while the complete source article has numbered verb and noun blocks plus a source phrase block. Phrase ownership and meaning boundaries require structural review."
+    },
+    {
+      "word": "type",
+      "frequency_rank": 452,
+      "decision": "review_required",
+      "path": "meanings[4].register",
+      "before": ["полиграфия", "литературоведение"],
+      "after": null,
+      "source": {"line": 194895, "quote": "type ... 5) полигр. литера; шрифт; black (или bold, fat) ~ жирный шрифт"},
+      "reason": "The source marks this sense полигр. only. Removing литературоведение is an exact source-backed list correction, but list-valued/register-scope edits are outside the safe scalar-only apply contract; defer for explicit typed adjudication."
+    },
+    {
+      "word": "chance",
+      "frequency_rank": 454,
+      "decision": "review_required",
+      "path": "meanings[3].register",
+      "before": ["математика"],
+      "after": null,
+      "source": {"line": 26911, "quote": "chance ... 4) возможность; вероятность; шанс; рискнуть; theory of chances теория вероятностей"},
+      "reason": "The source article gives the mathematical example but does not attach a standalone мат. marker to the whole numbered block. Removing or scoping the register is a register-scope correction, not a safe scalar edit; defer."
+    }
+  ],
+  "unresolved": [
+    {"word": "current", "frequency_rank": 447, "type": "register-scope", "status": "review_required", "reason": "Source гидр. needs project register mapping; no scalar correction proposed."},
+    {"word": "meet", "frequency_rank": 450, "type": "structural/phrase-ownership", "status": "review_required", "reason": "meet together appears in overlapping canonical meaning/example and phrase locations; confirm source ownership before editing."},
+    {"word": "type", "frequency_rank": 452, "type": "register-scope/list-valued", "status": "review_required", "reason": "Source supports полигр. only, but the correction is a typed list/register change and is deferred under the scalar-only contract."},
+    {"word": "chance", "frequency_rank": 454, "type": "register-scope", "status": "review_required", "reason": "Mathematical example does not by itself prove a whole-sense register label; defer scope decision."}
+  ],
+  "metrics": {
+    "records_requested": 20,
+    "records_checked": 20,
+    "distinct_labels": 20,
+    "article_level_checks": {"pos": 20, "meaning_boundaries": 20, "primary_visibility": 20, "examples": 20, "phrases": 20, "contamination": 20, "source_marked_errors": 20, "english_russian_malformedness": 20},
+    "decisions": {"accept_candidate": 0, "keep_current": 16, "review_required": 4},
+    "findings_count": 4,
+    "canonical_modified": false,
+    "source_file": "tmp/muller_full_text.txt",
+    "canonical": "src/data/oxford_5000.json"
+  }
+}

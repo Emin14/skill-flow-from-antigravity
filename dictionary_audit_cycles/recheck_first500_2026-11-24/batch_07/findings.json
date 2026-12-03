@@ -1,0 +1,68 @@
+{
+  "model_route": "parent_local_readonly_audit",
+  "words": [
+    "any more",
+    "life",
+    "say",
+    "world",
+    "down",
+    "great",
+    "through",
+    "last",
+    "while",
+    "all right",
+    "best",
+    "such",
+    "love",
+    "man",
+    "home",
+    "long",
+    "look",
+    "something",
+    "use",
+    "use"
+  ],
+  "findings": [
+    {
+      "word": "use",
+      "path": "record_identity",
+      "before": {"word": "use", "frequency_rank": 136, "partOfSpeech_scope": ["verb"]},
+      "after": null,
+      "decision": "review_required",
+      "reason": "The batch contains two distinct records with the same spelling and frequency rank: a verb article and a noun article. The local source presents noun and verb as separate numbered article sections within the use entry; preserve both records but keep homonym/article ownership as a structural case rather than making a text edit.",
+      "source_quote": "use 1. n [ju:s] 1) употребление; применение ... 2. v [ju:z] 1) употреблять, пользоваться, применять",
+      "source_location": "tmp/muller_full_text.txt:199146-199190",
+      "confidence": 0.99
+    },
+    {
+      "word": "use",
+      "path": "record_identity",
+      "before": {"word": "use", "frequency_rank": 136, "partOfSpeech_scope": ["noun"]},
+      "after": null,
+      "decision": "review_required",
+      "reason": "The noun record is a separate homonym/article slice from the verb record. The source noun article includes additional senses (5) цель, назначение; 6) ритуал церкви, епархии; 7) юр. управление имуществом по доверенности) that are not represented in the current noun record; omission may be intentional dataset scope, but adding or splitting them is structural and requires separate approval.",
+      "source_quote": "use 1. n ... 4) обыкновение, привычка ... 5) цель, назначение ... 6) ритуал церкви, епархии 7) юр. управление имуществом по доверенности",
+      "source_location": "tmp/muller_full_text.txt:199146-199178",
+      "confidence": 0.97
+    }
+  ],
+  "unresolved": [
+    {
+      "word": "use",
+      "issue": "same-spelling noun/verb records are source-backed article slices; verify stable homonym identity and decide separately whether omitted noun senses 5-7 are in scope"
+    }
+  ],
+  "metrics": {
+    "requested_records": 20,
+    "audited_records": 20,
+    "distinct_words": 19,
+    "findings_count": 2,
+    "review_required_count": 2,
+    "accepted_count": 0,
+    "keep_current_count": 18,
+    "unresolved_count": 1,
+    "canonical_edited": false,
+    "source": "tmp/muller_full_text.txt",
+    "canonical": "src/data/oxford_5000.json"
+  }
+}

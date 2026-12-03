@@ -1,0 +1,39 @@
+{
+  "model_route": "parent_local_readonly_audit",
+  "words": ["same", "used", "both", "every", "face", "used to", "come", "part", "state", "three", "around", "between", "always", "better", "form", "find", "help", "high", "little", "old"],
+  "findings": [
+    {
+      "word": "used",
+      "path": "meanings[0].translation",
+      "before": "подержанный; бывший в употреблении",
+      "after": "подержанный, старый; тех. отработанный, отработавший",
+      "decision": "review_required",
+      "reason": "The isolated source article has an adjective block with two senses: 1) подержанный, старый and 2) тех. отработанный, отработавший. The live record retains only the first sense, so adding the technical sense is a source-backed structural/content repair; do not apply automatically because the record currently has one compact translation and the exact project policy for omitted source senses should be confirmed.",
+      "source": {"path": "tmp/muller_full_text.txt", "line": 199211, "quote": "used 1. [ju:zd] p. p. от use 2. a 1) подержанный, старый 2) тех. отработанный, отработавший"}
+    },
+    {
+      "word": "both",
+      "path": "meanings[1].partOfSpeech",
+      "before": "conjunction",
+      "after": "adverb/conjunction",
+      "decision": "review_required",
+      "reason": "The isolated source article labels the second block 'adv, cj', while the canonical record stores it as conjunction only. This is a POS-scope/schema mapping case; review the project's allowed POS vocabulary before changing it.",
+      "source": {"path": "tmp/muller_full_text.txt", "line": 18382, "quote": "both ... 2. adv, cj: ~ ... and... как..., так и...; и... и...; и к тому же"}
+    }
+  ],
+  "unresolved": [
+    {"word": "used", "paths": ["meanings[0].translation"], "blocker": "source-confirmed omitted technical adjective sense requires structural/content review"},
+    {"word": "both", "paths": ["meanings[1].partOfSpeech"], "blocker": "source POS is adv,cj and canonical POS allow-list/mapping must be confirmed"}
+  ],
+  "metrics": {
+    "records_requested": 20,
+    "records_checked": 20,
+    "findings_count": 2,
+    "unresolved_count": 2,
+    "accepted_changes": 0,
+    "review_required": 2,
+    "keep_current": 18,
+    "canonical_edited": false,
+    "source": "tmp/muller_full_text.txt"
+  }
+}

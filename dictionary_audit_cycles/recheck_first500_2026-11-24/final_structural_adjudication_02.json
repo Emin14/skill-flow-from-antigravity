@@ -1,0 +1,51 @@
+{
+  "cases_requested": 15,
+  "cases_checked": [
+    "day",
+    "use#verb",
+    "use#noun",
+    "used",
+    "both",
+    "name",
+    "book",
+    "number",
+    "play",
+    "away",
+    "today",
+    "point",
+    "read",
+    "hard",
+    "small"
+  ],
+  "changes": [],
+  "keep_current": [
+    {"case": "day", "decision": "keep_current", "reason": "The complete standalone source article has the same nine numbered noun senses represented canonically. Source phrase material such as day off is retained in both meaning examples and the phrase lookup, so no deletion is justified under the current representation policy."},
+    {"case": "use#verb", "decision": "keep_current", "reason": "The source verb article has four numbered constructions matching the four canonical verb meanings; use up is separately represented as a phrase."},
+    {"case": "use#noun", "decision": "keep_current", "reason": "The source noun article has the five learner-relevant senses represented canonically, with no source-confirmed missing homonym or duplicate requiring structural movement."},
+    {"case": "used", "decision": "keep_current", "reason": "The source explicitly distinguishes used as the past participle of use from used adjective sense 2. The canonical record is the Oxford target adjective entry and correctly stores the two adjective glosses; adding the inflectional cross-reference would not be a structural repair."},
+    {"case": "both", "decision": "keep_current", "reason": "The complete source article contains exactly the pronoun and conjunction/adverbial construction already represented by the two canonical meanings."},
+    {"case": "name", "decision": "keep_current", "reason": "The source article supports the existing eight noun senses and six verb constructions. The canonical record preserves useful examples and phrase lookup; embedded source phrase material is not an exact duplicate warranting deletion or ID renumbering."},
+    {"case": "book", "decision": "keep_current", "reason": "The source article's thirteen noun senses and four verb constructions are represented without a confirmed article-boundary error. The attributive sense and book phrases are preserved in schema-appropriate locations."},
+    {"case": "number", "decision": "keep_current", "reason": "The standalone source article has the canonical noun senses and six verb constructions. No exact duplicate meaning or misplaced neighboring article was proven."},
+    {"case": "play", "decision": "keep_current", "reason": "The source article is a broad polysemous play entry; the canonical record preserves distinct noun and verb senses and phrases. Similar glosses do not prove identity, so no merge or split is applied."},
+    {"case": "away", "decision": "keep_current", "reason": "The standalone source article is an adverb with five semantic functions plus away back/off phrase material. The canonical structure retains the source-backed content without a confirmed duplicate or homonym defect."},
+    {"case": "today", "decision": "keep_current", "reason": "The source has two adverb senses and two noun senses, all represented canonically; no structural change is supported."},
+    {"case": "point", "decision": "keep_current", "reason": "The source contains a large numbered noun inventory, verb inventory, and phrase block. The canonical record preserves distinct constructions, including source-marked technical senses; no exact identity proof supports merging or deletion."},
+    {"case": "read", "decision": "keep_current", "reason": "The source separates read I, read II (past/participle), and read III (present participle). The canonical read record correctly represents the lexical read I senses, forms, and phrases; inflectional entries are not missing structural meanings."},
+    {"case": "hard", "decision": "keep_current", "reason": "The source article's adjective, adverb, and noun senses are represented. hard food, hard case, and hard by are source phrase constructions retained through phrases; duplicating them into meanings would reduce lookup clarity rather than repair structure."},
+    {"case": "small", "decision": "keep_current", "reason": "The source article has eleven adjective senses, three noun senses, and phrase material. The canonical record preserves the source sense inventory and the still small voice phrase; no source-confirmed duplicate or omitted homonym requires editing."}
+  ],
+  "rejected": [],
+  "unresolved": [],
+  "metrics": {
+    "requested": 15,
+    "checked": 15,
+    "changes": 0,
+    "keep_current": 15,
+    "rejected": 0,
+    "unresolved": 0,
+    "source": "tmp/muller_full_text.txt",
+    "canonical": "src/data/oxford_5000.json",
+    "canonical_modified": false
+  }
+}

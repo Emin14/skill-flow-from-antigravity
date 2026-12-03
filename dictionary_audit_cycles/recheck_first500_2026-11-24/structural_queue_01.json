@@ -1,0 +1,279 @@
+[
+  {
+    "word": "but",
+    "decision": "review_required",
+    "path": "phrases[2].partOfSpeech",
+    "before": "verb",
+    "after": "conjunction",
+    "source": {
+      "file": "tmp/muller_full_text.txt",
+      "line": 22080,
+      "quote": "3. cj ... cannot but ... не могу не ...; I cannot but agree with you"
+    },
+    "reason": "The canonical phrase \"cannot but\" is labeled verb, while the local source places the construction under but as conjunction. Source confirms a POS-scope discrepancy, but phrase POS policy and construction representation require review before changing.",
+    "confidence": "medium"
+  },
+  {
+    "word": "will",
+    "decision": "review_required",
+    "path": "meanings",
+    "before": "4 meanings: auxiliary verb, modal verb, noun will, noun testament",
+    "after": "Source article has noun senses 1–5 and verb article will II with auxiliary, habitual, and modal uses",
+    "source": {
+      "file": "tmp/muller_full_text.txt",
+      "line": 206458,
+      "quote": "will I ... 1) воля; сила воли ... 4) завещание ... 5) отношение ...; will II ... вспомогательный глагол ... привычное действие ... модальный глагол"
+    },
+    "reason": "The source article contains additional distinct learner-relevant noun and verb constructions not represented as separate canonical meanings. This is a structural reconstruction candidate requiring review; no edit made.",
+    "confidence": "medium"
+  },
+  {
+    "word": "out",
+    "path": "phrases[5]",
+    "decision": "review_required",
+    "before": {
+      "phrase": "to fill out",
+      "partOfSpeech": "verb",
+      "translation": "заполнять(ся), расширять(ся)"
+    },
+    "after": null,
+    "reason": "The construction is source-confirmed inside meaning 2 and is also stored as a phrase. The project policy treats duplicate storage between meanings[].examples and phrases[] as unresolved until representation policy is explicit; do not delete either copy in this audit.",
+    "source": {
+      "file": "tmp/muller_full_text.txt",
+      "line": 124381,
+      "quote": "2. adv ... to fill out а) заполнять(ся); б) расширять(ся)"
+    }
+  },
+  {
+    "word": "get",
+    "path": "meanings[3].examples",
+    "decision": "review_required",
+    "before": [
+      {
+        "en": "I get letters every day",
+        "ru": "я получаю письма каждый день"
+      },
+      {
+        "en": "to get leave",
+        "ru": "получить, взять отпуск"
+      },
+      {
+        "en": "to get singing lessons",
+        "ru": "брать уроки пения"
+      }
+    ],
+    "after": [],
+    "reason": "These three examples are exact duplicates of examples already retained in meanings[0]. The source has a separate numbered sense for receiving/taking, so removing the duplicated list is a structural representation decision rather than an automatic deletion; the source article must be adjudicated before changing it.",
+    "source": {
+      "file": "tmp/muller_full_text.txt",
+      "line": 75522,
+      "quote": "get ... 1) получать; доставать, добывать ... 4) получать; брать; I get letters every day ... to get leave ... to get singing lessons"
+    }
+  },
+  {
+    "word": "get",
+    "path": "meanings[4]",
+    "decision": "review_required",
+    "before": {
+      "id": 5,
+      "partOfSpeech": "verb",
+      "translation": "сесть, попасть (на поезд и т. п.)",
+      "examples": [
+        {
+          "en": "We must get the next train.",
+          "ru": "нам надо сесть на следующий поезд"
+        }
+      ]
+    },
+    "after": null,
+    "reason": "This meaning is an exact duplicate of meanings[2], including translation and example. The source article shows the train sense once; removing the duplicate requires an ID-renumbering/structural decision, so it is deferred rather than silently applied.",
+    "source": {
+      "file": "tmp/muller_full_text.txt",
+      "line": 75522,
+      "quote": "get ... 5) сесть, попасть (на поезд и т. п.)"
+    }
+  },
+  {
+    "word": "back",
+    "path": "meanings",
+    "before": "13 canonical meanings",
+    "after": "review source homonym back I and back II before reconstruction",
+    "decision": "review_required",
+    "confidence": "high",
+    "reason": "The source has a separate homonym 'back I n большой чан' followed by 'back II'; the canonical record omits the standalone first article. Structural homonym handling requires review.",
+    "source_line_or_quote": "back I [bæk] n большой чан; back II [bæk] 1. n 1) спина..."
+  },
+  {
+    "word": "make",
+    "path": "meanings[18].examples[0].ru",
+    "before": "Пожалуйста, перетасуй колоду перед игрой.",
+    "after": "Пожалуйста, подготовьте расклад перед игрой.",
+    "decision": "review_required",
+    "reason": "The English is a bridge construction (make the board), but the current Russian says shuffle the deck; this is a semantic mismatch. Keep structural/terminological repair for review.",
+    "source": {
+      "path": "tmp/muller_full_text.txt",
+      "quote": "No exact standalone make-the-board hit was recoverable from the OCR text; canonical wording itself identifies the bridge construction."
+    }
+  },
+  {
+    "word": "over",
+    "path": "phrases[0].partOfSpeech; phrases[1].partOfSpeech; phrases[2].partOfSpeech",
+    "before": "noun; noun; noun",
+    "after": "adverbial phrase; verb phrase; adverbial phrase",
+    "decision": "review_required",
+    "reason": "These phrase entries are not nouns: she was all over him and that is Tom all over function adverbially, while it can stand over is verbal. The schema's phrase POS allow-list and exact source blocks should be checked before changing them.",
+    "source": {
+      "path": "tmp/muller_full_text.txt",
+      "quote": "The isolated OCR article boundary for over was not safely recoverable in a short local excerpt; classify as structural review rather than apply."
+    }
+  },
+  {
+    "word": "then",
+    "path": "meanings[5].translation",
+    "before": "то время",
+    "after": "к тому времени; с того времени",
+    "decision": "review_required",
+    "reason": "The Russian is malformed/incomplete and does not translate the supplied examples by then and since then. The local source explicitly gives these examples and the gloss 'к тому времени' / 'с того времени'.",
+    "source": {
+      "path": "tmp/muller_full_text.txt",
+      "line": 2936,
+      "quote": "then ... кроме того, к тому же; then you must know it кроме того, вам следует это знать"
+    }
+  },
+  {
+    "word": "way",
+    "path": "meanings[1].translation",
+    "before": "метод, средство, способ; манера; образ действия; условия существования; пути и возможности",
+    "after": "метод, средство, способ; манера; образ действия; условия существования; пути и возможности",
+    "decision": "review_required",
+    "reason": "The field contains an OCR/editorial contamination tail 'парл. пути и способы изыскания денежных средств' in the live record's surrounding text inventory. Meaning boundaries and ownership must be checked against the complete way article before any deletion or split.",
+    "source": {
+      "path": "tmp/muller_full_text.txt",
+      "quote": "Source article boundary and exact line for this tail were not safely isolated in the available OCR excerpt; retain for article-level review."
+    }
+  },
+  {
+    "word": "most",
+    "path": "meanings[0].translation; meanings[2].translation",
+    "before": "превосх. ст. от much 1 и; превосх. ст. от",
+    "after": "превосходная степень от much и many; превосходная степень от much/many",
+    "decision": "review_required",
+    "reason": "Both translations are visibly truncated malformed Russian and lose the grammatical target. Exact source wording should be re-read before applying because this may be an extraction defect rather than a simple text correction.",
+    "source": {
+      "path": "tmp/muller_full_text.txt",
+      "quote": "The local OCR search did not isolate the standalone most article reliably; do not apply without boundary confirmation."
+    }
+  },
+  {
+    "word": "even",
+    "path": "meanings[10].examples",
+    "before": [],
+    "after": "review source-marked adverbial sense and add only if source supplies a construction",
+    "decision": "review_required",
+    "reason": "The meaning is marked as an obsolete adverbial use but has no example. This is a source-coverage/structural question, not grounds to invent an example.",
+    "source": {
+      "path": "tmp/muller_full_text.txt",
+      "quote": "Standalone even article was not safely isolated from OCR for an exact line citation."
+    }
+  },
+  {
+    "word": "right",
+    "path": "meanings[2].partOfSpeech",
+    "before": "adjective",
+    "after": "noun",
+    "decision": "review_required",
+    "reason": "The meaning is plural noun 'истинное положение вещей, действительность', and the example is 'the rights of the case'; the adjective POS is structurally inconsistent.",
+    "source_quote": "right ... n ... при мн. ч.: истинное положение вещей, действительность",
+    "source_location": "tmp/muller_full_text.txt, isolated right article",
+    "confidence": 0.98
+  },
+  {
+    "word": "need",
+    "path": "meanings[1].register",
+    "before": [
+      "британское"
+    ],
+    "after": [],
+    "decision": "review_required",
+    "reason": "The source marks this as plural 'потребности; нужды, запросы'; the British label is likely the known pl-to-British extraction artifact and should not be repaired as a one-word change without the project-level decision.",
+    "source_quote": "need ... n ... при мн. ч.: потребности; нужды, запросы",
+    "source_location": "tmp/muller_full_text.txt, isolated need article",
+    "confidence": 0.96
+  },
+  {
+    "word": "work",
+    "path": "meanings[3].register",
+    "before": [
+      "британское"
+    ],
+    "after": [],
+    "decision": "review_required",
+    "reason": "Plural gloss is present but no source British abbreviation was established; this matches the documented pl-to-British extraction artifact. The same issue recurs in meanings 6, 7, 9 and 10 and needs project-level handling.",
+    "source_quote": "work ... n ... при мн. ч.: общественные работы",
+    "source_location": "tmp/muller_full_text.txt, isolated work article",
+    "confidence": 0.95
+  },
+  {
+    "word": "year",
+    "path": "meanings[1].register",
+    "before": [
+      "британское"
+    ],
+    "after": [],
+    "decision": "review_required",
+    "reason": "The meaning is plural 'возраст, годы'; the British label is consistent with the documented pl-to-British extraction artifact, not a source-confirmed regional label.",
+    "source_quote": "year ... n ... при мн. ч.: возраст, годы",
+    "source_location": "tmp/muller_full_text.txt, isolated year article",
+    "confidence": 0.96
+  },
+  {
+    "word": "before",
+    "path": "meanings[7].examples[0]",
+    "before": {
+      "en": "to be before others in class",
+      "ru": "быть впереди других в классе"
+    },
+    "after": null,
+    "decision": "review_required",
+    "reason": "The canonical record has a bare preposition meaning 'выше; больше' but the example is a comparative/class-ranking construction. The source article needs re-read to determine whether this belongs to the preposition sense or is an extractor boundary/meaning merge.",
+    "source_quote": "before ... to be before others in class; I love him before myself",
+    "source_location": "tmp/muller_full_text.txt, isolated before article",
+    "confidence": 0.86
+  },
+  {
+    "word": "off",
+    "path": "meanings[13].examples[0].en",
+    "before": "an off road",
+    "after": "an off-road",
+    "decision": "review_required",
+    "reason": "Malformed English orthography: attributive off-road is normally hyphenated; the source article uses the adjective construction and the canonical form omits the hyphen.",
+    "source_quote": "off ... a ... an off-road",
+    "source_location": "tmp/muller_full_text.txt, isolated off article",
+    "confidence": 0.93
+  },
+  {
+    "word": "why",
+    "path": "meanings[0].partOfSpeech",
+    "before": "adverb",
+    "after": "adverb",
+    "decision": "review_required",
+    "reason": "The translation includes the interrogative 'почему?' and the canonical meaning mixes the source's interjection marker into an adverb record. Source article structure separates interrogative adverb from interjection senses; exact split/retention requires structural review.",
+    "source_quote": "why ... adv 1) inter. почему? ... 2) rel. почему ... 3) conj. почему; ... 2. int выражает ...",
+    "source_location": "tmp/muller_full_text.txt, isolated why article",
+    "confidence": 0.88
+  },
+  {
+    "word": "call",
+    "path": "meanings[11]",
+    "before": {
+      "partOfSpeech": "noun",
+      "translation": "сделка с обратной премией, сделка с предварительной премией; опцион покупателя"
+    },
+    "after": null,
+    "decision": "review_required",
+    "reason": "This finance sense is not visible in the isolated local Muller call article inspected; it may be a valid later/generated expansion, but source ownership and article boundary must be confirmed before accepting it as part of this source-backed entry.",
+    "source_quote": "call ... n ... зов; ... краткий визит; ... телефонный вызов; ... требование; ... призыв; ... заход (парохода) в порт",
+    "source_location": "tmp/muller_full_text.txt, isolated call article",
+    "confidence": 0.84
+  }
+]

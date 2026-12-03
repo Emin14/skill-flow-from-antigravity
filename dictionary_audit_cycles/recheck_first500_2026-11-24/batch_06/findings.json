@@ -1,0 +1,173 @@
+{
+  "model_route": "parent_local_readonly_audit",
+  "words": [
+    "may",
+    "here",
+    "need",
+    "really",
+    "right",
+    "feel",
+    "work",
+    "year",
+    "being",
+    "day",
+    "too",
+    "before",
+    "off",
+    "why",
+    "still",
+    "take",
+    "many",
+    "call",
+    "never",
+    "make-up"
+  ],
+  "findings": [
+    {
+      "word": "right",
+      "path": "meanings[2].partOfSpeech",
+      "before": "adjective",
+      "after": "noun",
+      "decision": "review_required",
+      "reason": "The meaning is plural noun 'истинное положение вещей, действительность', and the example is 'the rights of the case'; the adjective POS is structurally inconsistent.",
+      "source_quote": "right ... n ... при мн. ч.: истинное положение вещей, действительность",
+      "source_location": "tmp/muller_full_text.txt, isolated right article",
+      "confidence": 0.98
+    },
+    {
+      "word": "need",
+      "path": "meanings[1].register",
+      "before": ["британское"],
+      "after": [],
+      "decision": "review_required",
+      "reason": "The source marks this as plural 'потребности; нужды, запросы'; the British label is likely the known pl-to-British extraction artifact and should not be repaired as a one-word change without the project-level decision.",
+      "source_quote": "need ... n ... при мн. ч.: потребности; нужды, запросы",
+      "source_location": "tmp/muller_full_text.txt, isolated need article",
+      "confidence": 0.96
+    },
+    {
+      "word": "work",
+      "path": "meanings[3].register",
+      "before": ["британское"],
+      "after": [],
+      "decision": "review_required",
+      "reason": "Plural gloss is present but no source British abbreviation was established; this matches the documented pl-to-British extraction artifact. The same issue recurs in meanings 6, 7, 9 and 10 and needs project-level handling.",
+      "source_quote": "work ... n ... при мн. ч.: общественные работы",
+      "source_location": "tmp/muller_full_text.txt, isolated work article",
+      "confidence": 0.95
+    },
+    {
+      "word": "year",
+      "path": "meanings[1].register",
+      "before": ["британское"],
+      "after": [],
+      "decision": "review_required",
+      "reason": "The meaning is plural 'возраст, годы'; the British label is consistent with the documented pl-to-British extraction artifact, not a source-confirmed regional label.",
+      "source_quote": "year ... n ... при мн. ч.: возраст, годы",
+      "source_location": "tmp/muller_full_text.txt, isolated year article",
+      "confidence": 0.96
+    },
+    {
+      "word": "before",
+      "path": "meanings[7].examples[0]",
+      "before": {"en": "to be before others in class", "ru": "быть впереди других в классе"},
+      "after": null,
+      "decision": "review_required",
+      "reason": "The canonical record has a bare preposition meaning 'выше; больше' but the example is a comparative/class-ranking construction. The source article needs re-read to determine whether this belongs to the preposition sense or is an extractor boundary/meaning merge.",
+      "source_quote": "before ... to be before others in class; I love him before myself",
+      "source_location": "tmp/muller_full_text.txt, isolated before article",
+      "confidence": 0.86
+    },
+    {
+      "word": "off",
+      "path": "meanings[13].examples[0].en",
+      "before": "an off road",
+      "after": "an off-road",
+      "decision": "review_required",
+      "reason": "Malformed English orthography: attributive off-road is normally hyphenated; the source article uses the adjective construction and the canonical form omits the hyphen.",
+      "source_quote": "off ... a ... an off-road",
+      "source_location": "tmp/muller_full_text.txt, isolated off article",
+      "confidence": 0.93
+    },
+    {
+      "word": "why",
+      "path": "meanings[0].partOfSpeech",
+      "before": "adverb",
+      "after": "adverb",
+      "decision": "review_required",
+      "reason": "The translation includes the interrogative 'почему?' and the canonical meaning mixes the source's interjection marker into an adverb record. Source article structure separates interrogative adverb from interjection senses; exact split/retention requires structural review.",
+      "source_quote": "why ... adv 1) inter. почему? ... 2) rel. почему ... 3) conj. почему; ... 2. int выражает ...",
+      "source_location": "tmp/muller_full_text.txt, isolated why article",
+      "confidence": 0.88
+    },
+    {
+      "word": "call",
+      "path": "meanings[11]",
+      "before": {"partOfSpeech": "noun", "translation": "сделка с обратной премией, сделка с предварительной премией; опцион покупателя"},
+      "after": null,
+      "decision": "review_required",
+      "reason": "This finance sense is not visible in the isolated local Muller call article inspected; it may be a valid later/generated expansion, but source ownership and article boundary must be confirmed before accepting it as part of this source-backed entry.",
+      "source_quote": "call ... n ... зов; ... краткий визит; ... телефонный вызов; ... требование; ... призыв; ... заход (парохода) в порт",
+      "source_location": "tmp/muller_full_text.txt, isolated call article",
+      "confidence": 0.84
+    },
+    {
+      "word": "day",
+      "path": "meanings[1].examples[1].en",
+      "before": "at day",
+      "after": "at daybreak",
+      "decision": "review_required",
+      "reason": "The English example is malformed or truncated in isolation: 'at day' does not express the supplied Russian gloss 'на заре, на рассвете'. Boundary/source wording must be checked before changing it.",
+      "source_quote": "day ... at day ... на заре, на рассвете",
+      "source_location": "tmp/muller_full_text.txt, isolated day article",
+      "confidence": 0.9
+    }
+  ],
+  "unresolved": [
+    {
+      "word": "right",
+      "issue": "meaning 3 POS/numbering and possible source-boundary reconstruction require structural review"
+    },
+    {
+      "word": "need",
+      "issue": "regional-label artifact requires project-level policy, not a local edit"
+    },
+    {
+      "word": "work",
+      "issue": "multiple likely pl-to-British register artifacts require project-level policy"
+    },
+    {
+      "word": "year",
+      "issue": "pl-to-British register artifact requires project-level policy"
+    },
+    {
+      "word": "before",
+      "issue": "meaning/example boundary needs complete source block review"
+    },
+    {
+      "word": "why",
+      "issue": "mixed source POS markers need structural split decision"
+    },
+    {
+      "word": "call",
+      "issue": "finance sense source ownership not confirmed by local isolated article"
+    },
+    {
+      "word": "day",
+      "issue": "possibly truncated source example"
+    }
+  ],
+  "metrics": {
+    "requested_records": 20,
+    "audited_records": 20,
+    "distinct_words": 20,
+    "findings_count": 9,
+    "review_required_count": 9,
+    "accepted_count": 0,
+    "keep_current_count": 11,
+    "unresolved_count": 8,
+    "canonical_edited": false,
+    "source": "tmp/muller_full_text.txt",
+    "canonical": "src/data/oxford_5000.json"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "scope":"first500_structural_recheck_safe_apply",
+  "source":"tmp/muller_full_text.txt",
+  "changes":[
+    {"word":"but","path":"phrases[2].partOfSpeech","op":"replace","before":"verb","after":"conjunction","source_line":22082},
+    {"word":"then","path":"meanings[5].translation","op":"replace","before":"то время","after":"к тому времени; с того времени","source_line":22367},
+    {"word":"off","path":"meanings[13].examples[0].en","op":"replace","before":"an off road","after":"an off-road","source_line":14588},
+    {"word":"used","path":"meanings[0].translation","op":"replace","before":"подержанный; бывший в употреблении","after":"подержанный, старый; тех. отработанный, отработавший","source_line":199211},
+    {"word":"country","path":"meanings[7].partOfSpeech","op":"replace","before":"noun","after":"adjective","source_line":39338},
+    {"word":"read","path":"phrases[3].register","op":"replace","before":["строительное дело"],"after":[],"source_line":107231},
+    {"word":"hard","path":"meanings[3].register","op":"replace","before":["строительное"],"after":[],"source_line":84428},
+    {"word":"cut","path":"meanings[4].register","op":"replace","before":["строительное"],"after":[],"source_line":42210},
+    {"word":"soon","path":"meanings","op":"append","before_count":2,"after":{"partOfSpeech":"adverb","translation":"охотно","examples":[{"en":"I would just as soon not go there","ru":"я охотно не пошёл бы туда совсем"}],"register":[],"id":3},"source_line":171662},
+    {"word":"type","path":"meanings[4].register","op":"replace","before":["полиграфия","литературоведение"],"after":["полиграфия"],"source_line":194901}
+  ],
+  "rejected":[],
+  "unresolved_count_after":18
+}

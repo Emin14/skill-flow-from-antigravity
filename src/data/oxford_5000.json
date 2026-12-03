@@ -14119,7 +14119,7 @@
           },
           {
             "en": "up in arms",
-            "ru": "готовый к борьбе, сопротивлению"
+            "ru": "готовый к борьбе, сопротивлению; охваченный восстанием"
           },
           {
             "en": "to be up in arms against somebody",
@@ -26024,7 +26024,7 @@
         "examples": [
           {
             "en": "I believe so",
-            "ru": "кажется, так"
+            "ru": "кажется, так; по-моему, так; да (в ответе)"
           },
           {
             "en": "I believe not",
@@ -38659,9 +38659,7 @@
             "ru": "щебень"
           }
         ],
-        "register": [
-          "жаргон"
-        ],
+        "register": [],
         "id": 1,
         "primary": true
       },
@@ -38723,9 +38721,7 @@
             "ru": "уныние"
           }
         ],
-        "register": [
-          "жаргон"
-        ],
+        "register": [],
         "id": 9
       }
     ],
@@ -40941,7 +40937,7 @@
       },
       {
         "id": 9,
-        "partOfSpeech": "noun",
+        "partOfSpeech": "adjective",
         "translation": "практический, деловой (business перед другим существительным)",
         "examples": [
           {
@@ -41179,7 +41175,7 @@
       {
         "id": 3,
         "phrase": "cannot but",
-        "partOfSpeech": "verb",
+        "partOfSpeech": "conjunction",
         "translation": "не мочь не (согласиться, признать)",
         "register": [
           "книжное"
@@ -45423,7 +45419,7 @@
       },
       {
         "partOfSpeech": "verb",
-        "translation": "передавать (по, телевидению)",
+        "translation": "передавать (по радио, телевидению)",
         "examples": [],
         "register": [
           "радио"
@@ -47072,6 +47068,34 @@
           }
         ],
         "register": []
+      },
+      {
+        "id": 16,
+        "partOfSpeech": "noun",
+        "translation": "тормоз, стопор; арретир",
+        "examples": [],
+        "register": [
+          "техническое"
+        ]
+      },
+      {
+        "id": 17,
+        "partOfSpeech": "verb",
+        "translation": "догнать",
+        "examples": [],
+        "register": []
+      },
+      {
+        "id": 18,
+        "partOfSpeech": "verb",
+        "translation": "ударить; попасть",
+        "examples": [
+          {
+            "en": "I caught him one in the eye",
+            "ru": "я подставил ему синяк под глазом"
+          }
+        ],
+        "register": []
       }
     ],
     "phrases": [
@@ -47777,7 +47801,7 @@
       },
       {
         "partOfSpeech": "noun",
-        "translation": "ячейка; ячея; ячейка",
+        "translation": "ячейка; ячея",
         "examples": [],
         "register": [
           "политика"
@@ -48703,9 +48727,7 @@
         "partOfSpeech": "noun",
         "translation": "сложная задача, проблема",
         "examples": [],
-        "register": [
-          "жаргон"
-        ],
+        "register": [],
         "id": 2,
         "primary": true
       },
@@ -51077,7 +51099,7 @@
       {
         "id": 6,
         "partOfSpeech": "noun",
-        "translation": "галочка (знак проверки)",
+        "translation": "фишка, марка (в карточной игре)",
         "examples": [],
         "register": []
       },
@@ -56008,11 +56030,17 @@
           },
           {
             "en": "closed work",
-            "ru": "подземные работы"
+            "ru": "подземные работы",
+            "register": [
+              "горное дело"
+            ]
           },
           {
             "en": "closed shop",
-            "ru": "предприятие, принимающее на работу только членов профсоюза (на основании договора с профсоюзом)"
+            "ru": "предприятие, принимающее на работу только членов профсоюза (на основании договора с профсоюзом)",
+            "register": [
+              "американский английский"
+            ]
           },
           {
             "en": "closed economy",
@@ -56023,10 +56051,7 @@
             "ru": "время, когда запрещена охота"
           }
         ],
-        "register": [
-          "американский английский",
-          "горное дело"
-        ],
+        "register": [],
         "id": 1,
         "primary": true
       },
@@ -59999,9 +60024,7 @@
             "ru": "временная комиссия"
           }
         ],
-        "register": [
-          "коммерческое"
-        ],
+        "register": [],
         "id": 2,
         "primary": true
       },
@@ -62324,9 +62347,7 @@
         "partOfSpeech": "noun",
         "translation": "комплекс, совокупность",
         "examples": [],
-        "register": [
-          "коммерческое"
-        ],
+        "register": [],
         "id": 1,
         "primary": true
       },
@@ -62334,9 +62355,7 @@
         "partOfSpeech": "noun",
         "translation": "комплекс; пунктик, заскок",
         "examples": [],
-        "register": [
-          "коммерческое"
-        ],
+        "register": [],
         "id": 2,
         "primary": true
       },
@@ -62349,9 +62368,7 @@
             "ru": "сложные машины"
           }
         ],
-        "register": [
-          "жаргон"
-        ],
+        "register": [],
         "id": 3,
         "primary": true
       },
@@ -62359,9 +62376,7 @@
         "partOfSpeech": "adjective",
         "translation": "сложный, трудный; запутанный",
         "examples": [],
-        "register": [
-          "жаргон"
-        ],
+        "register": [],
         "id": 4,
         "primary": true
       },
@@ -62375,8 +62390,7 @@
           }
         ],
         "register": [
-          "математика",
-          "коммерческое"
+          "математика"
         ],
         "id": 5
       },
@@ -72336,7 +72350,7 @@
       },
       {
         "id": 8,
-        "partOfSpeech": "noun",
+        "partOfSpeech": "adjective",
         "translation": "сельский; деревенский",
         "examples": [],
         "register": []
@@ -77546,9 +77560,7 @@
         "partOfSpeech": "noun",
         "translation": "стрижка (волос)",
         "examples": [],
-        "register": [
-          "строительное"
-        ]
+        "register": []
       },
       {
         "id": 6,
@@ -78238,7 +78250,6 @@
           }
         ],
         "register": [
-          "искусство",
           "юридическое",
           "британское"
         ],
@@ -85464,6 +85475,13 @@
           }
         ],
         "register": []
+      },
+      {
+        "id": 11,
+        "partOfSpeech": "verb",
+        "translation": "проектировать, быть конструктором",
+        "examples": [],
+        "register": []
       }
     ],
     "phrases": [
@@ -89100,9 +89118,7 @@
             "ru": "прямой, неуклончивый ответ"
           }
         ],
-        "register": [
-          "ветеринария"
-        ],
+        "register": [],
         "id": 2,
         "primary": true
       },
@@ -93949,9 +93965,7 @@
         "partOfSpeech": "noun",
         "translation": "искусственная муха (употр. для ужения)",
         "examples": [],
-        "register": [
-          "искусство"
-        ],
+        "register": [],
         "id": 7
       },
       {
@@ -96800,9 +96814,7 @@
             "ru": "игра закончилась вничью"
           }
         ],
-        "register": [
-          "спортивное"
-        ]
+        "register": []
       },
       {
         "id": 4,
@@ -96814,9 +96826,7 @@
             "ru": "он привлекает массу публики"
           }
         ],
-        "register": [
-          "театр"
-        ]
+        "register": []
       },
       {
         "id": 5,
@@ -96830,7 +96840,9 @@
         "partOfSpeech": "noun",
         "translation": "разводной мост",
         "examples": [],
-        "register": []
+        "register": [
+          "американское"
+        ]
       },
       {
         "id": 7,
@@ -109318,11 +109330,11 @@
       {
         "id": 6,
         "partOfSpeech": "noun",
-        "translation": "агент по продаже домов, земельных участков и имений",
+        "translation": "в роли определения (attr.)",
         "examples": [
           {
             "en": "estate agent",
-            "ru": "управляющий имением"
+            "ru": "управляющий имением; агент по продаже домов, земельных участков и имений"
           },
           {
             "en": "estate duty",
@@ -109846,7 +109858,7 @@
       },
       {
         "id": 3,
-        "partOfSpeech": "noun",
+        "partOfSpeech": "adjective",
         "translation": "вечерний",
         "examples": [
           {
@@ -111856,9 +111868,7 @@
             "ru": "ничто не может служить оправданием его поведению"
           }
         ],
-        "register": [
-          "жаргон"
-        ],
+        "register": [],
         "primary": true
       },
       {
@@ -116808,11 +116818,11 @@
       {
         "id": 3,
         "partOfSpeech": "noun",
-        "translation": "честность; верность, лояльность; добросовестно",
+        "translation": "честность; верность, лояльность",
         "examples": [
           {
             "en": "in good faith",
-            "ru": "честно"
+            "ru": "честно; добросовестно"
           },
           {
             "en": "in bad faith",
@@ -117918,7 +117928,7 @@
       },
       {
         "partOfSpeech": "verb",
-        "translation": "обыскивать",
+        "translation": "развёртывать(ся) веером",
         "examples": [
           {
             "en": "fan out",
@@ -120253,9 +120263,7 @@
         "partOfSpeech": "noun",
         "translation": "(обыкн. при мн. ч.:) черты лица",
         "examples": [],
-        "register": [
-          "британское"
-        ],
+        "register": [],
         "id": 2,
         "primary": true
       },
@@ -120268,11 +120276,9 @@
       },
       {
         "partOfSpeech": "noun",
-        "translation": "сенсационный материал (о статье, сообщении по или телевидению)",
+        "translation": "сенсационный материал (о статье, сообщении по радио или телевидению)",
         "examples": [],
-        "register": [
-          "радио"
-        ],
+        "register": [],
         "id": 4
       },
       {
@@ -122174,7 +122180,7 @@
       },
       {
         "partOfSpeech": "adjective",
-        "translation": "боевой; самолёт-истребитель",
+        "translation": "воинственный, боевой",
         "examples": [
           {
             "en": "fighting arm",
@@ -122892,6 +122898,32 @@
         ],
         "register": [],
         "primary": true
+      },
+      {
+        "id": 8,
+        "partOfSpeech": "noun",
+        "translation": "тонкая нить",
+        "examples": [],
+        "register": []
+      },
+      {
+        "id": 9,
+        "partOfSpeech": "verb",
+        "translation": "сниматься в кино",
+        "examples": [],
+        "register": []
+      },
+      {
+        "id": 10,
+        "partOfSpeech": "verb",
+        "translation": "быть фотогеничным",
+        "examples": [
+          {
+            "en": "she films well",
+            "ru": "она фотогенична"
+          }
+        ],
+        "register": []
       }
     ],
     "phrases": [
@@ -128896,7 +128928,7 @@
       },
       {
         "id": 4,
-        "partOfSpeech": "noun",
+        "partOfSpeech": "adjective",
         "translation": "питательность; пищевая ценность",
         "examples": [
           {
@@ -131741,7 +131773,7 @@
     },
     "meanings": [
       {
-        "partOfSpeech": "noun",
+        "partOfSpeech": "adjective",
         "translation": "четвёртый",
         "examples": [],
         "register": [],
@@ -138105,40 +138137,6 @@
         ],
         "register": [],
         "id": 3
-      },
-      {
-        "partOfSpeech": "verb",
-        "translation": "получать; брать",
-        "examples": [
-          {
-            "en": "I get letters every day",
-            "ru": "я получаю письма ежедневно"
-          },
-          {
-            "en": "to get leave",
-            "ru": "получить, взять отпуск"
-          },
-          {
-            "en": "to get singing lessons",
-            "ru": "брать уроки пения"
-          }
-        ],
-        "register": [],
-        "id": 4,
-        "primary": true
-      },
-      {
-        "partOfSpeech": "verb",
-        "translation": "сесть, попасть (на поезд и т. п.)",
-        "examples": [
-          {
-            "en": "We must get the next train.",
-            "ru": "Нам нужно сесть на следующий поезд.",
-            "origin": "generated"
-          }
-        ],
-        "register": [],
-        "id": 5
       },
       {
         "partOfSpeech": "verb",
@@ -145099,7 +145097,7 @@
       {
         "id": 5,
         "partOfSpeech": "verb",
-        "translation": "укорачиваться; отращивать (бороду, волосы и т. п.)",
+        "translation": "отращивать (бороду, волосы и т. п.)",
         "examples": [],
         "register": [],
         "primary": true
@@ -145166,7 +145164,7 @@
         "id": 8,
         "phrase": "grow down",
         "partOfSpeech": "phrasal verb",
-        "translation": "уменьшаться",
+        "translation": "уменьшаться; укорачиваться",
         "examples": [],
         "register": []
       }
@@ -148338,9 +148336,7 @@
             "ru": "быть (слишком) строгим с кем-либо"
           }
         ],
-        "register": [
-          "строительное"
-        ],
+        "register": [],
         "id": 4
       },
       {
@@ -157339,7 +157335,7 @@
       },
       {
         "id": 3,
-        "partOfSpeech": "adverb",
+        "partOfSpeech": "conjunction",
         "translation": "как",
         "examples": [
           {
@@ -183643,7 +183639,7 @@
       },
       {
         "id": 2,
-        "partOfSpeech": "noun",
+        "partOfSpeech": "adjective",
         "translation": "библиотечный",
         "examples": [
           {
@@ -183651,8 +183647,12 @@
             "ru": "читатель библиотеки"
           },
           {
+            "en": "library reader",
+            "ru": "аппарат для чтения микрофильмов"
+          },
+          {
             "en": "library stock",
-            "ru": "библиотечный фонд аппарат для чтения микрофильмов"
+            "ru": "библиотечный фонд"
           }
         ],
         "register": [
@@ -184039,7 +184039,7 @@
       },
       {
         "phrase": "white lie",
-        "partOfSpeech": "verb",
+        "partOfSpeech": "noun",
         "translation": "невинная ложь",
         "examples": [],
         "register": [],
@@ -184737,7 +184737,7 @@
           },
           {
             "en": "light upon",
-            "ru": "smth. проливать свет на что-либо"
+            "ru": "проливать свет на что-либо"
           }
         ],
         "register": [
@@ -191895,7 +191895,7 @@
         "id": 7
       },
       {
-        "partOfSpeech": "noun",
+        "partOfSpeech": "adjective",
         "translation": "в роли определения: машинный",
         "examples": [
           {
@@ -193280,13 +193280,8 @@
       },
       {
         "partOfSpeech": "verb",
-        "translation": "подготовить расклад (в бридже: make the board)",
-        "examples": [
-          {
-            "en": "Please make the board before we play.",
-            "ru": "Пожалуйста, перетасуй колоду перед игрой."
-          }
-        ],
+        "translation": "тасовать (карты)",
+        "examples": [],
         "register": [
           "карточный термин"
         ],
@@ -196062,7 +196057,7 @@
       },
       {
         "id": 6,
-        "partOfSpeech": "noun",
+        "partOfSpeech": "adjective",
         "translation": "брачный; закрепление определённого имущества за (будущей) женой",
         "examples": [
           {
@@ -196377,7 +196372,7 @@
         "translation": "массирование; сосредоточение; ударная группа",
         "examples": [
           {
-            "en": "mass of manreuvre",
+            "en": "mass of manoeuvre",
             "ru": "манёвренный кулак"
           }
         ],
@@ -197802,7 +197797,13 @@
         "id": 1,
         "partOfSpeech": "noun",
         "translation": "мэр",
-        "examples": [],
+        "examples": [
+          {
+            "en": "She was elected mayor of our city last year.",
+            "ru": "В прошлом году её избрали мэром нашего города.",
+            "origin": "generated"
+          }
+        ],
         "register": [],
         "primary": true
       }
@@ -198100,14 +198101,6 @@
         ],
         "register": [],
         "id": 1,
-        "primary": true
-      },
-      {
-        "partOfSpeech": "adjective",
-        "translation": "значащий; (много)значительный, выразительный",
-        "examples": [],
-        "register": [],
-        "id": 2,
         "primary": true
       }
     ]
@@ -203439,9 +203432,7 @@
         "partOfSpeech": "noun",
         "translation": "командировка, поручение",
         "examples": [],
-        "register": [
-          "коммерческое"
-        ],
+        "register": [],
         "id": 3
       },
       {
@@ -205344,7 +205335,13 @@
         "id": 1,
         "partOfSpeech": "noun",
         "translation": "мораль",
-        "examples": [],
+        "examples": [
+          {
+            "en": "Public morality has changed a lot over the last fifty years.",
+            "ru": "Общественная мораль сильно изменилась за последние пятьдесят лет.",
+            "origin": "generated"
+          }
+        ],
         "register": [],
         "primary": true
       },
@@ -205352,7 +205349,13 @@
         "id": 2,
         "partOfSpeech": "noun",
         "translation": "нравственное поведение",
-        "examples": [],
+        "examples": [
+          {
+            "en": "He was known as a man of strict morality.",
+            "ru": "Он был известен как человек строгих нравственных правил.",
+            "origin": "generated"
+          }
+        ],
         "register": [],
         "primary": true
       },
@@ -205373,7 +205376,13 @@
         "id": 4,
         "partOfSpeech": "noun",
         "translation": "при мн. ч.: основы морали; этика",
-        "examples": [],
+        "examples": [
+          {
+            "en": "The book compares the moralities of ancient Greece and Rome.",
+            "ru": "Книга сравнивает этические учения Древней Греции и Рима.",
+            "origin": "generated"
+          }
+        ],
         "register": [],
         "primary": true
       },
@@ -205381,7 +205390,13 @@
         "id": 5,
         "partOfSpeech": "noun",
         "translation": "моралите",
-        "examples": [],
+        "examples": [
+          {
+            "en": "Everyman is the best known of the medieval moralities.",
+            "ru": "«Каждый» — самое известное из средневековых моралите.",
+            "origin": "generated"
+          }
+        ],
         "register": [
           "театр",
           "историческое"
@@ -205720,7 +205735,7 @@
     "meanings": [
       {
         "partOfSpeech": "adjective",
-        "translation": "превосх. ст. от much 1 и",
+        "translation": "превосх. ст. от much 1 и many 1; наибольший",
         "examples": [
           {
             "en": "Most people prefer tea.",
@@ -205819,7 +205834,7 @@
       {
         "id": 1,
         "phrase": "this is at most a makeshift",
-        "partOfSpeech": "noun",
+        "partOfSpeech": "adverb",
         "translation": "это не больше, чем паллиатив",
         "examples": [],
         "register": []
@@ -209118,8 +209133,7 @@
         "translation": "при мн. ч.: язычники, неевреи",
         "examples": [],
         "register": [
-          "библеизм",
-          "британское"
+          "библеизм"
         ],
         "primary": true
       },
@@ -212379,13 +212393,7 @@
       {
         "partOfSpeech": "adverb",
         "translation": "недавно, только что",
-        "examples": [
-          {
-            "en": "We bought some new-laid eggs.",
-            "ru": "Мы купили несколько свежеснесённых яиц.",
-            "origin": "generated"
-          }
-        ],
+        "examples": [],
         "register": [],
         "id": 10
       },
@@ -212805,9 +212813,7 @@
         "partOfSpeech": "adjective",
         "translation": "сладкий, вкусный",
         "examples": [],
-        "register": [
-          "жаргон"
-        ]
+        "register": []
       },
       {
         "id": 6,
@@ -215698,7 +215704,7 @@
       },
       {
         "partOfSpeech": "conjunction",
-        "translation": "теперь когда, раз уж",
+        "translation": "теперь, когда; раз уж",
         "examples": [
           {
             "en": "I need not stay, now you are here",
@@ -215738,9 +215744,7 @@
             "ru": "в дальнейшем, впредь"
           }
         ],
-        "register": [
-          "поэтическое"
-        ],
+        "register": [],
         "id": 6,
         "primary": true
       }
@@ -218874,7 +218878,7 @@
         "translation": "дальний, более удалённый",
         "examples": [
           {
-            "en": "an off road",
+            "en": "an off-road",
             "ru": "отдалённая дорога"
           }
         ],
@@ -220697,7 +220701,7 @@
           },
           {
             "en": "once in a while (or once in a way)",
-            "ru": "a while (или way) иногда, изредка"
+            "ru": "(или way) иногда, изредка"
           },
           {
             "en": "once again (or more)",
@@ -223542,7 +223546,7 @@
       },
       {
         "id": 6,
-        "partOfSpeech": "noun",
+        "partOfSpeech": "adjective",
         "translation": "организационный",
         "examples": [],
         "register": []
@@ -226101,7 +226105,7 @@
       {
         "id": 1,
         "phrase": "she was all over him",
-        "partOfSpeech": "noun",
+        "partOfSpeech": "preposition",
         "translation": "она не знала, как угодить ему",
         "examples": [],
         "register": []
@@ -226109,7 +226113,7 @@
       {
         "id": 2,
         "phrase": "it can stand over",
-        "partOfSpeech": "noun",
+        "partOfSpeech": "verb",
         "translation": "это может подождать",
         "examples": [],
         "register": []
@@ -226117,7 +226121,7 @@
       {
         "id": 3,
         "phrase": "that is Tom all over",
-        "partOfSpeech": "noun",
+        "partOfSpeech": "adverb",
         "translation": "это так характерно для Тома, это так похоже на Тома",
         "examples": [],
         "register": []
@@ -230593,7 +230597,7 @@
       {
         "id": 1,
         "phrase": "partner with",
-        "partOfSpeech": "noun",
+        "partOfSpeech": "verb",
         "translation": "участник; соучастник (in, of — в чём-либо); товарищ (по делу, работе)",
         "register": [],
         "examples": []
@@ -243929,7 +243933,7 @@
         "id": 2,
         "phrase": "pop off",
         "partOfSpeech": "verb",
-        "translation": "умереть (or pop off the hooks); внезапно уйти",
+        "translation": "умереть (тж. pop off the hooks); внезапно уйти",
         "examples": [],
         "register": [
           "разговорное",
@@ -263494,9 +263498,7 @@
         "partOfSpeech": "verb",
         "translation": "читать между строк",
         "examples": [],
-        "register": [
-          "строительное дело"
-        ]
+        "register": []
       }
     ],
     "forms": {
@@ -264792,7 +264794,7 @@
         "examples": [
           {
             "en": "to receive stolen goods",
-            "ru": "укрывать краденное"
+            "ru": "принимать краденое"
           }
         ],
         "register": [],
@@ -271919,9 +271921,7 @@
             "ru": "научно-исследовательская работа"
           }
         ],
-        "register": [
-          "научное"
-        ],
+        "register": [],
         "id": 3,
         "primary": true
       },
@@ -278054,6 +278054,24 @@
       {
         "id": 4,
         "partOfSpeech": "noun",
+        "translation": "штрек",
+        "examples": [],
+        "register": [
+          "горное дело"
+        ]
+      },
+      {
+        "id": 5,
+        "partOfSpeech": "noun",
+        "translation": "амер. железная дорога",
+        "examples": [],
+        "register": [
+          "американский английский"
+        ]
+      },
+      {
+        "id": 6,
+        "partOfSpeech": "noun",
         "translation": "обыкн. при мн. ч.: рейд (стоянка судов)",
         "examples": [],
         "register": [
@@ -278061,7 +278079,7 @@
         ]
       },
       {
-        "id": 5,
+        "id": 7,
         "partOfSpeech": "noun",
         "translation": "в роли определения: дорожный",
         "examples": [],
@@ -285927,7 +285945,7 @@
         "id": 4
       },
       {
-        "partOfSpeech": "verb",
+        "partOfSpeech": "noun",
         "translation": "камень (на зубах)",
         "examples": [],
         "register": [],
@@ -285990,7 +286008,7 @@
         "id": 12
       },
       {
-        "partOfSpeech": "verb",
+        "partOfSpeech": "noun",
         "translation": "(the Scales) = Libra",
         "examples": [],
         "register": [],
@@ -286039,7 +286057,7 @@
         "id": 17
       },
       {
-        "partOfSpeech": "verb",
+        "partOfSpeech": "noun",
         "translation": "масштаб; размер; the scale to be 1:50,000 в масштабе 1:50 000",
         "examples": [
           {
@@ -287837,14 +287855,14 @@
         "register": [
           "просодия"
         ],
-        "id": 15
+        "id": 14
       },
       {
         "partOfSpeech": "verb",
         "translation": "производить проверку политической благонадёжности",
         "examples": [],
         "register": [],
-        "id": 16
+        "id": 15
       },
       {
         "partOfSpeech": "verb",
@@ -287853,7 +287871,7 @@
         "register": [
           "военное"
         ],
-        "id": 17
+        "id": 16
       },
       {
         "partOfSpeech": "verb",
@@ -287862,7 +287880,7 @@
         "register": [
           "специальный термин"
         ],
-        "id": 18
+        "id": 17
       }
     ],
     "phrases": [
@@ -293091,7 +293109,7 @@
       },
       {
         "partOfSpeech": "verb",
-        "translation": "у жить службу",
+        "translation": "служить службу",
         "examples": [],
         "register": [
           "церковное",
@@ -298231,7 +298249,7 @@
       },
       {
         "partOfSpeech": "verb",
-        "translation": "донести в полицию (на кого-либо)",
+        "translation": "искать работу, место",
         "examples": [
           {
             "en": "shop around",
@@ -300028,7 +300046,7 @@
       {
         "id": 5,
         "partOfSpeech": "adjective",
-        "translation": "тоскующий (for — почему-либо)",
+        "translation": "тоскующий (for — по чему-либо)",
         "examples": [
           {
             "en": "to be sick at heart",
@@ -303344,7 +303362,7 @@
       },
       {
         "phrase": "to change one's skin",
-        "partOfSpeech": "noun",
+        "partOfSpeech": "verb",
         "translation": "неузнаваемо измениться",
         "examples": [],
         "register": [],
@@ -309029,6 +309047,18 @@
         ],
         "register": [],
         "primary": true
+      },
+      {
+        "partOfSpeech": "adverb",
+        "translation": "охотно",
+        "examples": [
+          {
+            "en": "I would just as soon not go there",
+            "ru": "я охотно не пошёл бы туда совсем"
+          }
+        ],
+        "register": [],
+        "id": 3
       }
     ]
   },
@@ -313936,7 +313966,7 @@
       },
       {
         "partOfSpeech": "noun",
-        "translation": "позор, пятно",
+        "translation": "место в списке, программе и т. п.",
         "examples": [
           {
             "en": "without a spot on his reputation",
@@ -313985,7 +314015,7 @@
       },
       {
         "partOfSpeech": "noun",
-        "translation": "короткая теле- или радиопередача (между основными программами)",
+        "translation": "прожектор для подсветки; центр внимания",
         "examples": [],
         "register": [
           "телевидение",
@@ -325772,9 +325802,7 @@
             "ru": "структура предложения"
           }
         ],
-        "register": [
-          "строительное"
-        ],
+        "register": [],
         "primary": true
       }
     ]
@@ -329371,7 +329399,7 @@
       },
       {
         "id": 2,
-        "partOfSpeech": "noun",
+        "partOfSpeech": "adjective",
         "translation": "воскресный",
         "examples": [],
         "register": [],
@@ -332320,9 +332348,7 @@
         "partOfSpeech": "adjective",
         "translation": "сладкий",
         "examples": [],
-        "register": [
-          "жаргон"
-        ],
+        "register": [],
         "id": 1,
         "primary": true
       },
@@ -335298,6 +335324,15 @@
           "радио"
         ],
         "id": 12
+      },
+      {
+        "id": 13,
+        "partOfSpeech": "verb",
+        "translation": "связываться (по радио)",
+        "examples": [],
+        "register": [
+          "радио"
+        ]
       }
     ],
     "phrases": [
@@ -340149,7 +340184,7 @@
       },
       {
         "partOfSpeech": "adverb",
-        "translation": "то время",
+        "translation": "к тому времени; с того времени",
         "examples": [
           {
             "en": "by then",
@@ -340263,7 +340298,7 @@
       {
         "id": 2,
         "partOfSpeech": "noun",
-        "translation": "необоснованное предположение",
+        "translation": "версия, предположение",
         "examples": [
           {
             "en": "to have a theory that...",
@@ -340317,7 +340352,13 @@
         "id": 1,
         "partOfSpeech": "noun",
         "translation": "лечение, терапия",
-        "examples": [],
+        "examples": [
+          {
+            "en": "After the surgery, he needed months of physical therapy.",
+            "ru": "После операции ему были нужны месяцы физиотерапии.",
+            "origin": "generated"
+          }
+        ],
         "register": [],
         "primary": true
       }
@@ -340551,9 +340592,7 @@
         "partOfSpeech": "adverb",
         "translation": "поэтому, следовательно",
         "examples": [],
-        "register": [
-          "поэтическое"
-        ],
+        "register": [],
         "primary": true
       }
     ]
@@ -340572,7 +340611,13 @@
         "id": 1,
         "partOfSpeech": "noun",
         "translation": "тезис; положение",
-        "examples": [],
+        "examples": [
+          {
+            "en": "The central thesis of his book is that money cannot buy happiness.",
+            "ru": "Центральный тезис его книги — деньги не могут купить счастье.",
+            "origin": "generated"
+          }
+        ],
         "register": [],
         "primary": true
       },
@@ -340580,7 +340625,13 @@
         "id": 2,
         "partOfSpeech": "noun",
         "translation": "диссертация",
-        "examples": [],
+        "examples": [
+          {
+            "en": "She is writing her master's thesis on renewable energy.",
+            "ru": "Она пишет магистерскую диссертацию по возобновляемой энергетике.",
+            "origin": "generated"
+          }
+        ],
         "register": [],
         "primary": true
       },
@@ -340596,7 +340647,13 @@
         "id": 4,
         "partOfSpeech": "noun",
         "translation": "безударный слог стопы",
-        "examples": [],
+        "examples": [
+          {
+            "en": "In classical scansion, the thesis is the unstressed part of the foot.",
+            "ru": "В классическом стихосложении тезис — безударная часть стопы.",
+            "origin": "generated"
+          }
+        ],
         "register": [
           "литературоведение"
         ],
@@ -343111,17 +343168,7 @@
         "partOfSpeech": "verb",
         "translation": "вертеть; крутить (шёлк)",
         "examples": [],
-        "register": [
-          "американский английский",
-          "военное",
-          "охотничий термин",
-          "парламентское",
-          "разговорное",
-          "спортивное",
-          "техническое",
-          "химия",
-          "юридическое"
-        ],
+        "register": [],
         "id": 24
       }
     ],
@@ -347858,7 +347905,7 @@
             "ru": "листья тронуты морозом"
           },
           {
-            "en": "he is slightly touched s",
+            "en": "he is slightly touched",
             "ru": "у него не все дома"
           }
         ],
@@ -347874,9 +347921,7 @@
             "ru": "розоватые облака"
           }
         ],
-        "register": [
-          "жаргон"
-        ],
+        "register": [],
         "id": 25
       },
       {
@@ -351957,6 +352002,14 @@
           {
             "en": "to bring to (or to put on) trial",
             "ru": "привлекать к суду"
+          },
+          {
+            "en": "to give a fair trial",
+            "ru": "судить по закону, справедливо"
+          },
+          {
+            "en": "to be on one's trial, to stand (or to undergo) trial",
+            "ru": "быть под судом"
           }
         ],
         "register": [
@@ -351968,16 +352021,7 @@
         "id": 2,
         "partOfSpeech": "noun",
         "translation": "испытание, проба; проверка (характера, сил и т. п.)",
-        "examples": [
-          {
-            "en": "to give a fair trial",
-            "ru": "судить по закону, справедливо"
-          },
-          {
-            "en": "to be on one's trial, to stand (or to undergo) trial",
-            "ru": "быть под судом"
-          }
-        ],
+        "examples": [],
         "register": [],
         "primary": true
       },
@@ -351996,7 +352040,7 @@
           },
           {
             "en": "by trial and error",
-            "ru": "путём проб и ошибок испытывать (прибор, машину и т. п.) взятый на пробу (о предметах)"
+            "ru": "методом проб и ошибок"
           }
         ],
         "register": [],
@@ -352035,7 +352079,7 @@
       },
       {
         "id": 7,
-        "partOfSpeech": "noun",
+        "partOfSpeech": "adjective",
         "translation": "пробный, испытательный; перен. эксперимент",
         "examples": [
           {
@@ -355776,8 +355820,7 @@
           }
         ],
         "register": [
-          "полиграфия",
-          "литературоведение"
+          "полиграфия"
         ],
         "id": 5
       },
@@ -359310,7 +359353,7 @@
       {
         "id": 1,
         "partOfSpeech": "adjective",
-        "translation": "подержанный; бывший в употреблении",
+        "translation": "подержанный, старый; тех. отработанный, отработавший",
         "examples": [],
         "register": [],
         "primary": true
@@ -372510,6 +372553,93 @@
             "ru": "составить завещание"
           }
         ]
+      },
+      {
+        "id": 5,
+        "partOfSpeech": "noun",
+        "translation": "воля, твёрдое намерение; желание",
+        "examples": [
+          {
+            "en": "against one's will",
+            "ru": "против воли"
+          },
+          {
+            "en": "at will",
+            "ru": "по желанию, как угодно"
+          }
+        ],
+        "register": []
+      },
+      {
+        "id": 6,
+        "partOfSpeech": "noun",
+        "translation": "энергия, энтузиазм",
+        "examples": [
+          {
+            "en": "to work with a will",
+            "ru": "работать с энтузиазмом"
+          }
+        ],
+        "register": []
+      },
+      {
+        "id": 7,
+        "partOfSpeech": "noun",
+        "translation": "отношение (к кому-либо)",
+        "examples": [
+          {
+            "en": "good will",
+            "ru": "хорошее отношение"
+          }
+        ],
+        "register": []
+      },
+      {
+        "id": 8,
+        "partOfSpeech": "verb",
+        "translation": "проявлять волю; хотеть, желать",
+        "examples": [
+          {
+            "en": "let him do what he will",
+            "ru": "пусть он делает, что хочет"
+          }
+        ],
+        "register": []
+      },
+      {
+        "id": 9,
+        "partOfSpeech": "verb",
+        "translation": "заставлять, велеть, внушать",
+        "examples": [
+          {
+            "en": "to will oneself to fall asleep",
+            "ru": "заставить себя заснуть"
+          }
+        ],
+        "register": []
+      },
+      {
+        "id": 10,
+        "partOfSpeech": "verb",
+        "translation": "завещать",
+        "examples": [],
+        "register": []
+      },
+      {
+        "id": 11,
+        "partOfSpeech": "verb",
+        "translation": "выражать привычное действие",
+        "examples": [
+          {
+            "en": "boys will be boys",
+            "ru": "мальчики — всегда мальчики"
+          },
+          {
+            "en": "accidents will happen",
+            "ru": "всегда бывают несчастные случаи"
+          }
+        ],
+        "register": []
       }
     ],
     "phrases": [
@@ -372817,8 +372947,7 @@
         "translation": "ветры, газы, метеоризм",
         "examples": [],
         "register": [
-          "медицинское",
-          "ветеринария"
+          "медицинское"
         ]
       },
       {
@@ -372840,11 +372969,9 @@
       {
         "id": 7,
         "partOfSpeech": "noun",
-        "translation": "запах, дух; чутьё, нюх",
+        "translation": "запах, дух",
         "examples": [],
-        "register": [
-          "охота"
-        ]
+        "register": []
       },
       {
         "id": 8,
@@ -373383,14 +373510,14 @@
         "primary": true
       },
       {
-        "partOfSpeech": "noun",
+        "partOfSpeech": "adjective",
         "translation": "в роли определения: зимний",
         "examples": [],
         "register": [],
         "id": 3
       },
       {
-        "partOfSpeech": "noun",
+        "partOfSpeech": "adjective",
         "translation": "в роли определения: озимый",
         "examples": [],
         "register": [],

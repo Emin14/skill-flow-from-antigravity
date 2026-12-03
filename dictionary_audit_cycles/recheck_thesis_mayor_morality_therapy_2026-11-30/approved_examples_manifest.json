@@ -1,0 +1,146 @@
+{
+  "scope": "recheck_thesis_mayor_morality_therapy_2026-11-30",
+  "trigger": "User asked to verify prior claims about thesis/mayor/morality/therapy (top-frequency membership, audit coverage, missing examples).",
+  "verified_facts": {
+    "first500_records_boundary": {
+      "record_500_word": "department",
+      "record_500_frequency_rank": 480,
+      "correction": "The earlier claim that record #500 had rank 4963 was wrong: 4963 is the dataset-wide max rank. The verification command printed rows[-1] instead of rows[499]."
+    },
+    "positions": {
+      "mayor": {"frequency_rank": 1662, "sorted_position": 1682, "in_first500_cycle": false},
+      "therapy": {"frequency_rank": 1992, "sorted_position": 2011, "in_first500_cycle": false},
+      "thesis": {"frequency_rank": 3666, "sorted_position": 3684, "in_first500_cycle": false},
+      "morality": {"frequency_rank": 4270, "sorted_position": 4288, "in_first500_cycle": false}
+    },
+    "muller_articles": {
+      "mayor": "line 108161: 'mayor [meə] n мэр' — single sense, no examples",
+      "therapy": "line 178010: 'therapy [θerəpi] n лечение, терапия' — single sense, no examples",
+      "thesis": "lines 178205-178208: four senses — 1) тезис; положение 2) диссертация 3) тема для сочинения, очерка и т. п. 4) [тж. θesis] прос. безударный слог стопы — no examples",
+      "morality": "lines 112475-112479: five senses; the only example is 'copybook ~ прописная мораль' inside sense 3 (нравоучение)"
+    },
+    "morality_example_ownership": "Canonical example 'copybook morality' sits on meanings[2] (нравоучение) exactly as in the source; the suspected misplacement is NOT confirmed.",
+    "prior_artifacts": {
+      "tmp/detected_truncated_issues.json": "mayor: 'мэр' matches source verbatim, no defect. morality: OLD record had truncated 'аль' plus fabricated register 'морской термин' (мор. pitfall) — already repaired in current canonical.",
+      "tmp/confirmed_fixes.json": "thesis meaning 3 flagged as possible truncation ('т. п' without final period) — the gloss itself matches the source; only the trailing period differs (cosmetic, see rejected).",
+      "tmp/audit_2500_3000_summary.txt": "morality sense 4 pos_other issue — already 'noun' in current canonical."
+    }
+  },
+  "changes": [
+    {
+      "word": "mayor",
+      "path": "meanings[0].examples",
+      "op": "fill",
+      "before": [],
+      "after": [
+        {"en": "She was elected mayor of our city last year.", "ru": "В прошлом году её избрали мэром нашего города.", "origin": "generated"}
+      ],
+      "reason": "Source supplies no example; per AGENTS.md rule 7 an original pedagogical example is added, marked origin: generated.",
+      "checks": "Single-sense word; 'elected mayor of' is a natural modern collocation for the office-holder."
+    },
+    {
+      "word": "therapy",
+      "path": "meanings[0].examples",
+      "op": "fill",
+      "before": [],
+      "after": [
+        {"en": "After the surgery, he needed months of physical therapy.", "ru": "После операции ему были нужны месяцы физиотерапии.", "origin": "generated"}
+      ],
+      "reason": "Source supplies no example; rule 7 pedagogical example.",
+      "checks": "Single-sense word; 'physical therapy' is a current medical collocation."
+    },
+    {
+      "word": "thesis",
+      "path": "meanings[0].examples",
+      "op": "fill",
+      "before": [],
+      "after": [
+        {"en": "The central thesis of his book is that money cannot buy happiness.", "ru": "Центральный тезис его книги — деньги не могут купить счастье.", "origin": "generated"}
+      ],
+      "reason": "Source supplies no example; rule 7 pedagogical example for the claim/proposition sense.",
+      "checks": "'central thesis' fixes the proposition sense; contrast with sense 2 via 'master's thesis' example."
+    },
+    {
+      "word": "thesis",
+      "path": "meanings[1].examples",
+      "op": "fill",
+      "before": [],
+      "after": [
+        {"en": "She is writing her master's thesis on renewable energy.", "ru": "Она пишет магистерскую диссертацию по возобновляемой энергетике.", "origin": "generated"}
+      ],
+      "reason": "Source supplies no example; rule 7 pedagogical example for the dissertation sense.",
+      "checks": "'master's thesis' unambiguously names the academic document, not a claim."
+    },
+    {
+      "word": "thesis",
+      "path": "meanings[3].examples",
+      "op": "fill",
+      "before": [],
+      "after": [
+        {"en": "In classical scansion, the thesis is the unstressed part of the foot.", "ru": "В классическом стихосложении тезис — безударная часть стопы.", "origin": "generated"}
+      ],
+      "reason": "Source supplies no example; rule 7 pedagogical example for the prosody sense.",
+      "checks": "Current technical usage in prosody/scansion; no collision with senses 1-2."
+    },
+    {
+      "word": "morality",
+      "path": "meanings[0].examples",
+      "op": "fill",
+      "before": [],
+      "after": [
+        {"en": "Public morality has changed a lot over the last fifty years.", "ru": "Общественная мораль сильно изменилась за последние пятьдесят лет.", "origin": "generated"}
+      ],
+      "reason": "Source supplies no example for sense 1; rule 7 pedagogical example.",
+      "checks": "'public morality' denotes the system of values (мораль), distinct from personal conduct in sense 2."
+    },
+    {
+      "word": "morality",
+      "path": "meanings[1].examples",
+      "op": "fill",
+      "before": [],
+      "after": [
+        {"en": "He was known as a man of strict morality.", "ru": "Он был известен как человек строгих нравственных правил.", "origin": "generated"}
+      ],
+      "reason": "Source supplies no example for sense 2; rule 7 pedagogical example.",
+      "checks": "'man of strict morality' is the classic personal-conduct collocation, contrasting with sense 1."
+    },
+    {
+      "word": "morality",
+      "path": "meanings[3].examples",
+      "op": "fill",
+      "before": [],
+      "after": [
+        {"en": "The book compares the moralities of ancient Greece and Rome.", "ru": "Книга сравнивает этические учения Древней Греции и Рима.", "origin": "generated"}
+      ],
+      "reason": "Source supplies no example for the plural sense; rule 7 pedagogical example.",
+      "checks": "Plural 'moralities' matches the 'при мн. ч.' gloss (systems of ethics)."
+    },
+    {
+      "word": "morality",
+      "path": "meanings[4].examples",
+      "op": "fill",
+      "before": [],
+      "after": [
+        {"en": "Everyman is the best known of the medieval moralities.", "ru": "«Каждый» — самое известное из средневековых моралите.", "origin": "generated"}
+      ],
+      "reason": "Source supplies no example for the theatre-genre sense; rule 7 pedagogical example.",
+      "checks": "Standard scholarly phrasing; matches the 'театр., ист.' registers."
+    }
+  ],
+  "documented_no_candidates": [
+    {
+      "word": "thesis",
+      "path": "meanings[2].examples",
+      "reason": "Essay-topic sense is dated in modern English; every natural modern example of a 'thesis for an essay' is confusable with sense 1 (central argument) or sense 2 (student paper). No unambiguous pedagogical example can be generated (AGENTS.md rule 7 allows no_candidate_reason exactly for unavoidable ambiguity)."
+    }
+  ],
+  "rejected": [
+    {
+      "word": "thesis",
+      "path": "meanings[2].translation",
+      "proposal": "Add trailing period to '...и т. п'",
+      "reason": "Cosmetic only; the dataset stores top-word glosses identically ('that' meaning 7, 'they' meaning 1), and prior audits accepted them. A dataset-wide punctuation decision is out of scope for a per-word fix."
+    }
+  ],
+  "unresolved": []
+}

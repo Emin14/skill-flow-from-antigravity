@@ -1,0 +1,130 @@
+{
+  "model_route": "parent_local_readonly_audit",
+  "words": [
+    "song",
+    "study",
+    "word",
+    "across",
+    "action",
+    "himself",
+    "month",
+    "outside",
+    "self",
+    "dress",
+    "field",
+    "instead",
+    "main",
+    "moment",
+    "cause",
+    "mother",
+    "road",
+    "thinking",
+    "town",
+    "department"
+  ],
+  "findings": [
+    {
+      "word": "across",
+      "path": "meanings[3].register",
+      "decision": "review_required",
+      "before": [
+        "американский английский"
+      ],
+      "after": null,
+      "reason": "The source marks only the construction 'across lots' as American, while the meaning also contains unmarked 'across country'. Moving the regional register to construction scope is structural and cannot be represented safely by a scalar top-level correction.",
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": 1470,
+        "quote": "across ... 2) prep ... across country напрямик; по пересечённой местности; across lots амер. напрямик"
+      }
+    },
+    {
+      "word": "study",
+      "path": "meanings[18].examples",
+      "decision": "review_required",
+      "before": [
+        {
+          "en": "study up",
+          "ru": "готовиться к экзамену"
+        },
+        {
+          "en": "study out",
+          "ru": "выяснить; разобрать"
+        }
+      ],
+      "after": null,
+      "reason": "These phrasal constructions are duplicated in phrases[] and are stored under a broad meaning translated 'размышлять'; deciding whether to remove or relocate them is a structural representation issue, not an exact scalar correction.",
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": 179188,
+        "quote": "study ... ♦ study up ...; study out ..."
+      }
+    },
+    {
+      "word": "outside",
+      "path": "meanings[10].translation",
+      "decision": "review_required",
+      "before": "ничтожный шанс",
+      "after": null,
+      "reason": "The isolated source article continues through multiple adjective senses and the current record contains compressed/opaque entries ('ничтожный шанс', 'хобби') without examples. Reconstructing the exact numbered sense boundaries is structural and must not be guessed from a scalar gloss alone.",
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": 128662,
+        "quote": "outside ... adjective senses follow the noun block; complete article boundary requires continued source read-back"
+      }
+    },
+    {
+      "word": "road",
+      "path": "meanings",
+      "decision": "review_required",
+      "before": null,
+      "after": null,
+      "reason": "The canonical article omits several source-confirmed numbered senses (path/means, mining drift, American railway, nautical roadstead, attributive road). Adding or splitting these is a structural reconstruction, not a scalar correction.",
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": 155589,
+        "quote": "road ... 3) путь (к чему-либо), способ ... 4) горн. штрек 5) амер. железная дорога 6) мор. рейд 7) attr. дорожный"
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "word": "across",
+      "paths": [
+        "meanings[3].register"
+      ],
+      "blocker": "The source marks only the construction 'across lots' as American, while the meaning also contains unmarked 'across country'. Moving the regional register to construction scope is structural and cannot be represented safely by a scalar top-level correction."
+    },
+    {
+      "word": "study",
+      "paths": [
+        "meanings[18].examples"
+      ],
+      "blocker": "These phrasal constructions are duplicated in phrases[] and are stored under a broad meaning translated 'размышлять'; deciding whether to remove or relocate them is a structural representation issue, not an exact scalar correction."
+    },
+    {
+      "word": "outside",
+      "paths": [
+        "meanings[10].translation"
+      ],
+      "blocker": "The isolated source article continues through multiple adjective senses and the current record contains compressed/opaque entries ('ничтожный шанс', 'хобби') without examples. Reconstructing the exact numbered sense boundaries is structural and must not be guessed from a scalar gloss alone."
+    },
+    {
+      "word": "road",
+      "paths": [
+        "meanings"
+      ],
+      "blocker": "The canonical article omits several source-confirmed numbered senses (path/means, mining drift, American railway, nautical roadstead, attributive road). Adding or splitting these is a structural reconstruction, not a scalar correction."
+    }
+  ],
+  "metrics": {
+    "records_requested": 20,
+    "records_checked": 20,
+    "findings_count": 4,
+    "unresolved_count": 4,
+    "accepted_changes": 0,
+    "review_required": 4,
+    "canonical_edited": false,
+    "source": "tmp/muller_full_text.txt"
+  }
+}

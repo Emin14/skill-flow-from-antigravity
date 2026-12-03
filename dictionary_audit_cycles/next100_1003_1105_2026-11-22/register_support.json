@@ -1,0 +1,510 @@
+{
+ "checked": 265,
+ "unsupported": [
+  {
+   "word": "necessary",
+   "path": "meanings[3].register",
+   "register": "британское",
+   "supported": false,
+   "pos": "noun",
+   "translation": "(обыкн. при мн. ч.:) необходимое"
+  },
+  {
+   "word": "rich",
+   "path": "meanings[9].register",
+   "register": "британское",
+   "supported": false,
+   "pos": "noun",
+   "translation": "при мн. ч.: богачи, богатые"
+  },
+  {
+   "word": "sweet",
+   "path": "meanings[11].register",
+   "register": "британское",
+   "supported": false,
+   "pos": "noun",
+   "translation": "при мн. ч.: наслаждения"
+  },
+  {
+   "word": "sweet",
+   "path": "meanings[12].register",
+   "register": "британское",
+   "supported": false,
+   "pos": "noun",
+   "translation": "при мн. ч.: ароматы"
+  },
+  {
+   "word": "touch",
+   "path": "meanings[5].register",
+   "register": "британское",
+   "supported": false,
+   "pos": "noun",
+   "translation": "(часто при мн. ч.:) штрих; мазок; заканчивать"
+  },
+  {
+   "word": "damage",
+   "path": "meanings[1].register",
+   "register": "искусство",
+   "supported": false,
+   "pos": "noun",
+   "translation": "при мн. ч.: убытки; компенсация за убытки"
+  },
+  {
+   "word": "damage",
+   "path": "meanings[1].register",
+   "register": "британское",
+   "supported": false,
+   "pos": "noun",
+   "translation": "при мн. ч.: убытки; компенсация за убытки"
+  },
+  {
+   "word": "damage",
+   "path": "meanings[2].register",
+   "register": "британское",
+   "supported": false,
+   "pos": "noun",
+   "translation": "(при мн. ч.:) стоимость"
+  },
+  {
+   "word": "doctor",
+   "path": "meanings[6].register",
+   "register": "искусство",
+   "supported": false,
+   "pos": "noun",
+   "translation": "искусственная муха (употр. для ужения)"
+  },
+  {
+   "word": "carry",
+   "path": "meanings[9].register",
+   "register": "торговля",
+   "supported": false,
+   "pos": "verb",
+   "translation": "торговать, продавать; иметь в продаже"
+  },
+  {
+   "word": "effective",
+   "path": "meanings[7].register",
+   "register": "британское",
+   "supported": false,
+   "pos": "noun",
+   "translation": "при мн. ч.: боевой состав"
+  },
+  {
+   "word": "reality",
+   "path": "meanings[1].register",
+   "register": "историческое",
+   "supported": false,
+   "pos": "noun",
+   "translation": "истинность; подлинная сущность"
+  },
+  {
+   "word": "spot",
+   "path": "meanings[9].register",
+   "register": "телевидение",
+   "supported": false,
+   "pos": "noun",
+   "translation": "короткая теле- или радиопередача (между основными программами)"
+  },
+  {
+   "word": "advice",
+   "path": "meanings[2].register",
+   "register": "британское",
+   "supported": false,
+   "pos": "noun",
+   "translation": "обыкн. при мн. ч.: сообщение"
+  },
+  {
+   "word": "block",
+   "path": "meanings[9].register",
+   "register": "британское",
+   "supported": false,
+   "pos": "noun",
+   "translation": "при мн. ч.: кубики; «строитель» (игрушка)"
+  },
+  {
+   "word": "broken",
+   "path": "meanings[0].register",
+   "register": "жаргон",
+   "supported": false,
+   "pos": "adjective",
+   "translation": "сломанный, разбитый"
+  },
+  {
+   "word": "broken",
+   "path": "meanings[8].register",
+   "register": "жаргон",
+   "supported": false,
+   "pos": "adjective",
+   "translation": "сломленный, сокрушённый"
+  },
+  {
+   "word": "challenge",
+   "path": "meanings[1].register",
+   "register": "жаргон",
+   "supported": false,
+   "pos": "noun",
+   "translation": "сложная задача, проблема"
+  },
+  {
+   "word": "equipment",
+   "path": "meanings[1].register",
+   "register": "британское",
+   "supported": false,
+   "pos": "noun",
+   "translation": "часто при мн. ч.: материальная часть; боевая техника"
+  },
+  {
+   "word": "excuse",
+   "path": "meanings[4].register",
+   "register": "жаргон",
+   "supported": false,
+   "pos": "verb",
+   "translation": "служить оправданием"
+  },
+  {
+   "word": "nation",
+   "path": "meanings[3].register",
+   "register": "британское",
+   "supported": false,
+   "pos": "noun",
+   "translation": "при мн. ч.: язычники, неевреи"
+  },
+  {
+   "word": "primary",
+   "path": "meanings[8].register",
+   "register": "просодия",
+   "supported": false,
+   "pos": "adjective",
+   "translation": "простейший"
+  },
+  {
+   "word": "camera",
+   "path": "meanings[2].register",
+   "register": "телевидение",
+   "supported": false,
+   "pos": "noun",
+   "translation": "камера"
+  },
+  {
+   "word": "economy",
+   "path": "meanings[1].register",
+   "register": "экономика",
+   "supported": false,
+   "pos": "noun",
+   "translation": "экономия, бережливость"
+  },
+  {
+   "word": "economy",
+   "path": "meanings[2].register",
+   "register": "британское",
+   "supported": false,
+   "pos": "noun",
+   "translation": "часто при мн. ч.: сэкономленное; сбережения"
+  },
+  {
+   "word": "economy",
+   "path": "meanings[3].register",
+   "register": "строительное",
+   "supported": false,
+   "pos": "noun",
+   "translation": "структура, организация"
+  },
+  {
+   "word": "mass",
+   "path": "meanings[3].register",
+   "register": "британское",
+   "supported": false,
+   "pos": "noun",
+   "translation": "при мн. ч.: народные массы"
+  },
+  {
+   "word": "mass",
+   "path": "meanings[7].register",
+   "register": "собирательное",
+   "supported": false,
+   "pos": "verb",
+   "translation": "собирать(ся) в кучу"
+  },
+  {
+   "word": "mission",
+   "path": "meanings[2].register",
+   "register": "коммерческое",
+   "supported": false,
+   "pos": "noun",
+   "translation": "командировка, поручение"
+  },
+  {
+   "word": "nine",
+   "path": "meanings[2].register",
+   "register": "британское",
+   "supported": false,
+   "pos": "noun",
+   "translation": "при мн. ч.: девятый номер (размер перчаток и т. п.)"
+  },
+  {
+   "word": "nine",
+   "path": "meanings[3].register",
+   "register": "коммерческое",
+   "supported": false,
+   "pos": "noun",
+   "translation": "команда из 9 человек (в бейсболе)"
+  },
+  {
+   "word": "nine",
+   "path": "phrases[0].register",
+   "register": "музыка",
+   "supported": false,
+   "pos": "noun",
+   "translation": "девять",
+   "phrase": "the N."
+  },
+  {
+   "word": "politics",
+   "path": "meanings[0].register",
+   "register": "политика",
+   "supported": false,
+   "pos": "noun",
+   "translation": "политика; политическая жизнь"
+  },
+  {
+   "word": "politics",
+   "path": "meanings[1].register",
+   "register": "политика",
+   "supported": false,
+   "pos": "noun",
+   "translation": "политические убеждения"
+  },
+  {
+   "word": "politics",
+   "path": "meanings[2].register",
+   "register": "политика",
+   "supported": false,
+   "pos": "noun",
+   "translation": "политическая деятельность"
+  },
+  {
+   "word": "politics",
+   "path": "meanings[3].register",
+   "register": "политика",
+   "supported": false,
+   "pos": "noun",
+   "translation": "политические махинации"
+  },
+  {
+   "word": "therefore",
+   "path": "meanings[0].register",
+   "register": "поэтическое",
+   "supported": false,
+   "pos": "adverb",
+   "translation": "поэтому, следовательно"
+  },
+  {
+   "word": "complex",
+   "path": "meanings[0].register",
+   "register": "коммерческое",
+   "supported": false,
+   "pos": "noun",
+   "translation": "комплекс, совокупность"
+  },
+  {
+   "word": "complex",
+   "path": "meanings[1].register",
+   "register": "коммерческое",
+   "supported": false,
+   "pos": "noun",
+   "translation": "комплекс; пунктик, заскок"
+  },
+  {
+   "word": "complex",
+   "path": "meanings[2].register",
+   "register": "жаргон",
+   "supported": false,
+   "pos": "adjective",
+   "translation": "сложный, комплексный, составной"
+  },
+  {
+   "word": "complex",
+   "path": "meanings[3].register",
+   "register": "жаргон",
+   "supported": false,
+   "pos": "adjective",
+   "translation": "сложный, трудный; запутанный"
+  },
+  {
+   "word": "complex",
+   "path": "meanings[4].register",
+   "register": "коммерческое",
+   "supported": false,
+   "pos": "adjective",
+   "translation": "комплексный"
+  },
+  {
+   "word": "condition",
+   "path": "meanings[2].register",
+   "register": "британское",
+   "supported": false,
+   "pos": "noun",
+   "translation": "при мн. ч.: обстоятельства; обстановка"
+  },
+  {
+   "word": "heat",
+   "path": "meanings[8].register",
+   "register": "британское",
+   "supported": false,
+   "pos": "noun",
+   "translation": "при мн. ч.: отборочные соревнования"
+  },
+  {
+   "word": "library",
+   "path": "meanings[0].register",
+   "register": "библейское",
+   "supported": false,
+   "pos": "noun",
+   "translation": "библиотека"
+  },
+  {
+   "word": "library",
+   "path": "meanings[1].register",
+   "register": "библейское",
+   "supported": false,
+   "pos": "noun",
+   "translation": "библиотечный"
+  },
+  {
+   "word": "queen",
+   "path": "meanings[1].register",
+   "register": "математика",
+   "supported": false,
+   "pos": "noun",
+   "translation": "матка (у пчёл)"
+  }
+ ],
+ "unmapped": [
+  {
+   "word": "marriage",
+   "path": "meanings[4].register",
+   "register": "карточное",
+   "supported": null,
+   "pos": "noun",
+   "translation": "марьяж"
+  },
+  {
+   "word": "sweet",
+   "path": "phrases[1].register",
+   "register": "австралийский английский",
+   "supported": null,
+   "pos": "adjective",
+   "translation": "= всё отлично",
+   "phrase": "she's sweet"
+  },
+  {
+   "word": "touch",
+   "path": "meanings[28].register",
+   "register": "геометрия",
+   "supported": null,
+   "pos": "verb",
+   "translation": "касаться, быть касательной"
+  },
+  {
+   "word": "notice",
+   "path": "phrases[0].register",
+   "register": "идиома",
+   "supported": null,
+   "pos": "verb",
+   "translation": "извещать, уведомлять; предупреждать о предстоящем увольнении",
+   "phrase": "to give notice"
+  },
+  {
+   "word": "carry",
+   "path": "phrases[9].register",
+   "register": "идиома",
+   "supported": null,
+   "pos": "verb",
+   "translation": "переносить войну на территорию противника; предъявлять встречное обвинение",
+   "phrase": "to carry the war into the enemy's country"
+  },
+  {
+   "word": "spot",
+   "path": "meanings[10].register",
+   "register": "биржевой термин",
+   "supported": null,
+   "pos": "noun",
+   "translation": "наличный товар (готовый к сдаче)"
+  },
+  {
+   "word": "worse",
+   "path": "phrases[0].register",
+   "register": "идиома",
+   "supported": null,
+   "pos": "verb",
+   "translation": "износиться, быть поношенным; истощиться",
+   "phrase": "to be the worse for wear"
+  },
+  {
+   "word": "block",
+   "path": "phrases[0].register",
+   "register": "фразовый глагол",
+   "supported": null,
+   "pos": "verb",
+   "translation": "набрасывать вчерне, делать набросок",
+   "phrase": "block in (or out)"
+  },
+  {
+   "word": "nation",
+   "path": "meanings[3].register",
+   "register": "библеизм",
+   "supported": null,
+   "pos": "noun",
+   "translation": "при мн. ч.: язычники, неевреи"
+  },
+  {
+   "word": "primary",
+   "path": "meanings[3].register",
+   "register": "астрономия",
+   "supported": null,
+   "pos": "noun",
+   "translation": "планета, вращающаяся вокруг солнца"
+  },
+  {
+   "word": "foot",
+   "path": "meanings[5].register",
+   "register": "литературное",
+   "supported": null,
+   "pos": "noun",
+   "translation": "стопа (в стихе)"
+  },
+  {
+   "word": "nine",
+   "path": "phrases[0].register",
+   "register": "мифология",
+   "supported": null,
+   "pos": "noun",
+   "translation": "девять",
+   "phrase": "the N."
+  },
+  {
+   "word": "division",
+   "path": "meanings[4].register",
+   "register": "парламентский термин",
+   "supported": null,
+   "pos": "noun",
+   "translation": "разделение голосов во время голосования; голосование"
+  },
+  {
+   "word": "heat",
+   "path": "meanings[12].register",
+   "register": "топография",
+   "supported": null,
+   "pos": "verb",
+   "translation": "нагревать, топить, согревать"
+  },
+  {
+   "word": "location",
+   "path": "meanings[2].register",
+   "register": "кинематограф",
+   "supported": null,
+   "pos": "noun",
+   "translation": "место натурных съёмок"
+  }
+ ]
+}

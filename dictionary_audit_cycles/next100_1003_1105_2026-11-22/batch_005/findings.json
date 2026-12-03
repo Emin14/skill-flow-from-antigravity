@@ -1,0 +1,372 @@
+{
+  "batch": 5,
+  "words_reviewed": [
+    "trial",
+    "truly",
+    "weather",
+    "activity",
+    "app",
+    "application",
+    "coffee",
+    "complex",
+    "condition",
+    "division",
+    "evening",
+    "flight",
+    "freedom",
+    "heat",
+    "interview",
+    "library",
+    "located",
+    "location",
+    "murder",
+    "queen"
+  ],
+  "findings": [
+    {
+      "word": "trial",
+      "path": "meanings[6].partOfSpeech",
+      "before": "noun",
+      "after": "adjective",
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "Седьмой блок canonical помечен noun, но источник явно маркирует его attr.",
+      "source_quote": "6) attr. пробный, испытательный; ~ period испытательный срок; ~ trip пробное плавание; перен. эксперимент",
+      "source_page": 844
+    },
+    {
+      "word": "trial",
+      "path": "meanings[3].examples[0].en",
+      "before": "to put on trial",
+      "after": "that child is a real trial to me",
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "Пример to put on trial относится к судебному значению 1; источник даёт для значения тяжёлого испытания другой пример.",
+      "source_quote": "3) переживание, тяжёлое испытание; искушение; злоключение; that child is a real ~ to me этот ребёнок — сущее наказание для меня",
+      "source_page": 844
+    },
+    {
+      "word": "weather",
+      "path": "meanings[2].partOfSpeech",
+      "before": "adjective",
+      "after": "adjective",
+      "decision": "keep_current",
+      "confidence": "high",
+      "reason": "Attr.-значение подтверждено источником; проверено, исправление не требуется.",
+      "source_quote": "3) attr. относящийся к погоде",
+      "source_page": 898
+    },
+    {
+      "word": "weather",
+      "path": "phrases[3].translation",
+      "before": "нездоровый, больной",
+      "after": "нездоровый, больной; в беде; в затруднительном положении; амер. выпивший",
+      "decision": "review_required",
+      "confidence": "high",
+      "reason": "Источник содержит ещё три значения under the weather; расширение существующей фразы — структурная редакторская правка.",
+      "source_quote": "under the ~ а) нездоровый, больной; б) в беде; в затруднительном положении; в) амер. выпивший",
+      "source_page": 898
+    },
+    {
+      "word": "app",
+      "path": "meanings[0].translation",
+      "before": "приложение, программа",
+      "after": null,
+      "decision": "structural",
+      "confidence": "high",
+      "reason": "В raw-тексте нет отдельной статьи app; не выдумываю цитату и не предлагаю точечную замену.",
+      "source_quote": "",
+      "source_page": null
+    },
+    {
+      "word": "application",
+      "path": "meanings[4].translation",
+      "before": "прилежание, рвение, старание",
+      "after": "прилежание, рвение, старание",
+      "decision": "keep_current",
+      "confidence": "high",
+      "reason": "Перевод и пример полностью подтверждены источником; POS-конфликт механического флага ложный.",
+      "source_quote": "5) прилежание, рвение, старание (тж. ~ to work)",
+      "source_page": 45
+    },
+    {
+      "word": "complex",
+      "path": "meanings[0].register",
+      "before": [
+        "коммерческое"
+      ],
+      "after": [],
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "Источник не ставит коммерческую помету у noun sense 1.",
+      "source_quote": "1. n 1) комплекс, совокупность 2) комплекс; пунктик, заскок",
+      "source_page": 166
+    },
+    {
+      "word": "complex",
+      "path": "meanings[1].register",
+      "before": [
+        "коммерческое"
+      ],
+      "after": [],
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "Источник не ставит коммерческую помету у noun sense 2.",
+      "source_quote": "1. n 1) комплекс, совокупность 2) комплекс; пунктик, заскок",
+      "source_page": 166
+    },
+    {
+      "word": "complex",
+      "path": "meanings[2].register",
+      "before": [
+        "жаргон"
+      ],
+      "after": [],
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "Adjective sense 1 в источнике общеупотребительный, без пометы жаргона.",
+      "source_quote": "2. a 1) сложный, комплексный, составной",
+      "source_page": 166
+    },
+    {
+      "word": "complex",
+      "path": "meanings[3].register",
+      "before": [
+        "жаргон"
+      ],
+      "after": [],
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "Adjective sense 2 в источнике без пометы жаргона.",
+      "source_quote": "2) сложный, трудный; запутанный",
+      "source_page": 166
+    },
+    {
+      "word": "complex",
+      "path": "meanings[4].register",
+      "before": [
+        "математика",
+        "коммерческое"
+      ],
+      "after": [
+        "математика"
+      ],
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "Для complex number источник даёт только математическую область; коммерческая помета лишняя.",
+      "source_quote": "3) мат. комплексный; ~ number комплексное число",
+      "source_page": 166
+    },
+    {
+      "word": "complex",
+      "path": "meanings[5].translation",
+      "before": "сложноподчинённое предложение",
+      "after": "сложноподчинённое предложение",
+      "decision": "keep_current",
+      "confidence": "high",
+      "reason": "Точный перевод подтверждён источником; отсутствие примера не дефект.",
+      "source_quote": "4) грам.: ~ sentence сложноподчинённое предложение",
+      "source_page": 166
+    },
+    {
+      "word": "condition",
+      "path": "meanings[2].register",
+      "before": [
+        "британское"
+      ],
+      "after": [],
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "Источник помечает plural sense как pl, без британской пометы.",
+      "source_quote": "3) pl обстоятельства; обстановка; under such ~s при таких обстоятельствах",
+      "source_page": 169
+    },
+    {
+      "word": "division",
+      "path": "meanings[2].translation",
+      "before": "деление",
+      "after": "деление",
+      "decision": "keep_current",
+      "confidence": "high",
+      "reason": "Повтор перевода не доказывает дубль: источник отдельно маркирует математическое значение.",
+      "source_quote": "3) мат. деление",
+      "source_page": 242
+    },
+    {
+      "word": "flight",
+      "path": "meanings[14].translation",
+      "before": "совершать перелёт; слетаться (о стае птиц)",
+      "after": "совершать перелёт; слетаться (о стае птиц)",
+      "decision": "keep_current",
+      "confidence": "high",
+      "reason": "Глагольная статья flight I полностью подтверждена.",
+      "source_quote": "2. v совершать перелёт; слетаться (о стае птиц)",
+      "source_page": 316
+    },
+    {
+      "word": "library",
+      "path": "meanings[1].examples[1].ru",
+      "before": "библиотечный фонд аппарат для чтения микрофильмов",
+      "after": "библиотечный фонд",
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "В одном ru-поле склеены два разных подпункта; source разделяет library reader б) и library stock.",
+      "source_quote": "~ reader а) читатель библиотеки; б) аппарат для чтения микрофильмов; ~ stock библиотечный фонд",
+      "source_page": 467
+    },
+    {
+      "word": "located",
+      "path": "meanings",
+      "before": "[article]",
+      "after": "[no standalone article]",
+      "decision": "structural",
+      "confidence": "high",
+      "reason": "В источнике нет отдельной статьи located; производная форма, не выдумываю цитату.",
+      "source_quote": "",
+      "source_page": null
+    },
+    {
+      "word": "queen",
+      "path": "meanings[1].register",
+      "before": [
+        "математика"
+      ],
+      "after": [],
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "Матка у пчёл не имеет в источнике математической пометы.",
+      "source_quote": "2) матка (у пчёл)",
+      "source_page": 646
+    },
+    {
+      "word": "queen",
+      "path": "meanings[4].translation",
+      "before": "гомосексуалист (особ. пассивный)",
+      "after": "гомосексуалист (особ. пассивный)",
+      "decision": "review_required",
+      "confidence": "high",
+      "reason": "Источник подтверждает разговорную помету, но формулировка потенциально устаревающая/стигматизирующая; нейтральная современная редакция требует редакторского решения.",
+      "source_quote": "5) разг. гомосексуалист (особ. пассивный)",
+      "source_page": 646
+    }
+  ],
+  "structural": [
+    {
+      "word": "app",
+      "issue": "Нет отдельной статьи app в локальном источнике; canonical содержит производную современную запись.",
+      "why_structural": "Нельзя подтверждать или исправлять точечную строку без источника."
+    },
+    {
+      "word": "located",
+      "issue": "Нет отдельной статьи located в локальном источнике.",
+      "why_structural": "Производная форма; нужен редакторский policy-level verdict."
+    },
+    {
+      "word": "flight",
+      "issue": "Отсутствует отдельная статья flight II «бегство...».",
+      "why_structural": "Добавление второго омонима нельзя безопасно выразить точечной заменой; требуется структурное решение."
+    }
+  ],
+  "word_verdicts": [
+    {
+      "word": "trial",
+      "verdict": "text_fix",
+      "note": "Есть подтверждённая находка; см. findings."
+    },
+    {
+      "word": "truly",
+      "verdict": "ok",
+      "note": "Проверено по изолированной статье Мюллера; отдельные пустые examples не считались дефектом."
+    },
+    {
+      "word": "weather",
+      "verdict": "text_fix",
+      "note": "Есть подтверждённая находка; см. findings."
+    },
+    {
+      "word": "activity",
+      "verdict": "ok",
+      "note": "Проверено по изолированной статье Мюллера; отдельные пустые examples не считались дефектом."
+    },
+    {
+      "word": "app",
+      "verdict": "structural",
+      "note": "Есть подтверждённая находка; см. findings."
+    },
+    {
+      "word": "application",
+      "verdict": "ok",
+      "note": "Проверено по изолированной статье Мюллера; отдельные пустые examples не считались дефектом."
+    },
+    {
+      "word": "coffee",
+      "verdict": "ok",
+      "note": "Проверено по изолированной статье Мюллера; отдельные пустые examples не считались дефектом."
+    },
+    {
+      "word": "complex",
+      "verdict": "text_fix",
+      "note": "Есть подтверждённая находка; см. findings."
+    },
+    {
+      "word": "condition",
+      "verdict": "text_fix",
+      "note": "Есть подтверждённая находка; см. findings."
+    },
+    {
+      "word": "division",
+      "verdict": "ok",
+      "note": "Проверено по изолированной статье Мюллера; отдельные пустые examples не считались дефектом."
+    },
+    {
+      "word": "evening",
+      "verdict": "ok",
+      "note": "Проверено по изолированной статье Мюллера; отдельные пустые examples не считались дефектом."
+    },
+    {
+      "word": "flight",
+      "verdict": "structural",
+      "note": "Есть подтверждённая находка; см. findings."
+    },
+    {
+      "word": "freedom",
+      "verdict": "ok",
+      "note": "Проверено по изолированной статье Мюллера; отдельные пустые examples не считались дефектом."
+    },
+    {
+      "word": "heat",
+      "verdict": "ok",
+      "note": "Проверено по изолированной статье Мюллера; отдельные пустые examples не считались дефектом."
+    },
+    {
+      "word": "interview",
+      "verdict": "ok",
+      "note": "Проверено по изолированной статье Мюллера; отдельные пустые examples не считались дефектом."
+    },
+    {
+      "word": "library",
+      "verdict": "text_fix",
+      "note": "Есть подтверждённая находка; см. findings."
+    },
+    {
+      "word": "located",
+      "verdict": "structural",
+      "note": "Есть подтверждённая находка; см. findings."
+    },
+    {
+      "word": "location",
+      "verdict": "ok",
+      "note": "Проверено по изолированной статье Мюллера; отдельные пустые examples не считались дефектом."
+    },
+    {
+      "word": "murder",
+      "verdict": "ok",
+      "note": "Проверено по изолированной статье Мюллера; отдельные пустые examples не считались дефектом."
+    },
+    {
+      "word": "queen",
+      "verdict": "text_fix",
+      "note": "Есть подтверждённая находка; см. findings."
+    }
+  ]
+}

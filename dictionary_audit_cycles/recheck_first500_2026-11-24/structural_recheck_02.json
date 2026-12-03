@@ -1,0 +1,100 @@
+{
+  "cycle": "recheck_first500_2026-11-24",
+  "queue": "structural_queue_02.json",
+  "mode": "read_only_canonical",
+  "changes": [
+    {
+      "word": "used",
+      "path": "meanings[0].translation",
+      "before": "подержанный; бывший в употреблении",
+      "after": "подержанный, старый; тех. отработанный, отработавший",
+      "source": {"path": "tmp/muller_full_text.txt", "line": 199211, "quote": "used 1. [ju:zd] p. p. от use 2. a 1) подержанный, старый 2) тех. отработанный, отработавший"},
+      "reason": "The complete isolated used article explicitly contains both adjective senses; the canonical scalar translation omitted the second source-confirmed sense."
+    },
+    {
+      "word": "country",
+      "path": "meanings[7].partOfSpeech",
+      "before": "noun",
+      "after": "adjective",
+      "source": {"path": "tmp/muller_full_text.txt", "line": 39338, "quote": "8) attr. сельский; деревенский"},
+      "reason": "The source explicitly marks sense 8 as attributive; the canonical translation is adjectival and the allowed schema POS is adjective."
+    },
+    {
+      "word": "read",
+      "path": "phrases[3].register",
+      "before": ["строительное дело"],
+      "after": [],
+      "source": {"path": "tmp/muller_full_text.txt", "line": 107231, "quote": "to read between the ~s читать между строк"},
+      "reason": "The complete source construction is a general idiom and supplies no construction-specific construction-trade register; the current label is unsupported contamination."
+    },
+    {
+      "word": "hard",
+      "path": "meanings[3].register",
+      "before": ["строительное"],
+      "after": [],
+      "source": {"path": "tmp/muller_full_text.txt", "line": 84428, "quote": "4) строгий; суровый; безжалостный; ~ discipline суровая дисциплина; to be ~ on smb. быть (слишком) строгим с кем-либо"},
+      "reason": "The isolated hard article supports the general strict/severe sense and gives no construction-trade register."
+    },
+    {
+      "word": "cut",
+      "path": "meanings[4].register",
+      "before": ["строительное"],
+      "after": [],
+      "source": {"path": "tmp/muller_full_text.txt", "line": 42210, "quote": "cut I ... 1) резать; срезать, отрезать, разрезать; стричь"},
+      "reason": "The source article does not mark the haircut sense with a construction-trade register; the current label is unsupported."
+    }
+  ],
+  "rejected": [
+    {
+      "word": "day",
+      "path": "meanings[1].examples[1].en",
+      "before": "at day",
+      "proposal": "at daybreak",
+      "reason": "Rejected after complete article read-back: the source itself says 'at day' and translates it 'на заре, на рассвете'. The canonical English is source-faithful; the queue proposal was a false truncation diagnosis.",
+      "source": {"path": "tmp/muller_full_text.txt", "line": 43488, "quote": "2) дневное время; by day днём; at day на заре, на рассвете; before day до рассвета"}
+    },
+    {
+      "word": "both",
+      "path": "meanings[1].partOfSpeech",
+      "proposal": "adverb/conjunction",
+      "reason": "Rejected as schema-invalid. The source label 'adv, cj' cannot be represented by the proposed combined value, which is not in the canonical POS allow-list. No unambiguous scalar mapping is available."
+    },
+    {
+      "word": "away",
+      "path": "meanings[2].examples[0].ru",
+      "proposal": "уничтожать; убивать; устранять",
+      "reason": "Rejected for this structural-only recheck: the source-backed expansion is a translation-text change, not a necessary structural repair, and the queue does not provide a complete isolated source line for the claimed construction."
+    },
+    {
+      "word": "today",
+      "path": "meanings[2] / meanings[3]",
+      "reason": "Rejected deletion. The source has distinct adverb and noun sections; the two canonical noun senses are not an exact duplicate at article level, and deleting one would require a separate duplicate-resolution decision. Source: lines 189327-189331."
+    },
+    {
+      "word": "season",
+      "path": "meanings[1].register",
+      "reason": "Rejected blanket removal. The source marks only the business-activity gloss with 'эк.', but the canonical meaning combines that gloss with the London/dead-season constructions; safe repair requires scoped representation rather than deleting the register from the whole meaning."
+    }
+  ],
+  "unresolved": [
+    {"word": "use", "path": "record_identity", "blocker": "Two same-spelling records are correctly preserved as noun and verb homonym/article slices. No identity or ID edit is justified."},
+    {"word": "use", "path": "noun meanings 5-7", "blocker": "Source confirms additional noun senses, but adding omitted structural senses requires a separate scope decision; no canonical edit made."},
+    {"word": "name", "path": "meanings[0].examples[5]", "blocker": "Source has separate 'to put one's name down for' and 'without a name' constructions; current example conflates them and needs a split/reassignment, not a scalar replacement."},
+    {"word": "book", "path": "meanings", "blocker": "Large source-to-canonical numbered-sense reconciliation; no isolated safe delta."},
+    {"word": "number", "path": "meanings", "blocker": "Article is isolated at lines 124083-124118, but the queue's proposed structural scope lacks a specific canonical omission/move; no edit inferred."},
+    {"word": "play", "path": "meanings", "blocker": "Large source-to-canonical numbered-sense and phrase reconciliation; no isolated safe delta."},
+    {"word": "point", "path": "phrases[2]", "blocker": "Stored English is truncated ('s verdict.'); source ownership and complete phrase wording must be reconstructed before deletion or replacement."},
+    {"word": "small", "path": "meanings[0].register", "blocker": "Source register applies to 'small capitals' only; current meaning combines multiple constructions and has no safe construction-level register destination without schema restructuring."},
+    {"word": "run", "path": "meanings[1] vs meanings[19]", "blocker": "Repeated copular constructions need article-level sense mapping; moving or merging them risks losing distinct translations."},
+    {"word": "thank", "path": "meanings[0..2]", "blocker": "Source places thanks to parenthetically in noun article; canonical also has a separate preposition meaning and phrase. Representation requires structural policy decision."}
+  ],
+  "metrics": {
+    "queue_items": 20,
+    "changes": 5,
+    "rejected": 5,
+    "unresolved": 10,
+    "canonical_modified": false,
+    "source_reopened": true,
+    "source_path": "tmp/muller_full_text.txt"
+  }
+}

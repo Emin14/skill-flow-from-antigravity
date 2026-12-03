@@ -1,0 +1,53 @@
+{
+  "batch": 1,
+  "words_reviewed": ["marriage", "necessary", "rich", "skin", "sweet", "thus", "touch", "yesterday", "closed", "damage", "directly", "disease", "doctor", "driving", "gay", "glad", "grow", "machine", "notice", "overall"],
+  "findings": [
+    {"word":"marriage","path":"meanings[1].primary","before":true,"after":false,"decision":"accept_candidate","confidence":"high","reason":"В источнике это второе, не главное значение; primary ошибочно выставлен у значений 1–3 одновременно.","source_quote":"marriage ... 1) брак ... 2) свадьба 3) тесное единение","source_page":494},
+    {"word":"marriage","path":"meanings[2].primary","before":true,"after":false,"decision":"accept_candidate","confidence":"high","reason":"В источнике это третье, не главное значение; primary ошибочно выставлен у значений 1–3 одновременно.","source_quote":"marriage ... 3) тесное единение, тесный союз","source_page":494},
+    {"word":"necessary","path":"meanings[1].primary","before":true,"after":false,"decision":"accept_candidate","confidence":"high","reason":"Основное учебное значение — necessary 1; значения 2–5 не должны одновременно иметь primary.","source_quote":"necessary ... 1. a 1) необходимый, нужный 2) неизбежный 3) вынужденный, недобровольный","source_page":530},
+    {"word":"rich","path":"meanings[1].primary","before":true,"after":false,"decision":"accept_candidate","confidence":"high","reason":"У прилагательного должно быть одно главное значение; primary ошибочно дублируется на вторичном значении.","source_quote":"rich ... 1) богатый ... 2) ценный, дорогой, роскошный","source_page":683},
+    {"word":"rich","path":"meanings[3].primary","before":true,"after":false,"decision":"accept_candidate","confidence":"high","reason":"У прилагательного должно быть одно главное значение; значение о жирной/сдобной пище вторичное.","source_quote":"rich ... 4) жирный; сдобный","source_page":683},
+    {"word":"skin","path":"meanings[1].primary","before":true,"after":false,"decision":"accept_candidate","confidence":"high","reason":"Основное значение — кожа/шкура; значение выделанной шкуры вторичное.","source_quote":"skin ... 1) кожа; шкура 2) выделанная шкура (животного)","source_page":741},
+    {"word":"skin","path":"phrases[1].partOfSpeech","before":"noun","after":"verb","decision":"accept_candidate","confidence":"high","reason":"Фраза начинается с to и является глагольной конструкцией; noun — невозможная часть речи.","source_quote":"to change one's ~ неузнаваемо измениться","source_page":741},
+    {"word":"sweet","path":"meanings[0].register","before":["жаргон"],"after":[],"decision":"accept_candidate","confidence":"high","reason":"Базовое значение sweet ‘сладкий’ не имеет жаргонной пометы; помета относится к отдельной фразе she's sweet.","source_quote":"sweet ... 1) сладкий ... ♦ ... she's ~ австрал. сл.","source_page":801},
+    {"word":"sweet","path":"meanings[9].register","before":["жаргон"],"after":[],"decision":"accept_candidate","confidence":"high","reason":"Существительное ‘сладкое (как блюдо)’ в статье не помечено как жаргонное.","source_quote":"2. n 1) леденец; конфета 2) сладкое (как блюдо)","source_page":801},
+    {"word":"thus","path":"meanings[0].register","before":["американский английский"],"after":[],"decision":"accept_candidate","confidence":"high","reason":"Американская помета относится только к thus and so, а не ко всему широкому значению.","source_quote":"так, таким образом; поэтому (амер. тж. ~ and so)","source_page":825},
+    {"word":"touch","path":"meanings[23].examples[1].en","before":"he is slightly touched s","after":"he is slightly touched","decision":"accept_candidate","confidence":"high","reason":"В английском примере присутствует явный OCR-мусор ‘s’ после touched.","source_quote":"he is slightly touched ... у него не все дома","source_page":835},
+    {"word":"touch","path":"meanings[24].register","before":["жаргон"],"after":[],"decision":"accept_candidate","confidence":"high","reason":"Источник не помечает значение ‘слегка окрашивать; придавать оттенок’ как разговорное/жаргонное.","source_quote":"touch ... слегка окрашивать; придавать оттенок","source_page":836},
+    {"word":"closed","path":"meanings[0].register","before":["американский английский","горное дело"],"after":[],"decision":"accept_candidate","confidence":"high","reason":"Регистры относятся к отдельным сочетаниям closed shop (амер.) и closed work (горн.), а не ко всему значению.","source_quote":"~ work горн. ... ~ shop амер.","source_page":151},
+    {"word":"directly","path":"meanings[4].primary","before":true,"after":false,"decision":"accept_candidate","confidence":"high","reason":"Союзное значение вторично; primary ошибочно выставлен у всех пяти значений.","source_quote":"directly ... 1. adv ... 2. cj разг. как только","source_page":231},
+    {"word":"driving","path":"meanings[5].primary","before":true,"after":false,"decision":"accept_candidate","confidence":"high","reason":"Основное значение статьи — существительное driving; прилагательные 1–3 вторичны и не должны быть primary.","source_quote":"driving ... 1. pres. p. от drive 2 2. n ... 3. a ...","source_page":255},
+    {"word":"driving","path":"meanings[6].primary","before":true,"after":false,"decision":"accept_candidate","confidence":"high","reason":"Прилагательное ‘движущий’ не является главным значением записи.","source_quote":"3. a 1) сильный ... 2) движущий, приводящий в движение","source_page":255},
+    {"word":"gay","path":"meanings[1].primary","before":true,"after":false,"decision":"accept_candidate","confidence":"high","reason":"Primary ошибочно продублирован; главным следует оставить первое значение ‘весёлый; радостный’. ","source_quote":"gay ... 1) весёлый; радостный 2) яркий, пёстрый","source_page":341},
+    {"word":"glad","path":"meanings[0].translation","before":"predic. довольный","after":"довольный (сказуемое)","decision":"accept_candidate","confidence":"high","reason":"В русское поле попала неисправленная английская грамматическая помета predic.; источник подтверждает её смысл как ‘сказуемое’. ","source_quote":"glad ... 1) predic. довольный","source_page":347},
+    {"word":"machine","path":"meanings[1].primary","before":true,"after":false,"decision":"accept_candidate","confidence":"high","reason":"Основное значение — машина; станок; перечисление видов транспорта вторично.","source_quote":"machine ... 1) машина; станок 2) велосипед; автомобиль; самолёт","source_page":485},
+    {"word":"notice","path":"meanings[1].primary","before":true,"after":false,"decision":"accept_candidate","confidence":"high","reason":"Основное значение notice — внимание; значение извещения вторично, поэтому primary не должен дублироваться.","source_quote":"notice ... 1) внимание ... 2) извещение, уведомление","source_page":543},
+    {"word":"overall","path":"meanings[1].primary","before":true,"after":false,"decision":"accept_candidate","confidence":"high","reason":"Основное значение записи — noun overall; второе значение noun (мн.ч.) не должно иметь primary.","source_quote":"overall 1. n ... рабочий халат; спецодежда; pl широкие рабочие брюки; комбинезон","source_page":567}
+  ],
+  "structural": [
+    {"word":"disease","issue":"В canonical объединены два разных source articles: обычное disease ‘болезнь’ и отдельное терминологическое disease ‘ящур’ на странице 322.","why_structural":"Нужно решить вопрос о представлении омонимной/терминологической отдельной статьи; точечной заменой перевода безопасно не исправляется."},
+    {"word":"grow","issue":"Фраза phrases[7] ‘grow down’ имеет недопустимый для проекта partOfSpeech ‘phrasal verb’; источник оформляет grow down как фразовый блок внутри статьи, а также связывает его с grow downwards и отдельным значением ‘укорачиваться’. ","why_structural":"Требуется редакторское решение о типе phrase и о границе между meaning 5 и phrase; простая замена POS может нарушить контракт представления фраз."}
+  ],
+  "word_verdicts": [
+    {"word":"marriage","verdict":"text_fix","note":"Дублирован primary у вторичных значений 2–3."},
+    {"word":"necessary","verdict":"text_fix","note":"Дублирован primary у вторичного adjective-значения."},
+    {"word":"rich","verdict":"text_fix","note":"Дублирован primary у вторичных значений; проверено без пустых-example находок."},
+    {"word":"skin","verdict":"text_fix","note":"Ошибочный POS у to change one's skin; дубли primary отмечены."},
+    {"word":"sweet","verdict":"text_fix","note":"Жаргонная помета ошибочно расширена на базовые значения."},
+    {"word":"thus","verdict":"text_fix","note":"Американская помета ошибочно расширена на всё значение."},
+    {"word":"touch","verdict":"text_fix","note":"OCR-мусор в примере и ошибочная помета значения."},
+    {"word":"yesterday","verdict":"text_fix","note":"Структура и POS соответствуют источнику; пустой examples не дефект."},
+    {"word":"closed","verdict":"text_fix","note":"Регистры отдельных сочетаний ошибочно подняты на широкое значение."},
+    {"word":"damage","verdict":"text_fix","note":"POS и границы значений соответствуют источнику; пустой examples не дефект."},
+    {"word":"directly","verdict":"text_fix","note":"Дублирован primary у союзного значения."},
+    {"word":"disease","verdict":"structural","note":"Есть отдельная source article ‘ящур’, требующая решения по омонимии."},
+    {"word":"doctor","verdict":"text_fix","note":"POS и значения соответствуют источнику; пустой examples не дефект."},
+    {"word":"driving","verdict":"text_fix","note":"Primary ошибочно поставлен у прилагательных вместо главного noun-блока."},
+    {"word":"gay","verdict":"text_fix","note":"Дублирован primary у вторичных значений."},
+    {"word":"glad","verdict":"text_fix","note":"В translation оставлена английская помета predic."},
+    {"word":"grow","verdict":"structural","note":"Недопустимый POS phrasal verb и пересечение phrase/meaning."},
+    {"word":"machine","verdict":"text_fix","note":"Дублирован primary у вторичного значения."},
+    {"word":"notice","verdict":"text_fix","note":"Дублирован primary у вторичного значения."},
+    {"word":"overall","verdict":"text_fix","note":"Дублирован primary у второго noun-значения."}
+  ]
+}

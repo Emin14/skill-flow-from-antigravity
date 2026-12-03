@@ -1,0 +1,63 @@
+{
+  "model_route": "parent_model_direct_read_only",
+  "words": ["believe", "head", "national", "small", "white", "far", "job", "side", "though", "try", "yes", "actually", "cut", "later", "less", "account", "line", "die", "order", "party"],
+  "findings": [
+    {
+      "word": "believe",
+      "frequency_rank": 253,
+      "decision": "accept_candidate",
+      "path": "meanings[3].examples[0].ru",
+      "before": "кажется, так",
+      "after": "кажется, так; по-моему, так; да (в ответе)",
+      "source": {"line": 13904, "quote": "I ~ so кажется, так; по-моему, так; да (в ответе)"},
+      "reason": "The canonical Russian gloss is a truncated scalar from the same source example; restoring the omitted source-backed alternatives preserves the article wording."
+    },
+    {
+      "word": "small",
+      "frequency_rank": 257,
+      "decision": "review_required",
+      "path": "meanings[0].register",
+      "before": ["полиграфия"],
+      "after": null,
+      "source": {"line": 169858, "quote": "~ capitals полигр. капитель; ~ tools ручной инструмент, слесарный инструмент"},
+      "reason": "The source register applies to the construction 'small capitals', not to the whole broad adjective meaning. This is a register-scope structural correction; do not blanket-delete or move it without a scoped representation decision."
+    },
+    {
+      "word": "cut",
+      "frequency_rank": 265,
+      "decision": "review_required",
+      "path": "meanings[4].register",
+      "before": ["строительное"],
+      "after": null,
+      "source": {"line": 42210, "quote": "cut I ... 1) резать; срезать, отрезать, разрезать; стричь"},
+      "reason": "The source article does not support a construction-level 'строительное' register for the haircut sense; removal is a suspicious inherited label, but this nested scope cleanup requires review."
+    }
+  ],
+  "unresolved": [
+    {
+      "word": "small",
+      "frequency_rank": 257,
+      "type": "register-scope",
+      "status": "review_required",
+      "reason": "The source marks only 'small capitals' as полигр.; the canonical label is attached to the entire meaning."
+    },
+    {
+      "word": "cut",
+      "frequency_rank": 265,
+      "type": "register-scope",
+      "status": "review_required",
+      "reason": "The canonical haircut meaning carries unsupported 'строительное'; source article gives the general verb/noun senses without that scope."
+    }
+  ],
+  "metrics": {
+    "records_requested": 20,
+    "records_checked": 20,
+    "distinct_labels": 20,
+    "article_level_checks": {"pos": 20, "meaning_boundaries": 20, "primary_visibility": 20, "examples": 20, "phrases": 20, "contamination": 20, "source_marked_errors": 20, "english_russian_malformedness": 20},
+    "decisions": {"accept_candidate": 1, "keep_current": 17, "review_required": 2},
+    "findings_count": 3,
+    "canonical_modified": false,
+    "source_file": "tmp/muller_full_text.txt",
+    "canonical": "src/data/oxford_5000.json"
+  }
+}

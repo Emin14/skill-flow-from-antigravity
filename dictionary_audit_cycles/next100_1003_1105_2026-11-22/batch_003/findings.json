@@ -1,0 +1,50 @@
+{
+  "batch": 3,
+  "words_reviewed": ["agreement", "award", "block", "broken", "challenge", "comment", "equipment", "eventually", "holy", "killing", "excuse", "nation", "otherwise", "primary", "purpose", "responsible", "shop", "sick", "teacher", "theory"],
+  "findings": [
+    {"word":"agreement","path":"meanings[0].primary","before":true,"after":false,"decision":"accept_candidate","confidence":"high","reason":"Источник даёт три равноправных значения; у записи должно быть ровно одно primary, поэтому снимаю флаг с первого значения и оставляю его на учебно-центральном значении ‘договор, соглашение’.","source_quote":"agreement ... 1) (взаимное) согласие ... 2) договор, соглашение 3) грам. согласование","source_page":29},
+    {"word":"award","path":"meanings[0].primary","before":true,"after":false,"decision":"accept_candidate","confidence":"high","reason":"У четырёх значений одновременно выставлен primary, что нарушает контракт; источник перечисляет их как отдельные значения без выделения всех главными.","source_quote":"award ... 1) присуждённое наказание, премия или стипендия 2) решение ... 3) присуждение ... 2. v присуждать","source_page":59},
+    {"word":"block","path":"meanings[0].primary","before":true,"after":false,"decision":"accept_candidate","confidence":"high","reason":"У noun- и verb-значений одновременно отмечены пять primary; источник не выделяет несколько главных значений.","source_quote":"block ... 1. n 1) чурбан, колода ... 2. v 1) преграждать ...","source_page":88},
+    {"word":"broken","path":"meanings[0].register","before":["жаргон"],"after":[],"decision":"accept_candidate","confidence":"high","reason":"Помета ‘жаргон’ не подтверждается: источник даёт обычное adjective-значение ‘сломанный, разбитый’ без стилистической пометы.","source_quote":"broken ... 2. a 1) сломанный, разбитый; ~ stone щебень","source_page":105},
+    {"word":"broken","path":"meanings[8].register","before":["жаргон"],"after":[],"decision":"accept_candidate","confidence":"high","reason":"Помета ‘жаргон’ не подтверждается источником для значения ‘сломленный, сокрушённый’; в статье стоит обычное a без разг./сл. пометы.","source_quote":"9) сломленный, сокрушённый; ~ spirits уныние","source_page":105},
+    {"word":"challenge","path":"meanings[1].register","before":["жаргон"],"after":[],"decision":"accept_candidate","confidence":"high","reason":"Источник помет не ставит: ‘сложная задача, проблема’ — общеупотребительное значение, поэтому жаргонную помету нужно снять.","source_quote":"challenge ... 2) сложная задача, проблема","source_page":133},
+    {"word":"comment","path":"meanings[0].primary","before":true,"after":false,"decision":"accept_candidate","confidence":"high","reason":"Все четыре значения отмечены primary; это нарушает требование ровно одного главного учебного значения.","source_quote":"comment ... 1. n 1) замечание, отзыв 2) собир. толки, суждения 3) примечание, комментарий 2. v ...","source_page":162},
+    {"word":"equipment","path":"meanings[0].primary","before":true,"after":false,"decision":"accept_candidate","confidence":"high","reason":"У четырёх специализированных значений одновременно выставлен primary; источник лишь перечисляет значения.","source_quote":"equipment ... 1) оборудование; оснащение; арматура 2) ... воен. ... 3) ж.д. подвижной состав 4) ...","source_page":279},
+    {"word":"holy","path":"meanings[0].primary","before":true,"after":false,"decision":"accept_candidate","confidence":"high","reason":"Источник перечисляет два noun- и два adjective-значения; четыре primary одновременно нарушают структуру записи.","source_quote":"holy ... 1. n 1) святыня 2) святилище ... 2. a 1) священный, святой ... 2) праведный, безгрешный","source_page":388},
+    {"word":"killing","path":"meanings[0].primary","before":true,"after":false,"decision":"accept_candidate","confidence":"high","reason":"В canonical одновременно primary у noun ‘убийство’ и двух adjective-значений; источник не поддерживает несколько главных флагов.","source_quote":"killing ... 2. n 1) убийство ... 3. a 1) разг. уморительный 2) разг. восхитительный ...","source_page":446},
+    {"word":"excuse","path":"meanings[0].primary","before":true,"after":false,"decision":"accept_candidate","confidence":"high","reason":"У четырёх значений одновременно primary; источник различает четыре noun- и три verb-конструкции, но не делает все главными.","source_quote":"excuse 1. n ... 1) оправдание ... 2) извинение ... 3) отговорка ... 4) освобождение ... 2. v ...","source_page":286},
+    {"word":"nation","path":"meanings[0].primary","before":true,"after":false,"decision":"accept_candidate","confidence":"high","reason":"У пяти значений одновременно primary; это нарушение обязательного ограничения ровно одного главного значения.","source_quote":"nation ... 1) народ, нация; народность 2) государство, страна ... 5) истор. землячество","source_page":528},
+    {"word":"otherwise","path":"meanings[0].primary","before":true,"after":false,"decision":"accept_candidate","confidence":"high","reason":"У трёх adverb- и одного adjective-значения одновременно primary; источник не выделяет их все как главные.","source_quote":"otherwise ... 1. adv 1) иначе ... 2) в других отношениях 3) или же, в противном случае 2. a иной, другой","source_page":562},
+    {"word":"primary","path":"meanings[0].primary","before":true,"after":false,"decision":"accept_candidate","confidence":"high","reason":"У шести значений одновременно primary; нужно оставить один главный учебный смысл, а не помечать весь список.","source_quote":"primary ... 1. n 1) что-либо, имеющее первостепенное значение 2) амер. первичные ... 2. a 1) основной ...","source_page":626},
+    {"word":"purpose","path":"meanings[0].primary","before":true,"after":false,"decision":"accept_candidate","confidence":"high","reason":"У трёх noun- и одного verb-значения одновременно primary; источник подтверждает разные значения, но не множественное primary.","source_quote":"purpose ... 1. n 1) целеустремлённость, воля ... 2) результат; успех 3) намерение, цель ... 2. v иметь целью","source_page":641},
+    {"word":"responsible","path":"meanings[0].primary","before":true,"after":false,"decision":"accept_candidate","confidence":"high","reason":"Все четыре adjective-значения отмечены primary; это структурное нарушение флага primary.","source_quote":"responsible ... 1) ответственный ... 2) надёжный ... 3) ответственный; важный 4) амер. платёжеспособный","source_page":678},
+    {"word":"sick","path":"meanings[0].translation","before":"predic. чувствующий тошноту","after":"предикативно: чувствующий тошноту","decision":"accept_candidate","confidence":"medium","reason":"Смысл и помета подтверждены источником, но английская редакторская аббревиатура predic. осталась внутри русского перевода; её следует передать русской пометой.","source_quote":"sick I ... 1) predic. чувствующий тошноту","source_page":736},
+    {"word":"sick","path":"meanings[4].translation","before":"тоскующий (for — почему-либо)","after":"тоскующий (по чему-либо)","decision":"accept_candidate","confidence":"high","reason":"В русском поле сохранён английский предлог for; источник явно даёт русскую модель управления ‘по чему-либо’.","source_quote":"5) тоскующий (for — почему-либо); to be sick at heart тосковать","source_page":736}
+  ],
+  "structural": [
+    {"word":"broken","issue":"В packet присутствует SOURCE ARTICLE 2, начинающаяся с ‘broken (или open) ...’, но это продолжение статьи circuit, а не отдельная статья broken; canonical содержит только корректные значения broken, однако границу источника нужно подтвердить и не импортировать этот хвост.","why_structural":"Проблема границы статьи/контаминации: точечная правка поля не гарантирует безопасное отделение соседней статьи circuit."},
+    {"word":"shop","issue":"В изолированном фрагменте статья обрывается после ‘to have all one's goods in the shop’; требуется проверить по сырому тексту границу перед следующей статьёй, прежде чем судить о полном наборе phrases.","why_structural":"Возможный OCR-обрыв статьи; добавление или удаление фраз без полной границы источника небезопасно."}
+  ],
+  "word_verdicts": [
+    {"word":"agreement","verdict":"text_fix","note":"Снять лишние primary."},
+    {"word":"award","verdict":"text_fix","note":"Снять лишние primary."},
+    {"word":"block","verdict":"text_fix","note":"Снять лишние primary."},
+    {"word":"broken","verdict":"structural","note":"Есть неподходящий фрагмент SOURCE ARTICLE 2 и две неподтверждённые пометы жаргона."},
+    {"word":"challenge","verdict":"text_fix","note":"Снять неподтверждённую помету жаргона и лишние primary."},
+    {"word":"comment","verdict":"text_fix","note":"Снять лишние primary."},
+    {"word":"equipment","verdict":"text_fix","note":"Снять лишние primary."},
+    {"word":"eventually","verdict":"ok","note":"Проверено; пустые examples дефектом не считаются."},
+    {"word":"holy","verdict":"text_fix","note":"Снять лишние primary; разговорная помета для ‘священный’ в canonical не выставлена."},
+    {"word":"killing","verdict":"text_fix","note":"Снять лишние primary."},
+    {"word":"excuse","verdict":"text_fix","note":"Interjection у ‘excuse me’ оправдан конструкцией; снять лишние primary."},
+    {"word":"nation","verdict":"text_fix","note":"Снять лишние primary; латинская вставка в примере требует редакторской нормализации только при отдельном решении."},
+    {"word":"otherwise","verdict":"text_fix","note":"Снять лишние primary."},
+    {"word":"primary","verdict":"text_fix","note":"Снять лишние primary."},
+    {"word":"purpose","verdict":"text_fix","note":"Снять лишние primary."},
+    {"word":"responsible","verdict":"text_fix","note":"Снять лишние primary."},
+    {"word":"shop","verdict":"structural","note":"Состав записи в целом подтверждён, но исходный фрагмент обрывается внутри статьи."},
+    {"word":"sick","verdict":"text_fix","note":"Русифицировать две английские редакторские вставки в переводах."},
+    {"word":"teacher","verdict":"ok","note":"Проверено; пустой examples не дефект."},
+    {"word":"theory","verdict":"text_fix","note":"Снять лишние primary."}
+  ]
+}

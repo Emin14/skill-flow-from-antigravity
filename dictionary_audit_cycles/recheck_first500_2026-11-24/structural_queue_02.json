@@ -1,0 +1,272 @@
+[
+  {
+    "word": "day",
+    "path": "meanings[1].examples[1].en",
+    "before": "at day",
+    "after": "at daybreak",
+    "decision": "review_required",
+    "reason": "The English example is malformed or truncated in isolation: 'at day' does not express the supplied Russian gloss 'на заре, на рассвете'. Boundary/source wording must be checked before changing it.",
+    "source_quote": "day ... at day ... на заре, на рассвете",
+    "source_location": "tmp/muller_full_text.txt, isolated day article",
+    "confidence": 0.9
+  },
+  {
+    "word": "use",
+    "path": "record_identity",
+    "before": {
+      "word": "use",
+      "frequency_rank": 136,
+      "partOfSpeech_scope": [
+        "verb"
+      ]
+    },
+    "after": null,
+    "decision": "review_required",
+    "reason": "The batch contains two distinct records with the same spelling and frequency rank: a verb article and a noun article. The local source presents noun and verb as separate numbered article sections within the use entry; preserve both records but keep homonym/article ownership as a structural case rather than making a text edit.",
+    "source_quote": "use 1. n [ju:s] 1) употребление; применение ... 2. v [ju:z] 1) употреблять, пользоваться, применять",
+    "source_location": "tmp/muller_full_text.txt:199146-199190",
+    "confidence": 0.99
+  },
+  {
+    "word": "use",
+    "path": "record_identity",
+    "before": {
+      "word": "use",
+      "frequency_rank": 136,
+      "partOfSpeech_scope": [
+        "noun"
+      ]
+    },
+    "after": null,
+    "decision": "review_required",
+    "reason": "The noun record is a separate homonym/article slice from the verb record. The source noun article includes additional senses (5) цель, назначение; 6) ритуал церкви, епархии; 7) юр. управление имуществом по доверенности) that are not represented in the current noun record; omission may be intentional dataset scope, but adding or splitting them is structural and requires separate approval.",
+    "source_quote": "use 1. n ... 4) обыкновение, привычка ... 5) цель, назначение ... 6) ритуал церкви, епархии 7) юр. управление имуществом по доверенности",
+    "source_location": "tmp/muller_full_text.txt:199146-199178",
+    "confidence": 0.97
+  },
+  {
+    "word": "used",
+    "path": "meanings[0].translation",
+    "before": "подержанный; бывший в употреблении",
+    "after": "подержанный, старый; тех. отработанный, отработавший",
+    "decision": "review_required",
+    "reason": "The isolated source article has an adjective block with two senses: 1) подержанный, старый and 2) тех. отработанный, отработавший. The live record retains only the first sense, so adding the technical sense is a source-backed structural/content repair; do not apply automatically because the record currently has one compact translation and the exact project policy for omitted source senses should be confirmed.",
+    "source": {
+      "path": "tmp/muller_full_text.txt",
+      "line": 199211,
+      "quote": "used 1. [ju:zd] p. p. от use 2. a 1) подержанный, старый 2) тех. отработанный, отработавший"
+    }
+  },
+  {
+    "word": "both",
+    "path": "meanings[1].partOfSpeech",
+    "before": "conjunction",
+    "after": "adverb/conjunction",
+    "decision": "review_required",
+    "reason": "The isolated source article labels the second block 'adv, cj', while the canonical record stores it as conjunction only. This is a POS-scope/schema mapping case; review the project's allowed POS vocabulary before changing it.",
+    "source": {
+      "path": "tmp/muller_full_text.txt",
+      "line": 18382,
+      "quote": "both ... 2. adv, cj: ~ ... and... как..., так и...; и... и...; и к тому же"
+    }
+  },
+  {
+    "word": "name",
+    "path": "meanings[0].examples[5]",
+    "decision": "review_required",
+    "before": {
+      "en": "name down",
+      "ru": "for; выставить свою кандидатуру на (какой-либо пост); принять участие в (сборе денег и т. п.); подписаться под (воззванием и т. п.); without a name; безымянный; неподдающийся описанию (о поступке)"
+    },
+    "after": null,
+    "source": "Muller article name I, sense 1: source has the construction as ‘to put one's name down for’, and separately lists ‘without a name’; the canonical example truncates the English construction and combines several separate source constructions in one example.",
+    "reason": "Article-level source mapping is structurally conflated; exact repair requires splitting/reassigning constructions without losing the separate ‘without a name’ material.",
+    "confidence": "high"
+  },
+  {
+    "word": "book",
+    "path": "meanings",
+    "decision": "review_required",
+    "before": null,
+    "after": null,
+    "source": "Muller article book contains a numbered noun inventory whose ordering and boundaries differ from the canonical 18-meaning reconstruction.",
+    "reason": "Structural homonym/meaning-boundary reconciliation is required; no safe text-only change applied.",
+    "confidence": "high"
+  },
+  {
+    "word": "number",
+    "path": "meanings",
+    "decision": "review_required",
+    "before": null,
+    "after": null,
+    "source": "The local extraction hit for ‘number’ is not an isolated article boundary in the available text window; the canonical record has multiple numbered senses requiring complete article isolation.",
+    "reason": "Article-boundary/source-scope verification is unresolved.",
+    "confidence": "high"
+  },
+  {
+    "word": "play",
+    "path": "meanings",
+    "decision": "review_required",
+    "before": null,
+    "after": null,
+    "source": "Muller article play is substantially longer than the canonical reconstruction and includes many numbered senses plus phrase material.",
+    "reason": "Structural scope and sense-boundary reconciliation required; no safe isolated delta applied.",
+    "confidence": "high"
+  },
+  {
+    "word": "away",
+    "path": "meanings[2].examples[0]",
+    "decision": "review_required",
+    "before": {
+      "en": "to make away with",
+      "ru": "уничтожать"
+    },
+    "after": null,
+    "source": "Muller article away sense 3 gives ‘to make away with’ = ‘уничтожать; убивать; устранять’.",
+    "reason": "Canonical gloss is narrower than the source, but adding the omitted equivalents is a text repair that should be adjudicated against the project’s translation policy.",
+    "confidence": "medium"
+  },
+  {
+    "word": "today",
+    "frequency_rank": 226,
+    "decision": "review_required",
+    "path": "meanings[2] / meanings[3]",
+    "before": [
+      "современность; наше время",
+      "наши дни, настоящее время"
+    ],
+    "after": null,
+    "source": {
+      "line": 189217,
+      "quote": "today ... the writers of today современные писатели"
+    },
+    "reason": "Exact duplicate noun senses/examples are present, but deleting one is a structural cleanup requiring an explicit duplicate-resolution manifest."
+  },
+  {
+    "word": "point",
+    "frequency_rank": 236,
+    "decision": "review_required",
+    "path": "phrases[2]",
+    "before": {
+      "phrase": "free from points",
+      "examples": [
+        {
+          "en": "s verdict.",
+          "ru": "присуждение победы по очкам (в боксе и т. д.)"
+        }
+      ]
+    },
+    "after": null,
+    "source": {
+      "line": 0,
+      "quote": "The isolated point article must be re-read around the ♦ phrase block; the stored example 's verdict.' is a truncated English fragment and cannot be safely repaired as a scalar."
+    },
+    "reason": "Article-level/OCR contamination with incomplete phrase ownership; structural reconstruction is required before any deletion or replacement."
+  },
+  {
+    "word": "read",
+    "frequency_rank": 237,
+    "decision": "review_required",
+    "path": "phrases[3].register",
+    "before": [
+      "строительное дело"
+    ],
+    "after": null,
+    "source": {
+      "line": 144808,
+      "quote": "to read between the lines читать между строк"
+    },
+    "reason": "The source phrase has no construction-specific construction register; the current 'строительное дело' label is suspicious contamination, but register deletion is a scoped structural cleanup requiring explicit review."
+  },
+  {
+    "word": "hard",
+    "frequency_rank": 241,
+    "decision": "review_required",
+    "path": "meanings[3].register",
+    "before": [
+      "строительное"
+    ],
+    "after": null,
+    "source": {
+      "line": 0,
+      "quote": "hard ... hard discipline; to be hard on somebody ..."
+    },
+    "reason": "The source construction is general ('strict/severe'), with no construction-level строительное label. Do not blanket-edit the register without confirming whether the label was inherited from a neighboring article."
+  },
+  {
+    "word": "small",
+    "frequency_rank": 257,
+    "decision": "review_required",
+    "path": "meanings[0].register",
+    "before": [
+      "полиграфия"
+    ],
+    "after": null,
+    "source": {
+      "line": 169858,
+      "quote": "~ capitals полигр. капитель; ~ tools ручной инструмент, слесарный инструмент"
+    },
+    "reason": "The source register applies to the construction 'small capitals', not to the whole broad adjective meaning. This is a register-scope structural correction; do not blanket-delete or move it without a scoped representation decision."
+  },
+  {
+    "word": "cut",
+    "frequency_rank": 265,
+    "decision": "review_required",
+    "path": "meanings[4].register",
+    "before": [
+      "строительное"
+    ],
+    "after": null,
+    "source": {
+      "line": 42210,
+      "quote": "cut I ... 1) резать; срезать, отрезать, разрезать; стричь"
+    },
+    "reason": "The source article does not support a construction-level 'строительное' register for the haircut sense; removal is a suspicious inherited label, but this nested scope cleanup requires review."
+  },
+  {
+    "word": "run",
+    "path": "meanings[1] vs meanings[19]",
+    "decision": "review_required",
+    "reason": "The canonical record stores the same copular/construction examples in two separate meanings; source article presents one numbered sense block. Requires article-level reconstruction, not scalar edit.",
+    "source": {
+      "path": "tmp/muller_full_text.txt",
+      "line": 3275,
+      "quote": "run ... 2. v ... 1) ... 20) ..."
+    }
+  },
+  {
+    "word": "country",
+    "path": "meanings[7].partOfSpeech",
+    "decision": "review_required",
+    "reason": "Source explicitly marks sense 8 as attr.; canonical stores it as noun. POS-scope correction is structural/article-level.",
+    "source": {
+      "path": "tmp/muller_full_text.txt",
+      "line": 38435,
+      "quote": "country ... 8) attr. сельский; деревенский"
+    },
+    "before": "noun",
+    "after": "adjective"
+  },
+  {
+    "word": "season",
+    "path": "meanings[1].register",
+    "decision": "review_required",
+    "reason": "Source marks only the business-activity gloss with эк.; canonical applies экономика to the whole meaning containing the London season and dead season examples. Scope needs structural review.",
+    "source": {
+      "path": "tmp/muller_full_text.txt",
+      "line": 157188,
+      "quote": "the dead ... season ... эк. застой (в делах), спад деловой активности"
+    }
+  },
+  {
+    "word": "thank",
+    "path": "meanings[0..2]",
+    "decision": "review_required",
+    "reason": "Source places thanks to as a parenthetical preposition use inside the noun article; canonical duplicates it as a separate preposition meaning and phrase. Homonym/scope representation requires structural review.",
+    "source": {
+      "path": "tmp/muller_full_text.txt",
+      "line": 154445,
+      "quote": "2): ~s to (употр. как prep) благодаря (кому-либо, чему-либо)"
+    }
+  }
+]

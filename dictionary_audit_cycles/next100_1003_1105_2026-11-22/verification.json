@@ -1,0 +1,46 @@
+{
+ "scope": "frequency_rank_1003_1105",
+ "applied_count": 16,
+ "canonical_sha256_before": "1664c4f89f73ac148eb97d983a6e2ee58c02adf1410ceeaa1f59182d973314ec",
+ "canonical_sha256_after": "383f7f48cbd0a886d801490bc71c19f65391519e886e7110da3e925e3a43f1a2",
+ "entries": 4981,
+ "final_qa": {
+  "errors": 0,
+  "passed": true
+ },
+ "read_back": {
+  "verified": 16,
+  "mismatches": 0
+ },
+ "changed_words": [
+  "carry",
+  "cell",
+  "evening",
+  "grow",
+  "library",
+  "marriage",
+  "pop",
+  "sick",
+  "skin",
+  "touch",
+  "trial",
+  "winter"
+ ],
+ "rejected": [
+  "trial:meanings[3].examples[0].en"
+ ],
+ "unresolved_structural": [
+  "flight II «бегство» отсутствует",
+  "Mass I «месса» отсутствует",
+  "sick II «натравливать» отсутствует",
+  "pop II «популярная музыка» отсутствует",
+  "plant I/II слиты в одной записи",
+  "spot[5] точный дубль spot[2]",
+  "nine phrases[0] «the N.»",
+  "grow/touch фразы-предложения",
+  "34 фабрикованные регистровые пометы",
+  "483 пометы «британское» при pl",
+  "driving/weather первое значение без primary",
+  "346 «в роли определения» с POS noun"
+ ]
+}

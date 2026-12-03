@@ -1,0 +1,82 @@
+{
+  "scope": "frequency_sorted_records_1001_1200",
+  "requested_records": 200,
+  "distinct_labels": 200,
+  "reviewed_records": 200,
+  "applied_changes": 48,
+  "canonical_entries": 4981,
+  "canonical_sha256": "9c934bb9938bf50fa44bd8c42f823ec97262a04e483c109bfac7505e99461811",
+  "qa": "passed",
+  "status": "audit_complete_with_genuine_blockers",
+  "genuine_blockers": [
+    {
+      "words": [
+        "fan",
+        "latest"
+      ],
+      "reason": "source-confirmed homonym/POS blocks require schema-safe representation beyond the existing single record."
+    },
+    {
+      "words": [
+        "secret",
+        "senior",
+        "spring"
+      ],
+      "reason": "complete source article has additional numbered senses; reconstruction requires preserving and remapping existing examples."
+    },
+    {
+      "words": [
+        "wear"
+      ],
+      "reason": "standalone source article not reliably recovered from local extraction."
+    },
+    {
+      "words": [
+        "luck"
+      ],
+      "reason": "same English anchor has materially different Russian translations; not an exact duplicate."
+    },
+    {
+      "words": [
+        "marriage",
+        "otherwise",
+        "primary",
+        "carry"
+      ],
+      "reason": "current data is source-compatible or overlap depends on representation policy."
+    },
+    {
+      "words": [
+        "necessary"
+      ],
+      "reason": "register derives from project-wide plural-to-British artifact; requires global policy."
+    },
+    {
+      "words": [
+        "northern",
+        "speech",
+        "literally"
+      ],
+      "reason": "source extraction/article boundary is insufficient for safe deletion or reconstruction."
+    },
+    {
+      "words": [
+        "ice",
+        "speed"
+      ],
+      "reason": "duplicate meaning/phrase storage requires explicit project policy."
+    },
+    {
+      "words": [
+        "contact",
+        "cross"
+      ],
+      "reason": "current records are source-aligned; no source-proven structural delta remains."
+    }
+  ],
+  "manifests": [
+    "dictionary_audit_cycles/next200_restart_2026-11-18/approved_parent_apply.json",
+    "dictionary_audit_cycles/next200_restart_2026-11-18/approved_focused_recheck_parent_apply.json",
+    "dictionary_audit_cycles/next200_restart_2026-11-18/approved_final_closure_apply.json"
+  ]
+}

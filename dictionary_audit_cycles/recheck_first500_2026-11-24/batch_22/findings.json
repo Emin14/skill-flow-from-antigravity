@@ -1,0 +1,63 @@
+{
+  "model_route": "parent_model_direct_read_only",
+  "words": ["buy", "catch", "rather", "reason", "red", "charge", "report", "soon", "third", "turn", "whether", "among", "development", "further", "heart", "myself", "yourself", "although", "child", "fun"],
+  "findings": [
+    {
+      "word": "catch",
+      "frequency_rank": 397,
+      "decision": "review_required",
+      "path": "meanings",
+      "before": "15 canonical meaning blocks",
+      "after": null,
+      "source": {"line": 25587, "quote": "catch ... 1. n 1) поимка; захват 2) улов; добыча 3) выгода; выгодное приобретение ... 2. v ... 1) ловить ... 13) покрываться льдом (тж. catch over)"},
+      "reason": "The isolated source article has a different numbered inventory and construction grouping from the canonical record, including the noun sense 'выгода; выгодное приобретение' and a source phrase block. This is a structural meaning-boundary/reconstruction case, not a safe scalar correction."
+    },
+    {
+      "word": "soon",
+      "frequency_rank": 402,
+      "decision": "review_required",
+      "path": "meanings",
+      "before": "2 canonical meaning blocks",
+      "after": null,
+      "source": {"line": 171647, "quote": "soon [su:n] adv 1) скоро, вскоре; быстро ... 2) рано ... 3) охотно; I would just as soon not go there я охотно не пошёл бы туда совсем"},
+      "reason": "The source article contains a distinct third adverbial sense 'охотно' with an example that is absent from the canonical record. Adding it is a source-confirmed structural meaning addition and requires review rather than an unscoped scalar edit."
+    },
+    {
+      "word": "red",
+      "frequency_rank": 400,
+      "decision": "review_required",
+      "path": "meanings[11].register",
+      "before": ["американский английский", "британское"],
+      "after": null,
+      "source": {"line": 150184, "quote": "red ... при мн. ч.: индейцы"},
+      "reason": "The regional/register inventory on the plural historical sense is source-sensitive and may reflect the project's known pl→британское extraction artifact. Do not delete or normalize the labels as a per-word scalar correction; retain for project-level review."
+    },
+    {
+      "word": "turn",
+      "frequency_rank": 404,
+      "decision": "review_required",
+      "path": "meanings[38].register",
+      "before": ["коммерческое", "радио", "разговорное", "техническое"],
+      "after": null,
+      "source": {"line": 54203, "quote": "turn ... 39) вспахивать, пахать"},
+      "reason": "The broad register list is attached to a single agricultural verb sense and is not safely attributable to the whole meaning from the extracted article. This is register-scope reconstruction, not a safe scalar deletion."
+    }
+  ],
+  "unresolved": [
+    {"word": "catch", "frequency_rank": 397, "type": "structural/meaning-boundary", "status": "review_required", "reason": "Source article numbering and canonical grouping differ; confirm each noun/verb block and phrase ownership before editing."},
+    {"word": "soon", "frequency_rank": 402, "type": "missing-source-sense", "status": "review_required", "reason": "Source-confirmed third sense 'охотно' is omitted; requires an explicit structural addition while preserving IDs and article boundaries."},
+    {"word": "red", "frequency_rank": 400, "type": "register-scope/project-artifact", "status": "review_required", "reason": "The plural historical sense carries regional labels implicated by the known pl→британское extraction artifact; defer to project-level policy."},
+    {"word": "turn", "frequency_rank": 404, "type": "register-scope", "status": "review_required", "reason": "The source-sensitive register list on the agricultural sense needs scoped reconstruction; no scalar deletion is approved."}
+  ],
+  "metrics": {
+    "records_requested": 20,
+    "records_checked": 20,
+    "distinct_labels": 20,
+    "article_level_checks": {"pos": 20, "meaning_boundaries": 20, "primary_visibility": 20, "examples": 20, "phrases": 20, "contamination": 20, "source_marked_errors": 20, "english_russian_malformedness": 20},
+    "decisions": {"accept_candidate": 0, "keep_current": 16, "review_required": 4},
+    "findings_count": 4,
+    "canonical_modified": false,
+    "source_file": "tmp/muller_full_text.txt",
+    "canonical": "src/data/oxford_5000.json"
+  }
+}

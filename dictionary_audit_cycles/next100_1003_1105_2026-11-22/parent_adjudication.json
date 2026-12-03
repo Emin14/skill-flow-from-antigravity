@@ -1,0 +1,74 @@
+{
+ "adjudication": {
+  "touch|meanings[23].examples[1].en": {
+   "verdict": "accept",
+   "note": "source reads 'he is slightly ~ed' — stray final 's' is OCR residue"
+  },
+  "carry|meanings[8].translation": {
+   "verdict": "accept",
+   "note": "source: 'передавать (по радио, телевидению)'; 'радио' was dropped"
+  },
+  "cell|meanings[2].translation": {
+   "verdict": "accept",
+   "note": "gloss repeats 'ячейка' twice; source lists ячейка; ячея; полит. ячейка"
+  },
+  "library|meanings[1].examples[1].en": {
+   "verdict": "review",
+   "note": "needs split, not truncation: 'library stock' belongs to библиотечный фонд and the reader gloss to library reader"
+  },
+  "library|meanings[1].examples[1].ru": {
+   "verdict": "accept",
+   "note": "two separate sub-entries glued: library reader б) and library stock"
+  },
+  "pop|phrases[1].translation": {
+   "verdict": "accept",
+   "note": "English 'or' leaked into Russian field; source uses 'тж.'"
+  },
+  "glad|meanings[0].translation": {
+   "verdict": "review",
+   "note": "'predic.' is deliberate per parser comment (grammar notes stay in gloss); dataset keeps 19 such glosses"
+  },
+  "sick|meanings[0].translation": {
+   "verdict": "review",
+   "note": "same 'predic.' convention as glad — not a defect per REGISTER_MAP comment"
+  },
+  "sick|meanings[4].translation": {
+   "verdict": "accept",
+   "note": "source: 'тоскующий (for — по чему-л.)'; Russian field kept English 'for'"
+  },
+  "winter|meanings[2].partOfSpeech": {
+   "verdict": "accept",
+   "note": "source marks sense attr.: зимний — an attributive adjective, not noun"
+  },
+  "winter|meanings[3].partOfSpeech": {
+   "verdict": "accept",
+   "note": "source marks sense attr.: озимый"
+  },
+  "trial|meanings[6].partOfSpeech": {
+   "verdict": "accept",
+   "note": "source marks sense 6 attr.: пробный, испытательный"
+  },
+  "skin|phrases[1].partOfSpeech": {
+   "verdict": "accept",
+   "note": "'to change one's skin' is a verbal idiom"
+  },
+  "trial|meanings[3].examples[0].en": {
+   "verdict": "accept",
+   "note": "source puts 'to put on trial' under sense 1 and gives 'that child is a real ~ to me' for this sense"
+  },
+  "spot|meanings[5]": {
+   "verdict": "review",
+   "note": "exact duplicate of meanings[2] (same gloss, same example); removal needs renumbering"
+  }
+ },
+ "counts": {
+  "reject_primary": 41,
+  "accept": 11,
+  "reject_register": 18,
+  "downgrade_to_review": 2,
+  "keep_current": 7,
+  "review_required": 10,
+  "reject_other": 1,
+  "structural": 2
+ }
+}

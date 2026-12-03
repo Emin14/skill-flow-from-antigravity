@@ -1,0 +1,298 @@
+{
+  "queue": "structural_queue_03.json",
+  "changes": [
+    {
+      "word": "soon",
+      "path": "meanings",
+      "operation": "append_list_element",
+      "before": [
+        {
+          "partOfSpeech": "adverb",
+          "translation": "скоро, вскоре; быстро",
+          "examples": [],
+          "register": [],
+          "id": 1,
+          "primary": true
+        },
+        {
+          "partOfSpeech": "adverb",
+          "translation": "рано",
+          "examples": [],
+          "register": [],
+          "id": 2
+        }
+      ],
+      "after": [
+        {
+          "partOfSpeech": "adverb",
+          "translation": "скоро, вскоре; быстро",
+          "examples": [],
+          "register": [],
+          "id": 1,
+          "primary": true
+        },
+        {
+          "partOfSpeech": "adverb",
+          "translation": "рано",
+          "examples": [],
+          "register": [],
+          "id": 2
+        },
+        {
+          "partOfSpeech": "adverb",
+          "translation": "охотно",
+          "examples": [
+            {
+              "en": "I would just as soon not go there",
+              "ru": "я охотно не пошёл бы туда совсем"
+            }
+          ],
+          "register": [],
+          "id": 3
+        }
+      ],
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": 171662,
+        "quote": "3) охотно; I would just as soon not go there я охотно не пошёл бы туда совсем"
+      },
+      "reason": "The complete standalone soon article has an unambiguous third adverb sense omitted from the live record. The new element fits the existing meaning schema and preserves sequential IDs."
+    },
+    {
+      "word": "type",
+      "path": "meanings[4].register",
+      "operation": "remove_list_element",
+      "before": [
+        "полиграфия",
+        "литературоведение"
+      ],
+      "after": [
+        "полиграфия"
+      ],
+      "removed": "литературоведение",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": 194901,
+        "quote": "5) полигр. литера; шрифт; black (или bold, fat) ~ жирный шрифт"
+      },
+      "reason": "The source marks the exact sense with полигр. only; литературуоведение is unsupported at this meaning scope. This is an exact list-element removal and the remaining label is source-backed."
+    }
+  ],
+  "rejected": [
+    {
+      "word": "type",
+      "path": "meanings[4].register",
+      "decision": "rejected",
+      "reason": "The queue deferred this as scalar-only, but the exact typed list removal is safe and was applied; no separate rejected change remains."
+    }
+  ],
+  "unresolved": [
+    {
+      "word": "full-time",
+      "path": "record",
+      "decision": "review_required",
+      "blocker": "No standalone full-time article occurs in the supplied Muller extraction; no source-backed reconstruction is possible.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "No source article located for full-time."
+      }
+    },
+    {
+      "word": "air",
+      "path": "meanings",
+      "decision": "review_required",
+      "blocker": "Noun/adjective/verb and phrase inventories do not map one-to-one; source article groups senses differently and schema lacks an explicit source-sense ownership field.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": 3375,
+        "quote": "air [e\\b] 1. n 1) воздух; атмосфера ... 5) дуновение, ветерок ... 2. a ... 3. v ..."
+      }
+    },
+    {
+      "word": "line-up",
+      "path": "article_boundary",
+      "decision": "review_required",
+      "blocker": "No exact standalone hyphenated line-up heading was found; nearby line up/compound variants cannot establish article ownership.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "No exact standalone line-up heading located."
+      }
+    },
+    {
+      "word": "within",
+      "path": "meanings[4]",
+      "decision": "review_required",
+      "blocker": "The source extraction has multiple within occurrences and the broad register scope cannot be safely assigned without isolating the exact standalone article boundary.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Multiple within occurrences; exact standalone article boundary unresolved."
+      }
+    },
+    {
+      "word": "post",
+      "path": "record",
+      "decision": "review_required",
+      "blocker": "Source has post I, post II, and post III; canonical record combines at least post I and II. Splitting homonyms requires an explicit stable homonym representation and atomic ID handling.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": 139856,
+        "quote": "post I ...; post II ...; post III ..."
+      }
+    },
+    {
+      "word": "design",
+      "path": "meanings",
+      "decision": "review_required",
+      "blocker": "Canonical meanings split/reorder source blocks and add a design/оформление gloss not present as a numbered Muller block; no safe scalar or lossless structural delta selected.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": 47340,
+        "quote": "design ... 1) проект ... 2) рисунок ... 3) замысел ... 4) намерение ..."
+      }
+    },
+    {
+      "word": "film",
+      "path": "meanings",
+      "decision": "review_required",
+      "blocker": "Source has six noun blocks including attr. кино; canonical record reorders/expands them and stores attr. material structurally differently. Exact ownership repair requires broader reconstruction.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": 69670,
+        "quote": "film ... 1) плёнка ... 2) фотоплёнка ... 3) фильм ... 6) attr. кино"
+      }
+    },
+    {
+      "word": "social",
+      "path": "meanings",
+      "decision": "review_required",
+      "blocker": "Only mixed OCR occurrences were available for the queue claim; exact standalone article scope for collocations/registers is not established.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Exact standalone social article boundary unresolved from mixed occurrences."
+      }
+    },
+    {
+      "word": "talk",
+      "path": "meanings/register",
+      "decision": "review_required",
+      "blocker": "Source article supports numbered noun/verb blocks and construction-level abbreviations, but not the canonical broad register assignments at the cited scopes; nested scope repair is required.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": 183972,
+        "quote": "talk ... 1. n ... 3) слухи ... 4) pl переговоры ... 5) пустой разговор ... 2. v ..."
+      }
+    },
+    {
+      "word": "catch",
+      "path": "meanings",
+      "decision": "review_required",
+      "blocker": "Source article has a different noun/verb inventory and construction grouping; exact source-to-canonical mapping would be a broad structural reconstruction.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": 25587,
+        "quote": "catch ... 1. n 1) поимка ... 3) выгода ... 2. v ... 13) покрываться льдом ..."
+      }
+    },
+    {
+      "word": "red",
+      "path": "meanings[11].register",
+      "decision": "review_required",
+      "blocker": "The cited plural historical sense is entangled with the known project-wide pl→британское extraction artifact; no per-word normalization applied.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": 150184,
+        "quote": "при мн. ч.: индейцы"
+      }
+    },
+    {
+      "word": "turn",
+      "path": "meanings[38].register",
+      "decision": "review_required",
+      "blocker": "The cited source line is not the standalone turn article; broad register scope cannot be adjudicated from the available boundary evidence.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": 54203,
+        "quote": "turn 1) appears at an unrelated boundary; cited agricultural sense not isolated."
+      }
+    },
+    {
+      "word": "current",
+      "path": "meanings[3].register",
+      "decision": "review_required",
+      "blocker": "Source abbreviation гидр. is domain information, but the project register vocabulary has no demonstrated hydrology mapping; do not invent one.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": 41982,
+        "quote": "current ... 4) гидр. течение, поток"
+      }
+    },
+    {
+      "word": "meet",
+      "path": "meanings/phrases",
+      "decision": "review_required",
+      "blocker": "meet together is duplicated across a meaning example and phrases[]; project representation policy does not authorize deleting or relocating one copy.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": 113819,
+        "quote": "¬ ~ together собираться, сходиться"
+      }
+    },
+    {
+      "word": "chance",
+      "path": "meanings[3].register",
+      "decision": "review_required",
+      "blocker": "мат. is not attached as a standalone marker to the whole numbered source block; construction-level scope cannot be represented by this top-level list safely.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": 26911,
+        "quote": "chance ... 4) возможность; вероятность; шанс ... theory of chances теория вероятностей"
+      }
+    },
+    {
+      "word": "across",
+      "path": "meanings[3].register",
+      "decision": "review_required",
+      "blocker": "амер. scopes only across lots, while across country is unmarked; examples have no register field, so safe construction-level relocation is unavailable.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": 1476,
+        "quote": "across ... across country ...; across lots амер. напрямик"
+      }
+    },
+    {
+      "word": "study",
+      "path": "meanings[18].examples",
+      "decision": "review_required",
+      "blocker": "study up/study out are duplicated in phrases[] and under a broad meaning; deleting or relocating duplicates requires an explicit representation policy.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": 179218,
+        "quote": "study ... ¬ study up ...; study out ..."
+      }
+    },
+    {
+      "word": "outside",
+      "path": "meanings[11..12]",
+      "decision": "review_required",
+      "blocker": "The source makes these constructions a single adjective sense: амер. незначительный; outside chance, plus ♦ outside interest хобби. Canonical separate meanings are structurally misplaced, but merging/moving them requires a broader approved reconstruction.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": 128688,
+        "quote": "5) амер. незначительный; ~ chance ничтожный шанс ♦ ~ interest хобби"
+      }
+    }
+  ],
+  "metrics": {
+    "queue_items": 20,
+    "changes_applied": 2,
+    "rejected": 1,
+    "unresolved": 18,
+    "source_articles_reopened": 20,
+    "canonical_edited": false,
+    "notes": "Read-only adjudication artifact; canonical oxford_5000.json was not edited."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "scope": "final_closure_apply",
+  "applied_count": 2,
+  "changes": [
+    {
+      "word": "fan",
+      "path": "meanings[9].translation",
+      "before": "обыскивать",
+      "after": "развёртывать(ся) веером",
+      "reason": "Correct fan out construction translation.",
+      "source_evidence": "Muller 2021 p.69: fan out — развёртываться веером.",
+      "confidence": "high"
+    },
+    {
+      "word": "fighting",
+      "path": "meanings[1].translation",
+      "before": "боевой; самолёт-истребитель",
+      "after": "воинственный, боевой",
+      "reason": "Remove unrelated fighter-aircraft gloss from adjective article.",
+      "source_evidence": "Muller 2021 p.174: fighting II adj воинственный, боевой.",
+      "confidence": "high"
+    }
+  ],
+  "deferred": [
+    "fan homonym fan II and phrase ownership; latest noun/adverb homonyms; secret adjective reconstruction; senior reconstruction; spring reconstruction; wear source absence; luck duplicate translation; marriage schema; necessary project-wide pl-to-British; otherwise/primary/carry policy; northern boundary; speech compact source; ice translation/duplicate storage; speed duplicate; contact/cross; literally source coverage."
+  ],
+  "before_sha256": "9fb62a56be45e169a7b414c48956ab92311d3dcebad02b353d8d61b49375d21a",
+  "after_sha256": "9c934bb9938bf50fa44bd8c42f823ec97262a04e483c109bfac7505e99461811"
+}

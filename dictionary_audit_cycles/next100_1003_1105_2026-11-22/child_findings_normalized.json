@@ -1,0 +1,1694 @@
+[
+ {
+  "word": "marriage",
+  "path": "meanings[1].primary",
+  "before": true,
+  "after": false,
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "В источнике это второе, не главное значение; primary ошибочно выставлен у значений 1–3 одновременно.",
+  "source_quote": "marriage ... 1) брак ... 2) свадьба 3) тесное единение",
+  "source_page": 494,
+  "batch": 1,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "marriage",
+  "path": "meanings[2].primary",
+  "before": true,
+  "after": false,
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "В источнике это третье, не главное значение; primary ошибочно выставлен у значений 1–3 одновременно.",
+  "source_quote": "marriage ... 3) тесное единение, тесный союз",
+  "source_page": 494,
+  "batch": 1,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "necessary",
+  "path": "meanings[1].primary",
+  "before": true,
+  "after": false,
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Основное учебное значение — necessary 1; значения 2–5 не должны одновременно иметь primary.",
+  "source_quote": "necessary ... 1. a 1) необходимый, нужный 2) неизбежный 3) вынужденный, недобровольный",
+  "source_page": 530,
+  "batch": 1,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": true
+ },
+ {
+  "word": "rich",
+  "path": "meanings[1].primary",
+  "before": true,
+  "after": false,
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "У прилагательного должно быть одно главное значение; primary ошибочно дублируется на вторичном значении.",
+  "source_quote": "rich ... 1) богатый ... 2) ценный, дорогой, роскошный",
+  "source_page": 683,
+  "batch": 1,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "rich",
+  "path": "meanings[3].primary",
+  "before": true,
+  "after": false,
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "У прилагательного должно быть одно главное значение; значение о жирной/сдобной пище вторичное.",
+  "source_quote": "rich ... 4) жирный; сдобный",
+  "source_page": 683,
+  "batch": 1,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "skin",
+  "path": "meanings[1].primary",
+  "before": true,
+  "after": false,
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Основное значение — кожа/шкура; значение выделанной шкуры вторичное.",
+  "source_quote": "skin ... 1) кожа; шкура 2) выделанная шкура (животного)",
+  "source_page": 741,
+  "batch": 1,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "skin",
+  "path": "phrases[1].partOfSpeech",
+  "before": "noun",
+  "after": "verb",
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Фраза начинается с to и является глагольной конструкцией; noun — невозможная часть речи.",
+  "source_quote": "to change one's ~ неузнаваемо измениться",
+  "source_page": 741,
+  "batch": 1,
+  "live_value": "noun",
+  "before_match": true,
+  "quote_status": true
+ },
+ {
+  "word": "sweet",
+  "path": "meanings[0].register",
+  "before": [
+   "жаргон"
+  ],
+  "after": [],
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Базовое значение sweet ‘сладкий’ не имеет жаргонной пометы; помета относится к отдельной фразе she's sweet.",
+  "source_quote": "sweet ... 1) сладкий ... ♦ ... she's ~ австрал. сл.",
+  "source_page": 801,
+  "batch": 1,
+  "live_value": [
+   "жаргон"
+  ],
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "sweet",
+  "path": "meanings[9].register",
+  "before": [
+   "жаргон"
+  ],
+  "after": [],
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Существительное ‘сладкое (как блюдо)’ в статье не помечено как жаргонное.",
+  "source_quote": "2. n 1) леденец; конфета 2) сладкое (как блюдо)",
+  "source_page": 801,
+  "batch": 1,
+  "live_value": [
+   "жаргон"
+  ],
+  "before_match": true,
+  "quote_status": true
+ },
+ {
+  "word": "thus",
+  "path": "meanings[0].register",
+  "before": [
+   "американский английский"
+  ],
+  "after": [],
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Американская помета относится только к thus and so, а не ко всему широкому значению.",
+  "source_quote": "так, таким образом; поэтому (амер. тж. ~ and so)",
+  "source_page": 825,
+  "batch": 1,
+  "live_value": [
+   "американский английский"
+  ],
+  "before_match": true,
+  "quote_status": true
+ },
+ {
+  "word": "touch",
+  "path": "meanings[23].examples[1].en",
+  "before": "he is slightly touched s",
+  "after": "he is slightly touched",
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "В английском примере присутствует явный OCR-мусор ‘s’ после touched.",
+  "source_quote": "he is slightly touched ... у него не все дома",
+  "source_page": 835,
+  "batch": 1,
+  "live_value": "he is slightly touched s",
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "touch",
+  "path": "meanings[24].register",
+  "before": [
+   "жаргон"
+  ],
+  "after": [],
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Источник не помечает значение ‘слегка окрашивать; придавать оттенок’ как разговорное/жаргонное.",
+  "source_quote": "touch ... слегка окрашивать; придавать оттенок",
+  "source_page": 836,
+  "batch": 1,
+  "live_value": [
+   "жаргон"
+  ],
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "closed",
+  "path": "meanings[0].register",
+  "before": [
+   "американский английский",
+   "горное дело"
+  ],
+  "after": [],
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Регистры относятся к отдельным сочетаниям closed shop (амер.) и closed work (горн.), а не ко всему значению.",
+  "source_quote": "~ work горн. ... ~ shop амер.",
+  "source_page": 151,
+  "batch": 1,
+  "live_value": [
+   "американский английский",
+   "горное дело"
+  ],
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "directly",
+  "path": "meanings[4].primary",
+  "before": true,
+  "after": false,
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Союзное значение вторично; primary ошибочно выставлен у всех пяти значений.",
+  "source_quote": "directly ... 1. adv ... 2. cj разг. как только",
+  "source_page": 231,
+  "batch": 1,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "driving",
+  "path": "meanings[5].primary",
+  "before": true,
+  "after": false,
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Основное значение статьи — существительное driving; прилагательные 1–3 вторичны и не должны быть primary.",
+  "source_quote": "driving ... 1. pres. p. от drive 2 2. n ... 3. a ...",
+  "source_page": 255,
+  "batch": 1,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "driving",
+  "path": "meanings[6].primary",
+  "before": true,
+  "after": false,
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Прилагательное ‘движущий’ не является главным значением записи.",
+  "source_quote": "3. a 1) сильный ... 2) движущий, приводящий в движение",
+  "source_page": 255,
+  "batch": 1,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "gay",
+  "path": "meanings[1].primary",
+  "before": true,
+  "after": false,
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Primary ошибочно продублирован; главным следует оставить первое значение ‘весёлый; радостный’. ",
+  "source_quote": "gay ... 1) весёлый; радостный 2) яркий, пёстрый",
+  "source_page": 341,
+  "batch": 1,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "glad",
+  "path": "meanings[0].translation",
+  "before": "predic. довольный",
+  "after": "довольный (сказуемое)",
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "В русское поле попала неисправленная английская грамматическая помета predic.; источник подтверждает её смысл как ‘сказуемое’. ",
+  "source_quote": "glad ... 1) predic. довольный",
+  "source_page": 347,
+  "batch": 1,
+  "live_value": "predic. довольный",
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "machine",
+  "path": "meanings[1].primary",
+  "before": true,
+  "after": false,
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Основное значение — машина; станок; перечисление видов транспорта вторично.",
+  "source_quote": "machine ... 1) машина; станок 2) велосипед; автомобиль; самолёт",
+  "source_page": 485,
+  "batch": 1,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "notice",
+  "path": "meanings[1].primary",
+  "before": true,
+  "after": false,
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Основное значение notice — внимание; значение извещения вторично, поэтому primary не должен дублироваться.",
+  "source_quote": "notice ... 1) внимание ... 2) извещение, уведомление",
+  "source_page": 543,
+  "batch": 1,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "overall",
+  "path": "meanings[1].primary",
+  "before": true,
+  "after": false,
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Основное значение записи — noun overall; второе значение noun (мн.ч.) не должно иметь primary.",
+  "source_quote": "overall 1. n ... рабочий халат; спецодежда; pl широкие рабочие брюки; комбинезон",
+  "source_page": 567,
+  "batch": 1,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "planning",
+  "path": "meanings[0].primary",
+  "before": "true",
+  "after": "true",
+  "decision": "keep_current",
+  "confidence": "high",
+  "reason": "Отдельной статьи planning в источнике нет; запись проверена как производная форма, дефектов по имеющимся данным не подтверждено.",
+  "source_quote": "no standalone headword match in the extracted text",
+  "source_page": null,
+  "batch": 2,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "professor",
+  "path": "meanings[1].primary",
+  "before": "true",
+  "after": "false",
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "В записи три значения помечены primary, но источник даёт одну статью с последовательными значениями; главным должно оставаться первое учебное значение.",
+  "source_quote": "professor ... n 1) профессор (университета) 2) амер. преподаватель (университета) 3) исповедующий (религию)",
+  "source_page": 630,
+  "batch": 2,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "professor",
+  "path": "meanings[2].primary",
+  "before": "true",
+  "after": "false",
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "В записи три значения помечены primary; значение 3 не является главным учебным значением.",
+  "source_quote": "professor ... n 1) профессор (университета) 2) амер. преподаватель (университета) 3) исповедующий (религию)",
+  "source_page": 630,
+  "batch": 2,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "sit",
+  "path": "meanings[1].primary",
+  "before": "true",
+  "after": "false",
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "В canonical пять значений помечены primary; источник перечисляет значения без такого статуса. Главным должно быть первое базовое значение.",
+  "source_quote": "sit ... v (sat) 1) сидеть; ... 2) сажать, усаживать",
+  "source_page": 740,
+  "batch": 2,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "sit",
+  "path": "meanings[3].primary",
+  "before": "true",
+  "after": "false",
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Второе основное значение уже покрывает базовую запись; primary ошибочно выставлен у дополнительных значений.",
+  "source_quote": "sit ... 4) сажать на яйца (птицу)",
+  "source_page": 740,
+  "batch": 2,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "sit",
+  "path": "phrases[0].register",
+  "before": "[\"устаревшее\"]",
+  "after": "[]",
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Источник не помечает sit back как устаревшее; регистр в canonical не подтверждён источником.",
+  "source_quote": "¬ ~ back а) откидываться (на спинку стула и т. п.); б) бездельничать",
+  "source_page": 740,
+  "batch": 2,
+  "live_value": [
+   "устаревшее"
+  ],
+  "before_match": true,
+  "quote_status": true
+ },
+ {
+  "word": "trip",
+  "path": "meanings[1].primary",
+  "before": "true",
+  "after": "false",
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Два значения помечены primary; главным учебным является первое значение journey/trip.",
+  "source_quote": "trip ... 1. n 1) путешествие; поездка, экскурсия, рейс 2) спотыкание, падение",
+  "source_page": 846,
+  "batch": 2,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "associated",
+  "path": "meanings[1].primary",
+  "before": "true",
+  "after": "false",
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Оба adjective-значения помечены primary; источник даёт первое общее значение как базовое, а military example — как второе.",
+  "source_quote": "associated ... 2. a 1) связанный; объединённый 2) действующий совместно; взаимодействующий; ~ arms воен.",
+  "source_page": 53,
+  "batch": 2,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "basic",
+  "path": "meanings[1].primary",
+  "before": "true",
+  "after": "false",
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Значение basic в химии не должно быть primary одновременно с общеупотребительным значением.",
+  "source_quote": "basic ... a 1) основной ... 2) хим. основный",
+  "source_page": 70,
+  "batch": 2,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "captain",
+  "path": "meanings[1].primary",
+  "before": "true",
+  "after": "false",
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Несколько значений помечены primary; источник даёт одно базовое значение captain как руководитель/магнат.",
+  "source_quote": "captain ... 1. n 1) руководитель; магнат; ... 2) спорт. капитан команды",
+  "source_page": 122,
+  "batch": 2,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "carry",
+  "path": "meanings[8].translation",
+  "before": "передавать (по, телевидению)",
+  "after": "передавать (по радио, телевидению)",
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "В русском переводе пропущено слово «радио», хотя источник явно указывает оба канала передачи; это OCR/редакционная ошибка.",
+  "source_quote": "9) передавать (по радио, телевидению)",
+  "source_page": 125,
+  "batch": 2,
+  "live_value": "передавать (по, телевидению)",
+  "before_match": true,
+  "quote_status": true
+ },
+ {
+  "word": "crime",
+  "path": "meanings[1].primary",
+  "before": "true",
+  "after": "false",
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Все три значения помечены primary; главным должно быть первое общеупотребительное значение.",
+  "source_quote": "crime ... 1. n 1) преступление; злодеяние ... 2) преступность 2. v воен.",
+  "source_page": 192,
+  "batch": 2,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "effective",
+  "path": "meanings[1].primary",
+  "before": "true",
+  "after": "false",
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Основное общее adjective-значение единственное primary; effectful/impressive — отдельное вторичное значение.",
+  "source_quote": "effective ... 1. a 1) действительный, эффективный, результативный 2) эффектный",
+  "source_page": 266,
+  "batch": 2,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "explain",
+  "path": "meanings[1].primary",
+  "before": "true",
+  "after": "false",
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Оба значения помечены primary; первое является базовым учебным значением.",
+  "source_quote": "explain ... v 1) объяснять, толковать (значение) 2) оправдывать, объяснять (поведение)",
+  "source_page": 288,
+  "batch": 2,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "highly",
+  "path": "meanings[1].primary",
+  "before": "true",
+  "after": "false",
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Четыре значения помечены primary; главным является первое общее значение.",
+  "source_quote": "highly ... adv 1) очень, весьма, чрезвычайно, сильно 2) благоприятно; благосклонно",
+  "source_page": 383,
+  "batch": 2,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "male",
+  "path": "meanings[1].primary",
+  "before": "true",
+  "after": "false",
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Все четыре значения помечены primary; главным должно быть первое noun-значение.",
+  "source_quote": "male ... 1. n 1) мужчина 2) самец 2. a 1) мужской",
+  "source_page": 489,
+  "batch": 2,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "plant",
+  "path": "meanings",
+  "before": "[18 meaning objects including plant I and plant II]",
+  "after": "разделить на отдельные статьи plant I и plant II с сохранением source ownership",
+  "decision": "review_required",
+  "confidence": "high",
+  "reason": "Источник содержит две отдельные статьи plant I (растение/глагольные значения) и plant II (завод/оборудование). Canonical объединяет их в один массив meanings; точечная правка небезопасна, требуется структурное разделение.",
+  "source_quote": "plant I ... 1. n ... 2. v ... ¬ ~ on ... ~ out ...; plant II ... n 1) завод, фабрика ... 2) оборудование ... 3) агрегат",
+  "source_page": 605,
+  "batch": 2,
+  "live_value": [
+   {
+    "partOfSpeech": "noun",
+    "translation": "растение; саженец",
+    "examples": [
+     {
+      "en": "in plant",
+      "ru": "растущий; в соку"
+     }
+    ],
+    "register": [],
+    "id": 1,
+    "primary": true
+   },
+   {
+    "partOfSpeech": "noun",
+    "translation": "урожай",
+    "examples": [],
+    "register": [
+     "собирательное"
+    ],
+    "id": 2,
+    "primary": true
+   },
+   {
+    "partOfSpeech": "noun",
+    "translation": "подброшенная улика",
+    "examples": [],
+    "register": [
+     "разговорное"
+    ],
+    "id": 3,
+    "primary": true
+   },
+   {
+    "partOfSpeech": "noun",
+    "translation": "поза, позиция",
+    "examples": [],
+    "register": [],
+    "id": 4
+   },
+   {
+    "partOfSpeech": "verb",
+    "translation": "сажать (растения); засаживать ; насаждать (сад)",
+    "examples": [],
+    "register": [],
+    "id": 5,
+    "primary": true
+   },
+   {
+    "partOfSpeech": "verb",
+    "translation": "прочно ставить, устанавливать (in, on)",
+    "examples": [
+     {
+      "en": "to plant a standard",
+      "ru": "водрузить знамя"
+     },
+     {
+      "en": "to plant oneself",
+      "ru": "стать, занять позицию"
+     }
+    ],
+    "register": [],
+    "id": 6,
+    "primary": true
+   },
+   {
+    "partOfSpeech": "verb",
+    "translation": "пускать (рыбу) для разведения",
+    "examples": [],
+    "register": [],
+    "id": 7
+   },
+   {
+    "partOfSpeech": "verb",
+    "translation": "ввести (своего человека в организацию); подсадить (осведомителя в тюремную камеру)",
+    "examples": [],
+    "register": [],
+    "id": 8
+   },
+   {
+    "partOfSpeech": "verb",
+    "translation": "внушать (мысль)",
+    "examples": [],
+    "register": [],
+    "id": 9
+   },
+   {
+    "partOfSpeech": "verb",
+    "translation": "наносить (удар)",
+    "examples": [],
+    "register": [],
+    "id": 10
+   },
+   {
+    "partOfSpeech": "verb",
+    "translation": "подбрасывать (инкриминирующие материалы)",
+    "examples": [],
+    "register": [
+     "разговорное"
+    ],
+    "id": 11
+   },
+   {
+    "partOfSpeech": "verb",
+    "translation": "основывать (колонию и т. п.); заселять; поселять",
+    "examples": [],
+    "register": [],
+    "id": 12
+   },
+   {
+    "partOfSpeech": "verb",
+    "translation": "хоронить",
+    "examples": [],
+    "register": [],
+    "id": 13
+   },
+   {
+    "partOfSpeech": "verb",
+    "translation": "внедрять, насаждать",
+    "examples": [],
+    "register": [],
+    "id": 14
+   },
+   {
+    "partOfSpeech": "verb",
+    "translation": "всаживать, втыкать",
+    "examples": [],
+    "register": [
+     "разговорное"
+    ],
+    "id": 15
+   },
+   {
+    "partOfSpeech": "noun",
+    "translation": "завод, фабрика",
+    "examples": [
+     {
+      "en": "plant and equipment",
+      "ru": "основной капитал (в промышленности)"
+     }
+    ],
+    "register": [
+     "экономика"
+    ],
+    "id": 16
+   },
+   {
+    "partOfSpeech": "noun",
+    "translation": "оборудование, установка; комплект машин",
+    "examples": [],
+    "register": [],
+    "id": 17
+   },
+   {
+    "partOfSpeech": "noun",
+    "translation": "агрегат",
+    "examples": [],
+    "register": [],
+    "id": 18
+   }
+  ],
+  "before_match": false,
+  "quote_status": false
+ },
+ {
+  "word": "reality",
+  "path": "meanings[1].primary",
+  "before": "true",
+  "after": "false",
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Все четыре значения помечены primary; главным должно быть первое общеупотребительное значение.",
+  "source_quote": "reality ... n 1) действительность, реальность; нечто реальное ... 2) истинность",
+  "source_page": 659,
+  "batch": 2,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "spot",
+  "path": "meanings[5]",
+  "before": "{\"translation\":\"позор, пятно\",\"examples\":[{\"en\":\"without a spot on his reputation\",\"ru\":\"с незапятнанной репутацией\"}]} ",
+  "after": "удалить как точный дубль meanings[2] после редакторской проверки индексов",
+  "decision": "review_required",
+  "confidence": "high",
+  "reason": "В canonical два полностью одинаковых значения и одинаковый пример; источник даёт этот sense один раз. Удаление элемента требует структурной правки с перенумерацией.",
+  "source_quote": "3) позор, пятно; without a ~ on his reputation с незапятнанной репутацией",
+  "source_page": 765,
+  "batch": 2,
+  "live_value": {
+   "partOfSpeech": "noun",
+   "translation": "позор, пятно",
+   "examples": [
+    {
+     "en": "without a spot on his reputation",
+     "ru": "с незапятнанной репутацией"
+    }
+   ],
+   "register": [
+    "разговорное"
+   ],
+   "id": 6
+  },
+  "before_match": false,
+  "quote_status": true
+ },
+ {
+  "word": "spot",
+  "path": "phrases[1].partOfSpeech",
+  "before": "noun",
+  "after": "adverbial phrase",
+  "decision": "review_required",
+  "confidence": "medium",
+  "reason": "on the spot — предложная/наречная конструкция, а не noun phrase; текущая POS-разметка не отражает конструкцию. Требуется сверка с допустимым POS-списком проекта.",
+  "source_quote": "on the ~ а) на месте (события и т. п.)",
+  "source_page": 765,
+  "batch": 2,
+  "live_value": "noun",
+  "before_match": true,
+  "quote_status": true
+ },
+ {
+  "word": "winter",
+  "path": "meanings[2].partOfSpeech",
+  "before": "noun",
+  "after": "adjective",
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Источник прямо маркирует значения winter со значением определения как attr.; canonical ошибочно хранит их как noun.",
+  "source_quote": "winter ... 1. n 1) зима ... 3) attr. зимний 4) attr. озимый",
+  "source_page": 910,
+  "batch": 2,
+  "live_value": "noun",
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "winter",
+  "path": "meanings[3].partOfSpeech",
+  "before": "noun",
+  "after": "adjective",
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Источник прямо маркирует второе attributive значение как attr.; canonical ошибочно хранит его как noun.",
+  "source_quote": "winter ... 3) attr. зимний 4) attr. озимый",
+  "source_page": 910,
+  "batch": 2,
+  "live_value": "noun",
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "worse",
+  "path": "meanings[1].translation",
+  "before": "(сравн. ст. от badly) хуже; сильнее",
+  "after": "(сравн. ст. от badly) хуже; сильнее",
+  "decision": "keep_current",
+  "confidence": "high",
+  "reason": "Латинское badly является частью грамматической пометы, а не ошибкой перевода; источник содержит ту же формулу.",
+  "source_quote": "2. adv (сравн. ст. от badly) хуже; сильнее",
+  "source_page": 915,
+  "batch": 2,
+  "live_value": "(сравн. ст. от badly) хуже; сильнее",
+  "before_match": true,
+  "quote_status": true
+ },
+ {
+  "word": "advice",
+  "path": "meanings[1].primary",
+  "before": "true",
+  "after": "false",
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Все четыре значения помечены primary; главным должно быть первое общеупотребительное значение.",
+  "source_quote": "advice ... n 1) совет ... 2) консультация (юриста, врача)",
+  "source_page": 25,
+  "batch": 2,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "agreement",
+  "path": "meanings[0].primary",
+  "before": true,
+  "after": false,
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Источник даёт три равноправных значения; у записи должно быть ровно одно primary, поэтому снимаю флаг с первого значения и оставляю его на учебно-центральном значении ‘договор, соглашение’.",
+  "source_quote": "agreement ... 1) (взаимное) согласие ... 2) договор, соглашение 3) грам. согласование",
+  "source_page": 29,
+  "batch": 3,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "award",
+  "path": "meanings[0].primary",
+  "before": true,
+  "after": false,
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "У четырёх значений одновременно выставлен primary, что нарушает контракт; источник перечисляет их как отдельные значения без выделения всех главными.",
+  "source_quote": "award ... 1) присуждённое наказание, премия или стипендия 2) решение ... 3) присуждение ... 2. v присуждать",
+  "source_page": 59,
+  "batch": 3,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "block",
+  "path": "meanings[0].primary",
+  "before": true,
+  "after": false,
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "У noun- и verb-значений одновременно отмечены пять primary; источник не выделяет несколько главных значений.",
+  "source_quote": "block ... 1. n 1) чурбан, колода ... 2. v 1) преграждать ...",
+  "source_page": 88,
+  "batch": 3,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "broken",
+  "path": "meanings[0].register",
+  "before": [
+   "жаргон"
+  ],
+  "after": [],
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Помета ‘жаргон’ не подтверждается: источник даёт обычное adjective-значение ‘сломанный, разбитый’ без стилистической пометы.",
+  "source_quote": "broken ... 2. a 1) сломанный, разбитый; ~ stone щебень",
+  "source_page": 105,
+  "batch": 3,
+  "live_value": [
+   "жаргон"
+  ],
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "broken",
+  "path": "meanings[8].register",
+  "before": [
+   "жаргон"
+  ],
+  "after": [],
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Помета ‘жаргон’ не подтверждается источником для значения ‘сломленный, сокрушённый’; в статье стоит обычное a без разг./сл. пометы.",
+  "source_quote": "9) сломленный, сокрушённый; ~ spirits уныние",
+  "source_page": 105,
+  "batch": 3,
+  "live_value": [
+   "жаргон"
+  ],
+  "before_match": true,
+  "quote_status": true
+ },
+ {
+  "word": "challenge",
+  "path": "meanings[1].register",
+  "before": [
+   "жаргон"
+  ],
+  "after": [],
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Источник помет не ставит: ‘сложная задача, проблема’ — общеупотребительное значение, поэтому жаргонную помету нужно снять.",
+  "source_quote": "challenge ... 2) сложная задача, проблема",
+  "source_page": 133,
+  "batch": 3,
+  "live_value": [
+   "жаргон"
+  ],
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "comment",
+  "path": "meanings[0].primary",
+  "before": true,
+  "after": false,
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Все четыре значения отмечены primary; это нарушает требование ровно одного главного учебного значения.",
+  "source_quote": "comment ... 1. n 1) замечание, отзыв 2) собир. толки, суждения 3) примечание, комментарий 2. v ...",
+  "source_page": 162,
+  "batch": 3,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "equipment",
+  "path": "meanings[0].primary",
+  "before": true,
+  "after": false,
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "У четырёх специализированных значений одновременно выставлен primary; источник лишь перечисляет значения.",
+  "source_quote": "equipment ... 1) оборудование; оснащение; арматура 2) ... воен. ... 3) ж.д. подвижной состав 4) ...",
+  "source_page": 279,
+  "batch": 3,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "holy",
+  "path": "meanings[0].primary",
+  "before": true,
+  "after": false,
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Источник перечисляет два noun- и два adjective-значения; четыре primary одновременно нарушают структуру записи.",
+  "source_quote": "holy ... 1. n 1) святыня 2) святилище ... 2. a 1) священный, святой ... 2) праведный, безгрешный",
+  "source_page": 388,
+  "batch": 3,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "killing",
+  "path": "meanings[0].primary",
+  "before": true,
+  "after": false,
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "В canonical одновременно primary у noun ‘убийство’ и двух adjective-значений; источник не поддерживает несколько главных флагов.",
+  "source_quote": "killing ... 2. n 1) убийство ... 3. a 1) разг. уморительный 2) разг. восхитительный ...",
+  "source_page": 446,
+  "batch": 3,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "excuse",
+  "path": "meanings[0].primary",
+  "before": true,
+  "after": false,
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "У четырёх значений одновременно primary; источник различает четыре noun- и три verb-конструкции, но не делает все главными.",
+  "source_quote": "excuse 1. n ... 1) оправдание ... 2) извинение ... 3) отговорка ... 4) освобождение ... 2. v ...",
+  "source_page": 286,
+  "batch": 3,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "nation",
+  "path": "meanings[0].primary",
+  "before": true,
+  "after": false,
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "У пяти значений одновременно primary; это нарушение обязательного ограничения ровно одного главного значения.",
+  "source_quote": "nation ... 1) народ, нация; народность 2) государство, страна ... 5) истор. землячество",
+  "source_page": 528,
+  "batch": 3,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "otherwise",
+  "path": "meanings[0].primary",
+  "before": true,
+  "after": false,
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "У трёх adverb- и одного adjective-значения одновременно primary; источник не выделяет их все как главные.",
+  "source_quote": "otherwise ... 1. adv 1) иначе ... 2) в других отношениях 3) или же, в противном случае 2. a иной, другой",
+  "source_page": 562,
+  "batch": 3,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "primary",
+  "path": "meanings[0].primary",
+  "before": true,
+  "after": false,
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "У шести значений одновременно primary; нужно оставить один главный учебный смысл, а не помечать весь список.",
+  "source_quote": "primary ... 1. n 1) что-либо, имеющее первостепенное значение 2) амер. первичные ... 2. a 1) основной ...",
+  "source_page": 626,
+  "batch": 3,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "purpose",
+  "path": "meanings[0].primary",
+  "before": true,
+  "after": false,
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "У трёх noun- и одного verb-значения одновременно primary; источник подтверждает разные значения, но не множественное primary.",
+  "source_quote": "purpose ... 1. n 1) целеустремлённость, воля ... 2) результат; успех 3) намерение, цель ... 2. v иметь целью",
+  "source_page": 641,
+  "batch": 3,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "responsible",
+  "path": "meanings[0].primary",
+  "before": true,
+  "after": false,
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Все четыре adjective-значения отмечены primary; это структурное нарушение флага primary.",
+  "source_quote": "responsible ... 1) ответственный ... 2) надёжный ... 3) ответственный; важный 4) амер. платёжеспособный",
+  "source_page": 678,
+  "batch": 3,
+  "live_value": true,
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "sick",
+  "path": "meanings[0].translation",
+  "before": "predic. чувствующий тошноту",
+  "after": "предикативно: чувствующий тошноту",
+  "decision": "accept_candidate",
+  "confidence": "medium",
+  "reason": "Смысл и помета подтверждены источником, но английская редакторская аббревиатура predic. осталась внутри русского перевода; её следует передать русской пометой.",
+  "source_quote": "sick I ... 1) predic. чувствующий тошноту",
+  "source_page": 736,
+  "batch": 3,
+  "live_value": "predic. чувствующий тошноту",
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "sick",
+  "path": "meanings[4].translation",
+  "before": "тоскующий (for — почему-либо)",
+  "after": "тоскующий (по чему-либо)",
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "В русском поле сохранён английский предлог for; источник явно даёт русскую модель управления ‘по чему-либо’.",
+  "source_quote": "5) тоскующий (for — почему-либо); to be sick at heart тосковать",
+  "source_page": 736,
+  "batch": 3,
+  "live_value": "тоскующий (for — почему-либо)",
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "cell",
+  "path": "meanings[2].translation",
+  "before": "ячейка; ячея; ячейка",
+  "after": "ячейка; ячея",
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Внутри одного перевода дословно продублирована «ячейка»; источник даёт «ячейка; ячея». ",
+  "source_quote": "3) ячейка; ячея; полит. ячейка",
+  "source_page": 131,
+  "batch": 4,
+  "live_value": "ячейка; ячея; ячейка",
+  "before_match": true,
+  "quote_status": true
+ },
+ {
+  "word": "economy",
+  "path": "meanings[1].register",
+  "before": [
+   "экономика"
+  ],
+  "after": [],
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Помета «экономика» ошибочно оформлена как регистр; источник не даёт регистровой пометы.",
+  "source_quote": "economy ... 2) экономия, бережливость",
+  "source_page": 264,
+  "batch": 4,
+  "live_value": [
+   "экономика"
+  ],
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "foot",
+  "path": "meanings[6].translation",
+  "before": "идти пешком (в обороте foot it)",
+  "after": "идти пешком (обычно foot it)",
+  "decision": "accept_candidate",
+  "confidence": "medium",
+  "reason": "Английская форма foot it ошибочно смешана с русским переводом; источник помечает конструкцию отдельно.",
+  "source_quote": "2. v 1) (обыкн. ~ it) идти пешком",
+  "source_page": 322,
+  "batch": 4,
+  "live_value": "идти пешком (в обороте foot it)",
+  "before_match": true,
+  "quote_status": true
+ },
+ {
+  "word": "mass",
+  "path": "meanings[4].translation",
+  "before": "масса",
+  "after": "масса",
+  "decision": "review_required",
+  "confidence": "high",
+  "reason": "В источнике отдельная статья Mass, mass I означает «месса, обедня», а текущая запись содержит только mass II; translation «масса» дублирует meaning 1. Нужна структурная редакторская развязка омонимов.",
+  "source_quote": "Mass, mass I [mæs] n месса, обедня",
+  "source_page": 495,
+  "batch": 4,
+  "live_value": "масса",
+  "before_match": true,
+  "quote_status": true
+ },
+ {
+  "word": "nine",
+  "path": "phrases[0]",
+  "before": {
+   "id": 1,
+   "phrase": "the N.",
+   "partOfSpeech": "noun",
+   "translation": "девять",
+   "examples": [],
+   "register": [
+    "мифология",
+    "музыка"
+   ]
+  },
+  "after": null,
+  "decision": "review_required",
+  "confidence": "high",
+  "reason": "Фраза неверно раскрыта: источник даёт the N. = «девять муз», с пометой миф.; текущие перевод, регистр, капитализация и POS не соответствуют статье.",
+  "source_quote": "the N. миф. девять муз",
+  "source_page": 537,
+  "batch": 4,
+  "live_value": {
+   "id": 1,
+   "phrase": "the N.",
+   "partOfSpeech": "noun",
+   "translation": "девять",
+   "examples": [],
+   "register": [
+    "мифология",
+    "музыка"
+   ]
+  },
+  "before_match": true,
+  "quote_status": true
+ },
+ {
+  "word": "pop",
+  "path": "meanings[9].examples[0]",
+  "before": {
+   "en": "pop up",
+   "ru": "неожиданно возникнуть"
+  },
+  "after": null,
+  "decision": "review_required",
+  "confidence": "high",
+  "reason": "Пример pop up ошибочно помещён под значение «принимать наркотики»; в источнике это отдельная конструкция.",
+  "source_quote": "7) сл. принимать (наркотик и т. п.) ¬ ... ~ up неожиданно возникнуть",
+  "source_page": 614,
+  "batch": 4,
+  "live_value": {
+   "en": "pop up",
+   "ru": "неожиданно возникнуть"
+  },
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "pop",
+  "path": "meanings[9].examples[1]",
+  "before": {
+   "en": "pop in",
+   "ru": "всунуть; внезапно появиться"
+  },
+  "after": null,
+  "decision": "review_required",
+  "confidence": "high",
+  "reason": "Пример pop in ошибочно прикреплён к значению «принимать наркотики»; нужна структурная очистка/перенос.",
+  "source_quote": "~ in а) всунуть; б) внезапно появиться",
+  "source_page": 614,
+  "batch": 4,
+  "live_value": {
+   "en": "pop in",
+   "ru": "всунуть; внезапно появиться"
+  },
+  "before_match": true,
+  "quote_status": true
+ },
+ {
+  "word": "pop",
+  "path": "phrases[1].translation",
+  "before": "умереть (or pop off the hooks); внезапно уйти",
+  "after": "умереть (тж. pop off the hooks); внезапно уйти",
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "В русское поле ошибочно попало английское or; источник использует русское «тж.».",
+  "source_quote": "~ off разг. а) умереть (тж. ~ off the hooks); б) внезапно уйти",
+  "source_page": 614,
+  "batch": 4,
+  "live_value": "умереть (or pop off the hooks); внезапно уйти",
+  "before_match": true,
+  "quote_status": true
+ },
+ {
+  "word": "pop",
+  "path": "meanings[11]",
+  "before": {
+   "partOfSpeech": "noun",
+   "translation": "папа",
+   "examples": [],
+   "register": [],
+   "id": 12
+  },
+  "after": null,
+  "decision": "review_required",
+  "confidence": "high",
+  "reason": "Источник содержит отдельные омонимы pop I, pop II «популярный концерт» и pop III «папа»; canonical не содержит pop II. Нужна структурная редакторская правка.",
+  "source_quote": "pop II [pɒp] n разг. популярный концерт; pop III ... 1) папа",
+  "source_page": 614,
+  "batch": 4,
+  "live_value": {
+   "partOfSpeech": "noun",
+   "translation": "папа",
+   "examples": [],
+   "register": [],
+   "id": 12
+  },
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "therefore",
+  "path": "meanings[0].register",
+  "before": [
+   "поэтическое"
+  ],
+  "after": [],
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Источник не даёт поэтической пометы; она ошибочно приписана широкому значению.",
+  "source_quote": "therefore ... adv поэтому, следовательно",
+  "source_page": 819,
+  "batch": 4,
+  "live_value": [
+   "поэтическое"
+  ],
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "trial",
+  "path": "meanings[6].partOfSpeech",
+  "before": "noun",
+  "after": "adjective",
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Седьмой блок canonical помечен noun, но источник явно маркирует его attr.",
+  "source_quote": "6) attr. пробный, испытательный; ~ period испытательный срок; ~ trip пробное плавание; перен. эксперимент",
+  "source_page": 844,
+  "batch": 5,
+  "live_value": "noun",
+  "before_match": true,
+  "quote_status": true
+ },
+ {
+  "word": "trial",
+  "path": "meanings[3].examples[0].en",
+  "before": "to put on trial",
+  "after": "that child is a real trial to me",
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Пример to put on trial относится к судебному значению 1; источник даёт для значения тяжёлого испытания другой пример.",
+  "source_quote": "3) переживание, тяжёлое испытание; искушение; злоключение; that child is a real ~ to me этот ребёнок — сущее наказание для меня",
+  "source_page": 844,
+  "batch": 5,
+  "live_value": "to put on trial",
+  "before_match": true,
+  "quote_status": false
+ },
+ {
+  "word": "weather",
+  "path": "meanings[2].partOfSpeech",
+  "before": "adjective",
+  "after": "adjective",
+  "decision": "keep_current",
+  "confidence": "high",
+  "reason": "Attr.-значение подтверждено источником; проверено, исправление не требуется.",
+  "source_quote": "3) attr. относящийся к погоде",
+  "source_page": 898,
+  "batch": 5,
+  "live_value": "adjective",
+  "before_match": true,
+  "quote_status": true
+ },
+ {
+  "word": "weather",
+  "path": "phrases[3].translation",
+  "before": "нездоровый, больной",
+  "after": "нездоровый, больной; в беде; в затруднительном положении; амер. выпивший",
+  "decision": "review_required",
+  "confidence": "high",
+  "reason": "Источник содержит ещё три значения under the weather; расширение существующей фразы — структурная редакторская правка.",
+  "source_quote": "under the ~ а) нездоровый, больной; б) в беде; в затруднительном положении; в) амер. выпивший",
+  "source_page": 898,
+  "batch": 5,
+  "live_value": "нездоровый, больной",
+  "before_match": true,
+  "quote_status": true
+ },
+ {
+  "word": "app",
+  "path": "meanings[0].translation",
+  "before": "приложение, программа",
+  "after": null,
+  "decision": "structural",
+  "confidence": "high",
+  "reason": "В raw-тексте нет отдельной статьи app; не выдумываю цитату и не предлагаю точечную замену.",
+  "source_quote": "",
+  "source_page": null,
+  "batch": 5,
+  "live_value": "приложение, программа",
+  "before_match": true,
+  "quote_status": null
+ },
+ {
+  "word": "application",
+  "path": "meanings[4].translation",
+  "before": "прилежание, рвение, старание",
+  "after": "прилежание, рвение, старание",
+  "decision": "keep_current",
+  "confidence": "high",
+  "reason": "Перевод и пример полностью подтверждены источником; POS-конфликт механического флага ложный.",
+  "source_quote": "5) прилежание, рвение, старание (тж. ~ to work)",
+  "source_page": 45,
+  "batch": 5,
+  "live_value": "прилежание, рвение, старание",
+  "before_match": true,
+  "quote_status": true
+ },
+ {
+  "word": "complex",
+  "path": "meanings[0].register",
+  "before": [
+   "коммерческое"
+  ],
+  "after": [],
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Источник не ставит коммерческую помету у noun sense 1.",
+  "source_quote": "1. n 1) комплекс, совокупность 2) комплекс; пунктик, заскок",
+  "source_page": 166,
+  "batch": 5,
+  "live_value": [
+   "коммерческое"
+  ],
+  "before_match": true,
+  "quote_status": true
+ },
+ {
+  "word": "complex",
+  "path": "meanings[1].register",
+  "before": [
+   "коммерческое"
+  ],
+  "after": [],
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Источник не ставит коммерческую помету у noun sense 2.",
+  "source_quote": "1. n 1) комплекс, совокупность 2) комплекс; пунктик, заскок",
+  "source_page": 166,
+  "batch": 5,
+  "live_value": [
+   "коммерческое"
+  ],
+  "before_match": true,
+  "quote_status": true
+ },
+ {
+  "word": "complex",
+  "path": "meanings[2].register",
+  "before": [
+   "жаргон"
+  ],
+  "after": [],
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Adjective sense 1 в источнике общеупотребительный, без пометы жаргона.",
+  "source_quote": "2. a 1) сложный, комплексный, составной",
+  "source_page": 166,
+  "batch": 5,
+  "live_value": [
+   "жаргон"
+  ],
+  "before_match": true,
+  "quote_status": true
+ },
+ {
+  "word": "complex",
+  "path": "meanings[3].register",
+  "before": [
+   "жаргон"
+  ],
+  "after": [],
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Adjective sense 2 в источнике без пометы жаргона.",
+  "source_quote": "2) сложный, трудный; запутанный",
+  "source_page": 166,
+  "batch": 5,
+  "live_value": [
+   "жаргон"
+  ],
+  "before_match": true,
+  "quote_status": true
+ },
+ {
+  "word": "complex",
+  "path": "meanings[4].register",
+  "before": [
+   "математика",
+   "коммерческое"
+  ],
+  "after": [
+   "математика"
+  ],
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Для complex number источник даёт только математическую область; коммерческая помета лишняя.",
+  "source_quote": "3) мат. комплексный; ~ number комплексное число",
+  "source_page": 166,
+  "batch": 5,
+  "live_value": [
+   "математика",
+   "коммерческое"
+  ],
+  "before_match": true,
+  "quote_status": true
+ },
+ {
+  "word": "complex",
+  "path": "meanings[5].translation",
+  "before": "сложноподчинённое предложение",
+  "after": "сложноподчинённое предложение",
+  "decision": "keep_current",
+  "confidence": "high",
+  "reason": "Точный перевод подтверждён источником; отсутствие примера не дефект.",
+  "source_quote": "4) грам.: ~ sentence сложноподчинённое предложение",
+  "source_page": 166,
+  "batch": 5,
+  "live_value": "сложноподчинённое предложение",
+  "before_match": true,
+  "quote_status": true
+ },
+ {
+  "word": "condition",
+  "path": "meanings[2].register",
+  "before": [
+   "британское"
+  ],
+  "after": [],
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Источник помечает plural sense как pl, без британской пометы.",
+  "source_quote": "3) pl обстоятельства; обстановка; under such ~s при таких обстоятельствах",
+  "source_page": 169,
+  "batch": 5,
+  "live_value": [
+   "британское"
+  ],
+  "before_match": true,
+  "quote_status": true
+ },
+ {
+  "word": "division",
+  "path": "meanings[2].translation",
+  "before": "деление",
+  "after": "деление",
+  "decision": "keep_current",
+  "confidence": "high",
+  "reason": "Повтор перевода не доказывает дубль: источник отдельно маркирует математическое значение.",
+  "source_quote": "3) мат. деление",
+  "source_page": 242,
+  "batch": 5,
+  "live_value": "деление",
+  "before_match": true,
+  "quote_status": true
+ },
+ {
+  "word": "flight",
+  "path": "meanings[14].translation",
+  "before": "совершать перелёт; слетаться (о стае птиц)",
+  "after": "совершать перелёт; слетаться (о стае птиц)",
+  "decision": "keep_current",
+  "confidence": "high",
+  "reason": "Глагольная статья flight I полностью подтверждена.",
+  "source_quote": "2. v совершать перелёт; слетаться (о стае птиц)",
+  "source_page": 316,
+  "batch": 5,
+  "live_value": "совершать перелёт; слетаться (о стае птиц)",
+  "before_match": true,
+  "quote_status": true
+ },
+ {
+  "word": "library",
+  "path": "meanings[1].examples[1].ru",
+  "before": "библиотечный фонд аппарат для чтения микрофильмов",
+  "after": "библиотечный фонд",
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "В одном ru-поле склеены два разных подпункта; source разделяет library reader б) и library stock.",
+  "source_quote": "~ reader а) читатель библиотеки; б) аппарат для чтения микрофильмов; ~ stock библиотечный фонд",
+  "source_page": 467,
+  "batch": 5,
+  "live_value": "библиотечный фонд аппарат для чтения микрофильмов",
+  "before_match": true,
+  "quote_status": true
+ },
+ {
+  "word": "located",
+  "path": "meanings",
+  "before": "[article]",
+  "after": "[no standalone article]",
+  "decision": "structural",
+  "confidence": "high",
+  "reason": "В источнике нет отдельной статьи located; производная форма, не выдумываю цитату.",
+  "source_quote": "",
+  "source_page": null,
+  "batch": 5,
+  "live_value": [
+   {
+    "id": 1,
+    "partOfSpeech": "adjective",
+    "translation": "расположенный, находящийся",
+    "examples": [
+     {
+      "en": "centrally located",
+      "ru": "расположенный в центре"
+     },
+     {
+      "en": "located in London",
+      "ru": "находящийся в Лондоне"
+     }
+    ],
+    "register": [],
+    "primary": true
+   }
+  ],
+  "before_match": false,
+  "quote_status": null
+ },
+ {
+  "word": "queen",
+  "path": "meanings[1].register",
+  "before": [
+   "математика"
+  ],
+  "after": [],
+  "decision": "accept_candidate",
+  "confidence": "high",
+  "reason": "Матка у пчёл не имеет в источнике математической пометы.",
+  "source_quote": "2) матка (у пчёл)",
+  "source_page": 646,
+  "batch": 5,
+  "live_value": [
+   "математика"
+  ],
+  "before_match": true,
+  "quote_status": true
+ },
+ {
+  "word": "queen",
+  "path": "meanings[4].translation",
+  "before": "гомосексуалист (особ. пассивный)",
+  "after": "гомосексуалист (особ. пассивный)",
+  "decision": "review_required",
+  "confidence": "high",
+  "reason": "Источник подтверждает разговорную помету, но формулировка потенциально устаревающая/стигматизирующая; нейтральная современная редакция требует редакторского решения.",
+  "source_quote": "5) разг. гомосексуалист (особ. пассивный)",
+  "source_page": 646,
+  "batch": 5,
+  "live_value": "гомосексуалист (особ. пассивный)",
+  "before_match": true,
+  "quote_status": true
+ }
+]

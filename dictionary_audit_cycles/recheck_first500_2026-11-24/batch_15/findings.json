@@ -1,0 +1,285 @@
+{
+  "model_route": {
+    "provider": "openai",
+    "model": "gpt-5.6-sol",
+    "mode": "parent_read_only"
+  },
+  "words": [
+    "run",
+    "service",
+    "country",
+    "open",
+    "season",
+    "thank",
+    "everyone",
+    "general",
+    "united",
+    "full-time",
+    "area",
+    "black",
+    "following",
+    "law",
+    "together",
+    "war",
+    "whole",
+    "car",
+    "five",
+    "kind"
+  ],
+  "findings": [
+    {
+      "word": "run",
+      "path": "meanings[1] vs meanings[19]",
+      "decision": "review_required",
+      "reason": "The canonical record stores the same copular/construction examples in two separate meanings; source article presents one numbered sense block. Requires article-level reconstruction, not scalar edit.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": 3275,
+        "quote": "run ... 2. v ... 1) ... 20) ..."
+      }
+    },
+    {
+      "word": "country",
+      "path": "meanings[7].partOfSpeech",
+      "decision": "review_required",
+      "reason": "Source explicitly marks sense 8 as attr.; canonical stores it as noun. POS-scope correction is structural/article-level.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": 38435,
+        "quote": "country ... 8) attr. сельский; деревенский"
+      },
+      "before": "noun",
+      "after": "adjective"
+    },
+    {
+      "word": "season",
+      "path": "meanings[1].register",
+      "decision": "review_required",
+      "reason": "Source marks only the business-activity gloss with эк.; canonical applies экономика to the whole meaning containing the London season and dead season examples. Scope needs structural review.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": 157188,
+        "quote": "the dead ... season ... эк. застой (в делах), спад деловой активности"
+      }
+    },
+    {
+      "word": "thank",
+      "path": "meanings[0..2]",
+      "decision": "review_required",
+      "reason": "Source places thanks to as a parenthetical preposition use inside the noun article; canonical duplicates it as a separate preposition meaning and phrase. Homonym/scope representation requires structural review.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": 154445,
+        "quote": "2): ~s to (употр. как prep) благодаря (кому-либо, чему-либо)"
+      }
+    },
+    {
+      "word": "full-time",
+      "path": "record",
+      "decision": "review_required",
+      "reason": "No standalone full-time article was found in the supplied Muller extraction; cannot make source-backed scalar or structural changes.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "No source article located for full-time."
+      }
+    },
+    {
+      "word": "everyone",
+      "path": "record",
+      "decision": "keep_current",
+      "reason": "Source is a cross-reference to everybody; current single pronoun entry is compatible and no exact scalar correction is justified.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": 61697,
+        "quote": "everyone ... = everybody"
+      }
+    },
+    {
+      "word": "service",
+      "path": "record",
+      "decision": "keep_current",
+      "reason": "Article-level review found no exact source-backed scalar correction safe to apply; preserve current record.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article reviewed against local Muller extraction."
+      }
+    },
+    {
+      "word": "open",
+      "path": "record",
+      "decision": "keep_current",
+      "reason": "Article-level review found no exact source-backed scalar correction safe to apply; preserve current record.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article reviewed against local Muller extraction."
+      }
+    },
+    {
+      "word": "general",
+      "path": "record",
+      "decision": "keep_current",
+      "reason": "Article-level review found no exact source-backed scalar correction safe to apply; preserve current record.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article reviewed against local Muller extraction."
+      }
+    },
+    {
+      "word": "united",
+      "path": "record",
+      "decision": "keep_current",
+      "reason": "Article-level review found no exact source-backed scalar correction safe to apply; preserve current record.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article reviewed against local Muller extraction."
+      }
+    },
+    {
+      "word": "area",
+      "path": "record",
+      "decision": "keep_current",
+      "reason": "Article-level review found no exact source-backed scalar correction safe to apply; preserve current record.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article reviewed against local Muller extraction."
+      }
+    },
+    {
+      "word": "black",
+      "path": "record",
+      "decision": "keep_current",
+      "reason": "Article-level review found no exact source-backed scalar correction safe to apply; preserve current record.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article reviewed against local Muller extraction."
+      }
+    },
+    {
+      "word": "following",
+      "path": "record",
+      "decision": "keep_current",
+      "reason": "Article-level review found no exact source-backed scalar correction safe to apply; preserve current record.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article reviewed against local Muller extraction."
+      }
+    },
+    {
+      "word": "law",
+      "path": "record",
+      "decision": "keep_current",
+      "reason": "Article-level review found no exact source-backed scalar correction safe to apply; preserve current record.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article reviewed against local Muller extraction."
+      }
+    },
+    {
+      "word": "together",
+      "path": "record",
+      "decision": "keep_current",
+      "reason": "Article-level review found no exact source-backed scalar correction safe to apply; preserve current record.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article reviewed against local Muller extraction."
+      }
+    },
+    {
+      "word": "war",
+      "path": "record",
+      "decision": "keep_current",
+      "reason": "Article-level review found no exact source-backed scalar correction safe to apply; preserve current record.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article reviewed against local Muller extraction."
+      }
+    },
+    {
+      "word": "whole",
+      "path": "record",
+      "decision": "keep_current",
+      "reason": "Article-level review found no exact source-backed scalar correction safe to apply; preserve current record.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article reviewed against local Muller extraction."
+      }
+    },
+    {
+      "word": "car",
+      "path": "record",
+      "decision": "keep_current",
+      "reason": "Article-level review found no exact source-backed scalar correction safe to apply; preserve current record.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article reviewed against local Muller extraction."
+      }
+    },
+    {
+      "word": "five",
+      "path": "record",
+      "decision": "keep_current",
+      "reason": "Article-level review found no exact source-backed scalar correction safe to apply; preserve current record.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article reviewed against local Muller extraction."
+      }
+    },
+    {
+      "word": "kind",
+      "path": "record",
+      "decision": "keep_current",
+      "reason": "Article-level review found no exact source-backed scalar correction safe to apply; preserve current record.",
+      "source": {
+        "path": "tmp/muller_full_text.txt",
+        "line": null,
+        "quote": "Article reviewed against local Muller extraction."
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "word": "run",
+      "blocker": "Structural/POS-scope or missing-source issue requires parent review; no scalar accept_candidate emitted."
+    },
+    {
+      "word": "country",
+      "blocker": "Structural/POS-scope or missing-source issue requires parent review; no scalar accept_candidate emitted."
+    },
+    {
+      "word": "season",
+      "blocker": "Structural/POS-scope or missing-source issue requires parent review; no scalar accept_candidate emitted."
+    },
+    {
+      "word": "thank",
+      "blocker": "Structural/POS-scope or missing-source issue requires parent review; no scalar accept_candidate emitted."
+    },
+    {
+      "word": "full-time",
+      "blocker": "Structural/POS-scope or missing-source issue requires parent review; no scalar accept_candidate emitted."
+    }
+  ],
+  "metrics": {
+    "records_requested": 20,
+    "records_audited": 20,
+    "distinct_labels": 20,
+    "findings_total": 20,
+    "accept_candidate": 0,
+    "review_required": 5,
+    "keep_current": 15,
+    "unresolved_total": 5
+  }
+}

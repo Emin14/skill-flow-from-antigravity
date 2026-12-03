@@ -1,0 +1,289 @@
+[
+  {
+    "word": "full-time",
+    "path": "record",
+    "decision": "review_required",
+    "reason": "No standalone full-time article was found in the supplied Muller extraction; cannot make source-backed scalar or structural changes.",
+    "source": {
+      "path": "tmp/muller_full_text.txt",
+      "line": null,
+      "quote": "No source article located for full-time."
+    }
+  },
+  {
+    "word": "air",
+    "frequency_rank": 302,
+    "decision": "review_required",
+    "path": "meanings",
+    "before": "10 canonical meanings plus 4 phrases",
+    "after": null,
+    "source": {
+      "line": 1178,
+      "quote": "air [e\b] 1. n 1) воздух; атмосфера; ... 2) внешний вид; выражение лица; ... 3) pl аффектация, важничанье; ... 4) песня; ария; мелодия 5) дуновение, ветерок ..."
+    },
+    "reason": "The source article groups and orders the noun senses differently from the canonical record, while the canonical record adds detailed constructions such as open air/on the air and splits source senses. This is an article-structure and phrase-ownership review, not an exact scalar correction."
+  },
+  {
+    "word": "line-up",
+    "frequency_rank": 305,
+    "decision": "review_required",
+    "path": "article_boundary",
+    "before": "canonical line-up record with 3 noun meanings",
+    "after": null,
+    "source": {
+      "line": null,
+      "quote": "No exact standalone 'line-up' heading was located in tmp/muller_full_text.txt; nearby source searches require verification of spelling/compound boundary."
+    },
+    "reason": "The source lookup did not yield an exact standalone article for the hyphenated headword. Do not infer that the canonical three-sense record is source-confirmed from a nearby line up/line-up variant."
+  },
+  {
+    "word": "within",
+    "frequency_rank": 304,
+    "decision": "review_required",
+    "path": "meanings[4]",
+    "before": {
+      "partOfSpeech": "adverb",
+      "translation": "внутри",
+      "register": [
+        "книжное",
+        "устаревшее"
+      ]
+    },
+    "after": null,
+    "source": {
+      "line": null,
+      "quote": "The source extraction contains multiple within occurrences and neighboring articles; the exact standalone within article must be isolated before accepting the broad register scope."
+    },
+    "reason": "The canonical adverb sense carries two broad registers, but the extracted source hits are boundary-sensitive. This is a source-boundary/register-scope review, not a safe deletion."
+  },
+  {
+    "word": "post",
+    "frequency_rank": 312,
+    "decision": "review_required",
+    "path": "record: post I vs post II",
+    "source": {
+      "path": "tmp/muller_full_text.txt",
+      "line": 139856,
+      "quote": "post I ... 1. n ... 4) геол. мелкозернистый песчаник ... 2. v ..."
+    },
+    "reason": "The source has two homonymous articles, post I and post II, while the canonical record combines both inventories into one record and adds article-level material. Homonym ownership and structural splitting require review; no scalar edit emitted."
+  },
+  {
+    "word": "design",
+    "frequency_rank": 313,
+    "decision": "review_required",
+    "path": "meanings[0..5]",
+    "source": {
+      "path": "tmp/muller_full_text.txt",
+      "line": 47340,
+      "quote": "design ... 1. n 1) проект; план; чертёж; конструкция, расчёт ... 3) замысел, план 4) намерение, цель ... 6) (тж. pl) (злой) умысел ..."
+    },
+    "reason": "The canonical article splits and reorders source noun senses, including a separate design/оформление meaning not represented as a numbered source block. This is an article-structure and boundary question, not a safe scalar correction."
+  },
+  {
+    "word": "film",
+    "frequency_rank": 314,
+    "decision": "review_required",
+    "path": "meanings[0..4]",
+    "source": {
+      "path": "tmp/muller_full_text.txt",
+      "line": 69670,
+      "quote": "film ... 1. n 1) плёнка; лёгкий слой ... 2) фотоплёнка, киноплёнка ... 3) фильм ... 6) attr. кино"
+    },
+    "reason": "The canonical record reorders and expands the source noun inventory, and stores the source attributive sense as a separate noun-like meaning. POS/meaning-boundary reconciliation is structural; no scalar correction emitted."
+  },
+  {
+    "word": "social",
+    "frequency_rank": 317,
+    "decision": "review_required",
+    "path": "meanings[0..2]",
+    "source": {
+      "path": "tmp/muller_full_text.txt",
+      "line": 170907,
+      "quote": "social ... standalone article boundary is mixed with nearby OCR occurrences; canonical meanings include source-sensitive collocations and register scope"
+    },
+    "reason": "The canonical record contains collocation translations and registerless broad meanings whose source scope cannot be safely reconstructed from the mixed OCR hits. Article-level scope review is required."
+  },
+  {
+    "word": "talk",
+    "frequency_rank": 318,
+    "decision": "review_required",
+    "path": "meanings[2].register; meanings[11].register",
+    "source": {
+      "path": "tmp/muller_full_text.txt",
+      "line": 183972,
+      "quote": "talk ... 1. n ... 3) слухи, толки ... 4) pl переговоры 5) пустой разговор ... 2. v ..."
+    },
+    "reason": "The source article does not visibly support the canonical broad register assignments жаргон and the combined commercial/parliamentary/radio labels at the current meaning scopes. Register scope needs construction-level review; do not blanket-edit."
+  },
+  {
+    "word": "catch",
+    "frequency_rank": 397,
+    "decision": "review_required",
+    "path": "meanings",
+    "before": "15 canonical meaning blocks",
+    "after": null,
+    "source": {
+      "line": 25587,
+      "quote": "catch ... 1. n 1) поимка; захват 2) улов; добыча 3) выгода; выгодное приобретение ... 2. v ... 1) ловить ... 13) покрываться льдом (тж. catch over)"
+    },
+    "reason": "The isolated source article has a different numbered inventory and construction grouping from the canonical record, including the noun sense 'выгода; выгодное приобретение' and a source phrase block. This is a structural meaning-boundary/reconstruction case, not a safe scalar correction."
+  },
+  {
+    "word": "soon",
+    "frequency_rank": 402,
+    "decision": "review_required",
+    "path": "meanings",
+    "before": "2 canonical meaning blocks",
+    "after": null,
+    "source": {
+      "line": 171647,
+      "quote": "soon [su:n] adv 1) скоро, вскоре; быстро ... 2) рано ... 3) охотно; I would just as soon not go there я охотно не пошёл бы туда совсем"
+    },
+    "reason": "The source article contains a distinct third adverbial sense 'охотно' with an example that is absent from the canonical record. Adding it is a source-confirmed structural meaning addition and requires review rather than an unscoped scalar edit."
+  },
+  {
+    "word": "red",
+    "frequency_rank": 400,
+    "decision": "review_required",
+    "path": "meanings[11].register",
+    "before": [
+      "американский английский",
+      "британское"
+    ],
+    "after": null,
+    "source": {
+      "line": 150184,
+      "quote": "red ... при мн. ч.: индейцы"
+    },
+    "reason": "The regional/register inventory on the plural historical sense is source-sensitive and may reflect the project's known pl→британское extraction artifact. Do not delete or normalize the labels as a per-word scalar correction; retain for project-level review."
+  },
+  {
+    "word": "turn",
+    "frequency_rank": 404,
+    "decision": "review_required",
+    "path": "meanings[38].register",
+    "before": [
+      "коммерческое",
+      "радио",
+      "разговорное",
+      "техническое"
+    ],
+    "after": null,
+    "source": {
+      "line": 54203,
+      "quote": "turn ... 39) вспахивать, пахать"
+    },
+    "reason": "The broad register list is attached to a single agricultural verb sense and is not safely attributable to the whole meaning from the extracted article. This is register-scope reconstruction, not a safe scalar deletion."
+  },
+  {
+    "word": "current",
+    "frequency_rank": 447,
+    "decision": "review_required",
+    "path": "meanings[3].translation/register",
+    "before": {
+      "translation": "гидр. течение, поток",
+      "register": []
+    },
+    "after": null,
+    "source": {
+      "line": 41982,
+      "quote": "current ... 4) гидр. течение, поток"
+    },
+    "reason": "The source abbreviation гидр. scopes the sense as hydrology; mapping it into the project's register vocabulary is a register-scope correction, not a safe scalar text edit. Defer rather than invent a normalized label."
+  },
+  {
+    "word": "meet",
+    "frequency_rank": 450,
+    "decision": "review_required",
+    "path": "meanings/phrases",
+    "before": "12 canonical meaning blocks plus 3 phrases",
+    "after": null,
+    "source": {
+      "line": 113800,
+      "quote": "meet [mi:t] 1. v (met) ... ¬ meet together ...; 2. n ..."
+    },
+    "reason": "The canonical record places meet together both as a verb meaning example and as a phrase, while the complete source article has numbered verb and noun blocks plus a source phrase block. Phrase ownership and meaning boundaries require structural review."
+  },
+  {
+    "word": "type",
+    "frequency_rank": 452,
+    "decision": "review_required",
+    "path": "meanings[4].register",
+    "before": [
+      "полиграфия",
+      "литературоведение"
+    ],
+    "after": null,
+    "source": {
+      "line": 194895,
+      "quote": "type ... 5) полигр. литера; шрифт; black (или bold, fat) ~ жирный шрифт"
+    },
+    "reason": "The source marks this sense полигр. only. Removing литературоведение is an exact source-backed list correction, but list-valued/register-scope edits are outside the safe scalar-only apply contract; defer for explicit typed adjudication."
+  },
+  {
+    "word": "chance",
+    "frequency_rank": 454,
+    "decision": "review_required",
+    "path": "meanings[3].register",
+    "before": [
+      "математика"
+    ],
+    "after": null,
+    "source": {
+      "line": 26911,
+      "quote": "chance ... 4) возможность; вероятность; шанс; рискнуть; theory of chances теория вероятностей"
+    },
+    "reason": "The source article gives the mathematical example but does not attach a standalone мат. marker to the whole numbered block. Removing or scoping the register is a register-scope correction, not a safe scalar edit; defer."
+  },
+  {
+    "word": "across",
+    "path": "meanings[3].register",
+    "decision": "review_required",
+    "before": [
+      "американский английский"
+    ],
+    "after": null,
+    "reason": "The source marks only the construction 'across lots' as American, while the meaning also contains unmarked 'across country'. Moving the regional register to construction scope is structural and cannot be represented safely by a scalar top-level correction.",
+    "source": {
+      "file": "tmp/muller_full_text.txt",
+      "line": 1470,
+      "quote": "across ... 2) prep ... across country напрямик; по пересечённой местности; across lots амер. напрямик"
+    }
+  },
+  {
+    "word": "study",
+    "path": "meanings[18].examples",
+    "decision": "review_required",
+    "before": [
+      {
+        "en": "study up",
+        "ru": "готовиться к экзамену"
+      },
+      {
+        "en": "study out",
+        "ru": "выяснить; разобрать"
+      }
+    ],
+    "after": null,
+    "reason": "These phrasal constructions are duplicated in phrases[] and are stored under a broad meaning translated 'размышлять'; deciding whether to remove or relocate them is a structural representation issue, not an exact scalar correction.",
+    "source": {
+      "file": "tmp/muller_full_text.txt",
+      "line": 179188,
+      "quote": "study ... ♦ study up ...; study out ..."
+    }
+  },
+  {
+    "word": "outside",
+    "path": "meanings[10].translation",
+    "decision": "review_required",
+    "before": "ничтожный шанс",
+    "after": null,
+    "reason": "The isolated source article continues through multiple adjective senses and the current record contains compressed/opaque entries ('ничтожный шанс', 'хобби') without examples. Reconstructing the exact numbered sense boundaries is structural and must not be guessed from a scalar gloss alone.",
+    "source": {
+      "file": "tmp/muller_full_text.txt",
+      "line": 128662,
+      "quote": "outside ... adjective senses follow the noun block; complete article boundary requires continued source read-back"
+    }
+  }
+]

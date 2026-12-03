@@ -1,0 +1,30 @@
+{
+  "scope":"recheck_first500_parent_adjudication",
+  "source":"tmp/muller_full_text.txt",
+  "changes":[
+    {"word":"new","path":"meanings[9].examples[0]","op":"remove","before":{"en":"We bought some new-laid eggs.","ru":"Мы купили несколько свежеснесённых яиц.","origin":"generated"},"reason":"The example illustrates the compound attributive new-laid, not the standalone adverbial sense; the source marks modern adverbial use only in compounds."},
+    {"word":"how","path":"meanings[2].partOfSpeech","op":"replace","before":"adverb","after":"conjunction","reason":"Source explicitly marks the third how block as conj."},
+    {"word":"now","path":"meanings[4].translation","op":"replace","before":"теперь когда, раз уж","after":"теперь, когда; раз уж","reason":"Restore the two source constructions with correct punctuation and boundary."},
+    {"word":"now","path":"meanings[5].register","op":"replace","before":["поэтическое"],"after":[],"reason":"The poetic label belongs to ere now, not the whole noun meaning."},
+    {"word":"business","path":"meanings[8].partOfSpeech","op":"replace","before":"noun","after":"adjective","reason":"Source marks business sense 9 as attr."},
+    {"word":"once","path":"meanings[0].examples[5].ru","op":"replace","before":"a while (или way) иногда, изредка","after":"(или way) иногда, изредка","reason":"Remove leaked English fragment from the Russian field; the English phrase is already the example head."},
+    {"word":"believe","path":"meanings[3].examples[0].ru","op":"replace","before":"кажется, так","after":"кажется, так; по-моему, так; да (в ответе)","reason":"Restore all source-confirmed alternatives for I believe so."},
+    {"word":"check","path":"meanings[5].translation","op":"replace","before":"галочка (знак проверки)","after":"фишка, марка (в карточной игре)","reason":"Restore the source-confirmed sixth noun sense; the current translation belongs to a different check sense."},
+    {"word":"food","path":"meanings[3].partOfSpeech","op":"replace","before":"noun","after":"adjective","reason":"Source marks food meanings 4–5 as attributive."},
+    {"word":"research","path":"meanings[2].register","op":"replace","before":["научное"],"after":[],"reason":"The source marks the construction as attributive, not as a standalone scientific register label."},
+    {"word":"draw","path":"meanings[2].register","op":"replace","before":["спортивное"],"after":[],"reason":"No sports register is attached to this source sense."},
+    {"word":"draw","path":"meanings[3].register","op":"replace","before":["театр"],"after":[],"reason":"No theatre register is attached to this source sense."},
+    {"word":"draw","path":"meanings[5].register","op":"replace","before":[],"after":["американское"],"reason":"Source marks the bridge sense амер."},
+    {"word":"nice","path":"meanings[4].register","op":"replace","before":["жаргон"],"after":[],"reason":"The source does not mark the sweet/tasty sense as slang."},
+    {"word":"light","path":"meanings[13].examples[1].ru","op":"replace","before":"smth. проливать свет на что-либо","after":"проливать свет на что-либо","reason":"Remove the English placeholder leaked into the Russian translation."}
+  ],
+  "rejected":[
+    {"word":"good","reason":"Candidate replacement was not confirmed against the isolated good article; source hit referred to commonwealth."},
+    {"word":"only","reason":"Phrase POS inference was not sufficient; source article does not establish the project phrase-POS policy."},
+    {"word":"first","reason":"Phrase POS changes were not applied without exact phrase ownership/policy evidence."},
+    {"word":"top","reason":"Source quote could not be isolated reliably; candidate deferred."},
+    {"word":"due","reason":"Candidate conflicts with ordinary due to semantics and was not source-confirmed as the intended sense."},
+    {"word":"data","reason":"Formatting change is not a learner-relevant correction."},
+    {"word":"act","reason":"Alternative gloss is source-backed but the current translation is not defective."}
+  ]
+}

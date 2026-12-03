@@ -1,0 +1,144 @@
+{
+ "scope": "frequency_rank_1003_1105",
+ "canonical_sha256_before": "1664c4f89f73ac148eb97d983a6e2ee58c02adf1410ceeaa1f59182d973314ec",
+ "canonical_sha256_after": "383f7f48cbd0a886d801490bc71c19f65391519e886e7110da3e925e3a43f1a2",
+ "applied_count": 16,
+ "changes": [
+  {
+   "word": "touch",
+   "path": "meanings[23].examples[1].en",
+   "before": "he is slightly touched s",
+   "after": "he is slightly touched",
+   "reason": "Лишняя 's' — остаток OCR-разрыва внутри слова.",
+   "source_evidence": "Muller 2021: 10) (обыкн. pass.) слегка портить; ... he is slightly ~ed у него не все дома"
+  },
+  {
+   "word": "carry",
+   "path": "meanings[8].translation",
+   "before": "передавать (по, телевидению)",
+   "after": "передавать (по радио, телевидению)",
+   "reason": "Потеряно слово «радио».",
+   "source_evidence": "Muller 2021: 9) передавать (по радио, телевидению)"
+  },
+  {
+   "word": "cell",
+   "path": "meanings[2].translation",
+   "before": "ячейка; ячея; ячейка",
+   "after": "ячейка; ячея",
+   "reason": "Точный дубль «ячейка» внутри одного перевода; политический оттенок уже в register.",
+   "source_evidence": "Muller 2021: 3) ячейка; ячея; полит. ячейка"
+  },
+  {
+   "word": "library",
+   "path": "meanings[1].examples[1].ru",
+   "before": "библиотечный фонд аппарат для чтения микрофильмов",
+   "after": "библиотечный фонд",
+   "reason": "Склейка двух подпунктов: library stock = библиотечный фонд.",
+   "source_evidence": "Muller 2021: ~ reader а) читатель библиотеки; б) аппарат для чтения микрофильмов; ~ stock библиотечный фонд"
+  },
+  {
+   "word": "library",
+   "path": "meanings[1].examples[0].ru",
+   "before": "читатель библиотеки",
+   "after": "читатель библиотеки; аппарат для чтения микрофильмов",
+   "reason": "Перенос потерянного подпункта reader б) к тому же английскому примеру library reader.",
+   "source_evidence": "Muller 2021: ~ reader а) читатель библиотеки; б) аппарат для чтения микрофильмов"
+  },
+  {
+   "word": "pop",
+   "path": "phrases[1].translation",
+   "before": "умереть (or pop off the hooks); внезапно уйти",
+   "after": "умереть (тж. pop off the hooks); внезапно уйти",
+   "reason": "Английское 'or' попало в русское поле; в источнике «тж.».",
+   "source_evidence": "Muller 2021: ~ off разг. а) умереть (тж. ~ off the hooks); б) внезапно уйти"
+  },
+  {
+   "word": "sick",
+   "path": "meanings[4].translation",
+   "before": "тоскующий (for — почему-либо)",
+   "after": "тоскующий (for — по чему-либо)",
+   "reason": "Слипшееся «почему-либо» вместо модели управления «по чему-л.».",
+   "source_evidence": "Muller 2021: 5) тоскующий (for — по чемул.)"
+  },
+  {
+   "word": "grow",
+   "path": "meanings[4].translation",
+   "before": "укорачиваться; отращивать (бороду, волосы и т. п.)",
+   "after": "отращивать (бороду, волосы и т. п.)",
+   "reason": "«Укорачиваться» относится к фразе ~ down, а не к значению 5.",
+   "source_evidence": "Muller 2021: 5) отращивать (бороду, волосы и т. п.) ¬ ~ down, ~ downwards уменьшаться; укорачиваться"
+  },
+  {
+   "word": "grow",
+   "path": "phrases[7].translation",
+   "before": "уменьшаться",
+   "after": "уменьшаться; укорачиваться",
+   "reason": "Возврат второго перевода фразы grow down, потерянного при разборе.",
+   "source_evidence": "Muller 2021: ¬ ~ down, ~ downwards уменьшаться; укорачиваться"
+  },
+  {
+   "word": "winter",
+   "path": "meanings[2].partOfSpeech",
+   "before": "noun",
+   "after": "adjective",
+   "reason": "Источник помечает attr.",
+   "source_evidence": "Muller 2021: 3) attr. зимний"
+  },
+  {
+   "word": "winter",
+   "path": "meanings[3].partOfSpeech",
+   "before": "noun",
+   "after": "adjective",
+   "reason": "Источник помечает attr.",
+   "source_evidence": "Muller 2021: 4) attr. озимый"
+  },
+  {
+   "word": "trial",
+   "path": "meanings[6].partOfSpeech",
+   "before": "noun",
+   "after": "adjective",
+   "reason": "Источник помечает attr.",
+   "source_evidence": "Muller 2021: 6) attr. пробный, испытательный"
+  },
+  {
+   "word": "marriage",
+   "path": "meanings[5].partOfSpeech",
+   "before": "noun",
+   "after": "adjective",
+   "reason": "Источник помечает attr.",
+   "source_evidence": "Muller 2021: 6) attr. брачный; ~ licence разрешение на брак"
+  },
+  {
+   "word": "evening",
+   "path": "meanings[2].partOfSpeech",
+   "before": "noun",
+   "after": "adjective",
+   "reason": "Источник помечает attr.",
+   "source_evidence": "Muller 2021: 3) attr. вечерний; ~ star вечерняя звезда"
+  },
+  {
+   "word": "library",
+   "path": "meanings[1].partOfSpeech",
+   "before": "noun",
+   "after": "adjective",
+   "reason": "Источник помечает attr.",
+   "source_evidence": "Muller 2021: 2) attr. библиотечный; ~ reader …"
+  },
+  {
+   "word": "skin",
+   "path": "phrases[1].partOfSpeech",
+   "before": "noun",
+   "after": "verb",
+   "reason": "Глагольная идиома: to change one's skin.",
+   "source_evidence": "Muller 2021: to change one's ~ неузнаваемо измениться"
+  }
+ ],
+ "rejected": [
+  {
+   "word": "trial",
+   "path": "meanings[3].examples[0].en",
+   "proposed": "to put on trial -> that child is a real trial to me",
+   "why": "Источник помещает ОБА примера под значение 3: «to put on ~ подвергать серьёзному испытанию [ср. тж. 1)]; that child is a real ~ to me». Текущий пример верен, замена не нужна."
+  }
+ ]
+}

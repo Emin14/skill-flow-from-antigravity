@@ -1,0 +1,47 @@
+{
+  "cases_requested": 15,
+  "cases_checked": ["but", "will", "out", "get#1", "get#2", "back", "make", "over", "then", "way", "most", "even", "right", "need", "work", "year"],
+  "changes": [
+    {
+      "word": "get#1",
+      "operation": "list_remove",
+      "path": "meanings[3]",
+      "before": "duplicate meaning id 4 containing the three examples already present in meanings[0]",
+      "after": "removed; subsequent meaning IDs renumbered sequentially",
+      "source": {"file": "tmp/muller_full_text.txt", "article": "get", "anchor": "1) получать ... 4) получать; брать; I get letters every day ... to get leave ... to get singing lessons"},
+      "reason": "The complete source has one receiving/taking sense for these examples; the canonical second copy is exact duplicate storage, not a distinct learner-relevant sense.",
+      "id_plan": "delete current duplicate id 4; renumber later meanings by prior order to 4..N"
+    },
+    {
+      "word": "get#2",
+      "operation": "list_remove",
+      "path": "meanings[4]",
+      "before": "duplicate train meaning id 5",
+      "after": "removed; subsequent meaning IDs renumbered sequentially",
+      "source": {"file": "tmp/muller_full_text.txt", "article": "get", "anchor": "5) сесть, попасть (на поезд и т. п.)"},
+      "reason": "The train construction is already represented identically by the preceding meaning id 3, including its example; source presents it once.",
+      "id_plan": "delete duplicate id 5 after removing duplicate id 4; renumber all later meanings by prior order"
+    }
+  ],
+  "keep_current": [
+    {"word": "but", "reason": "Canonical phrase POS is already source-confirmed conjunction; stale queue finding rejected as already fixed."},
+    {"word": "out", "reason": "Keep both meaning/example and phrase copies. They provide separate lookup paths and the project policy does not authorize destructive duplicate removal."},
+    {"word": "way", "reason": "The alleged contamination tail is not present as an identified live field/value in the canonical way record; no deletion or split is justified."},
+    {"word": "even", "reason": "Source even I is noun ‘вечер’ and even II has obsolete adverbial ‘ровно’, but the source supplies no necessary example for the canonical obsolete meaning; do not invent one."},
+    {"word": "need", "reason": "The British register is part of the known project-wide plural-label extraction artifact; do not make a one-word exception in this structural pass."},
+    {"word": "work", "reason": "The repeated British labels on plural senses are the documented project-wide pl-to-British artifact; no isolated repair is authorized."},
+    {"word": "year", "reason": "The plural sense is source-confirmed, but removing its British label is the same project-wide artifact class; keep pending project-level decision."}
+  ],
+  "rejected": [
+    {"word": "then", "proposal": "replace meaning translation with ‘к тому времени; с того времени’", "reason": "Rejected: cited source excerpt belongs to neighboring by article; no exact then-sense evidence was supplied."},
+    {"word": "right", "proposal": "change meanings[2].partOfSpeech to noun", "reason": "Rejected: source evidence does not establish that the live numbered meaning, rather than a neighboring plural/idiomatic block, owns the proposed noun classification."}
+  ],
+  "unresolved": [
+    {"word": "will", "blocker": "Source has separate will I noun and will II verb articles, while canonical has one record; homonym identity cannot be represented without a project-approved split/identity policy. Do not merge articles."},
+    {"word": "back", "blocker": "Source explicitly has back I n ‘большой чан’ and back II; canonical record is a homonym-boundary reconstruction question and cannot safely append the first article to back II."},
+    {"word": "make", "blocker": "The proposed Russian correction for make the board is semantically plausible but the exact standalone source block was not recovered; no source-backed scalar replacement."},
+    {"word": "over", "blocker": "The queue cites phrase POS changes but does not provide a safely isolated complete over article or exact phrase-block ownership; structural POS edits remain unverified."},
+    {"word": "most", "blocker": "Canonical translations are malformed/truncated, but the complete isolated most article and exact mapping of each affected meaning were not established in the supplied evidence."}
+  ],
+  "metrics": {"requested": 15, "checked": 15, "case_entries": 16, "distinct_case_labels": 15, "changes": 2, "keep_current": 7, "rejected": 2, "unresolved": 5, "note": "get has two explicitly queued cases, so cases_checked contains 16 case identifiers while cases_requested counts 15 structural labels."}
+}

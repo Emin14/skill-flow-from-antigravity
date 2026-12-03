@@ -1,0 +1,147 @@
+{
+  "model_route": "parent-local-readonly-audit",
+  "words": [
+    "how",
+    "some",
+    "also",
+    "them",
+    "now",
+    "other",
+    "its",
+    "our",
+    "than",
+    "good",
+    "only",
+    "after",
+    "first",
+    "him",
+    "into",
+    "no one",
+    "know",
+    "see",
+    "back",
+    "two"
+  ],
+  "findings": [
+    {
+      "word": "how",
+      "path": "meanings[2].partOfSpeech",
+      "before": "adverb",
+      "after": "conjunction",
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "The source marks sense 3 as conj. ('tell him how to do it'), while the canonical record labels it adverb.",
+      "source_line_or_quote": "how ... 3) conj. что; tell him ~ to do it ..."
+    },
+    {
+      "word": "now",
+      "path": "meanings[4].translation",
+      "before": "теперь когда, раз уж",
+      "after": "теперь, когда; раз уж",
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "Malformed Russian spacing/punctuation; the source gives two conjunction uses, 'когда, раз'.",
+      "source_line_or_quote": "now ... 2. cj когда, раз; ... now you are here ..."
+    },
+    {
+      "word": "good",
+      "path": "meanings[12].examples[1].ru",
+      "before": "ради, из-за",
+      "after": "ради, на благо",
+      "decision": "accept_candidate",
+      "confidence": "medium",
+      "reason": "'for the good of' means for the benefit of, not 'из-за' (because of); the current second gloss is misleading.",
+      "source_line_or_quote": "for the good of — ради, во имя"
+    },
+    {
+      "word": "only",
+      "path": "phrases[0].partOfSpeech",
+      "before": "noun",
+      "after": "adjective",
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "The phrase is an adjective construction ('be pleased'), and noun is an impossible POS here.",
+      "source_line_or_quote": "only ... I am only too pleased — я очень рад"
+    },
+    {
+      "word": "first",
+      "path": "phrases[0].partOfSpeech",
+      "before": "adjective",
+      "after": "noun",
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "F. Commoner denotes a person/office-holder, so the phrase entry is noun, not adjective.",
+      "source_line_or_quote": "F. Commoner — спикер (в палате общин до 1919 г.)"
+    },
+    {
+      "word": "first",
+      "path": "phrases[1].partOfSpeech",
+      "before": "adjective",
+      "after": "noun",
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "F. Sea Lord denotes a person/office-holder, so the phrase entry is noun, not adjective.",
+      "source_line_or_quote": "F. Sea Lord — первый морской лорд, начальник главного морского штаба"
+    },
+    {
+      "word": "now",
+      "path": "meanings[5].register",
+      "before": [
+        "поэтическое"
+      ],
+      "after": [],
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "The source marks only 'ere now' as poetic, not the entire noun meaning; register is over-scoped.",
+      "source_line_or_quote": "ere now поэт. прежде; other noun uses are unmarked"
+    },
+    {
+      "word": "back",
+      "path": "meanings",
+      "before": "13 canonical meanings",
+      "after": "review source homonym back I and back II before reconstruction",
+      "decision": "review_required",
+      "confidence": "high",
+      "reason": "The source has a separate homonym 'back I n большой чан' followed by 'back II'; the canonical record omits the standalone first article. Structural homonym handling requires review.",
+      "source_line_or_quote": "back I [bæk] n большой чан; back II [bæk] 1. n 1) спина..."
+    }
+  ],
+  "unresolved": [
+    {
+      "word": "how",
+      "path": "meanings[4]",
+      "reason": "Source article has additional noun senses/phrase material beyond the retained subset; omission is structural and needs article-level review."
+    },
+    {
+      "word": "other",
+      "path": "meanings[4].examples",
+      "reason": "Several examples are idiomatic constructions and may need finer sense/phrase boundaries; no safe text-only change."
+    },
+    {
+      "word": "first",
+      "path": "meanings[9]",
+      "reason": "Plural 'firsts' source meaning and British register need article-level verification; generated example may not be source-backed."
+    },
+    {
+      "word": "back",
+      "path": "record",
+      "reason": "Separate source homonym back I is absent; do not merge it into back II without schema-level decision."
+    },
+    {
+      "word": "two",
+      "path": "record",
+      "reason": "Frequency rank ties with back and source article boundary needs explicit verification; no text-only defect accepted."
+    }
+  ],
+  "metrics": {
+    "records_audited": 20,
+    "distinct_words": 20,
+    "findings_total": 8,
+    "accept_candidate": 7,
+    "review_required": 1,
+    "unresolved_total": 5,
+    "source": "tmp/muller_full_text.txt",
+    "canonical": "src/data/oxford_5000.json",
+    "canonical_modified": false
+  }
+}

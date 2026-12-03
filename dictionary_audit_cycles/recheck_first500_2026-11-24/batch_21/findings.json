@@ -1,0 +1,166 @@
+{
+  "model_route": "parent_model_direct",
+  "words": [
+    "act",
+    "late",
+    "leave",
+    "north",
+    "cost",
+    "special",
+    "watch",
+    "drop",
+    "either",
+    "future",
+    "light",
+    "box",
+    "low",
+    "million",
+    "morning",
+    "police",
+    "short",
+    "stay",
+    "age",
+    "arm"
+  ],
+  "findings": [
+    {
+      "word": "act",
+      "path": "meanings[0].translation",
+      "decision": "accept_candidate",
+      "before": "деяние, поступок, действие",
+      "after": "дело, поступок; акт",
+      "reason": "The standalone Muller article's noun sense 1 is explicitly glossed 'дело, поступок; акт'; the current scalar omits the source's first gloss and substitutes a non-source paraphrase.",
+      "confidence": "high",
+      "source_evidence": {
+        "source_path": "tmp/muller_full_text.txt",
+        "anchor": "act [ækt] 1. n 1) дело, поступок; акт"
+      }
+    },
+    {
+      "word": "light",
+      "path": "meanings[13].examples[1].ru",
+      "decision": "accept_candidate",
+      "before": "smth. проливать свет на что-либо",
+      "after": "проливать свет на что-либо",
+      "reason": "The Russian field contains the English placeholder 'smth.'; the Muller article gives the corresponding Russian construction as 'проливать свет на что-либо'.",
+      "confidence": "high",
+      "source_evidence": {
+        "source_path": "tmp/muller_full_text.txt",
+        "anchor": "light upon ... проливать свет на что-либо"
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "word": "act",
+      "class": "structural/article-level",
+      "reason": "The source article contains additional collocations and phrase material; no further scalar correction was applied without a separate structural manifest."
+    },
+    {
+      "word": "late",
+      "class": "structural/article-level",
+      "reason": "Source article boundary and sense/register mapping reviewed; no exact scalar correction safely isolated."
+    },
+    {
+      "word": "leave",
+      "class": "structural/article-level",
+      "reason": "The source has separate noun and verb homonym articles; structural ownership was not changed."
+    },
+    {
+      "word": "north",
+      "class": "register-scope",
+      "reason": "The source marks 'мор. норд' within the noun sense; no broad scalar/register rewrite applied."
+    },
+    {
+      "word": "cost",
+      "class": "register-scope",
+      "reason": "Plural/register mapping was retained under project-wide register-artifact rules."
+    },
+    {
+      "word": "special",
+      "class": "structural/article-level",
+      "reason": "Source article includes multiple adjective/noun sense boundaries; no safe scalar-only change isolated."
+    },
+    {
+      "word": "watch",
+      "class": "structural/article-level",
+      "reason": "Noun and verb material plus watch over examples require structural review; no scalar-only change applied."
+    },
+    {
+      "word": "drop",
+      "class": "structural/article-level",
+      "reason": "The source article contains many numbered senses and collocations; no exact scalar correction isolated."
+    },
+    {
+      "word": "either",
+      "class": "keep_current",
+      "reason": "All six source blocks match the canonical POS and translations at scalar level."
+    },
+    {
+      "word": "future",
+      "class": "keep_current",
+      "reason": "Source noun/adjective senses and commercial plural senses match; no safe scalar correction."
+    },
+    {
+      "word": "light",
+      "class": "structural/article-level",
+      "reason": "The article has extensive noun/adjective/verb polysemy and phrase material; only the exact malformed Russian example was corrected."
+    },
+    {
+      "word": "box",
+      "class": "structural/article-level",
+      "reason": "Multiple homonym articles (box I/II/III) require ownership review; no structural change applied."
+    },
+    {
+      "word": "low",
+      "class": "structural/article-level",
+      "reason": "Separate noun and adjective/adverb articles are present; no safe scalar-only correction isolated."
+    },
+    {
+      "word": "million",
+      "class": "keep_current",
+      "reason": "The source article's numeral and noun senses match the canonical scalar content."
+    },
+    {
+      "word": "morning",
+      "class": "structural/article-level",
+      "reason": "The source article includes noun and attributive senses; no exact scalar correction safely isolated."
+    },
+    {
+      "word": "police",
+      "class": "structural/article-level",
+      "reason": "The source includes noun, plural, military, American, and attributive senses; scope was retained pending structural review."
+    },
+    {
+      "word": "short",
+      "class": "structural/article-level",
+      "reason": "The source has extensive adjective/noun/verb polysemy and idioms; no safe scalar-only correction isolated."
+    },
+    {
+      "word": "stay",
+      "class": "structural/article-level",
+      "reason": "Separate stay I/stay II articles and phrase material require ownership review; no scalar change applied."
+    },
+    {
+      "word": "age",
+      "class": "structural/article-level",
+      "reason": "The source has multiple noun/verb senses and homographic material; no exact scalar correction safely isolated."
+    },
+    {
+      "word": "arm",
+      "class": "structural/article-level",
+      "reason": "Separate arm I/arm II homonym articles were confirmed; no structural merge or split applied."
+    }
+  ],
+  "metrics": {
+    "requested_records": 20,
+    "audited_records": 20,
+    "distinct_labels": 20,
+    "findings_count": 2,
+    "accepted_scalar_corrections": 2,
+    "review_required_or_keep_current_count": 20,
+    "unresolved_count": 20,
+    "source": "tmp/muller_full_text.txt",
+    "canonical": "src/data/oxford_5000.json"
+  }
+}

@@ -1,0 +1,435 @@
+{
+  "scope": "frequency_rank_974_1178_parent_apply",
+  "applied_count": 39,
+  "changes": [
+    {
+      "word": "commission",
+      "path": "meanings[1].register",
+      "before": [
+        "коммерческое"
+      ],
+      "after": [],
+      "reason": "Remove unsupported commercial register from committee sense.",
+      "source_evidence": "Muller commission sense 2.",
+      "confidence": "high"
+    },
+    {
+      "word": "direct",
+      "path": "meanings[1].register",
+      "before": [
+        "ветеринария"
+      ],
+      "after": [],
+      "reason": "Remove unsupported veterinary register.",
+      "source_evidence": "Muller direct adjective sense 2.",
+      "confidence": "high"
+    },
+    {
+      "word": "sweet",
+      "path": "meanings[0].register",
+      "before": [
+        "жаргон"
+      ],
+      "after": [],
+      "reason": "Remove unsupported slang register.",
+      "source_evidence": "Muller sweet adjective sense 1.",
+      "confidence": "high"
+    },
+    {
+      "word": "touch",
+      "path": "meanings[24].register",
+      "before": [
+        "жаргон"
+      ],
+      "after": [],
+      "reason": "Remove unsupported slang register.",
+      "source_evidence": "Muller touch descriptive construction.",
+      "confidence": "high"
+    },
+    {
+      "word": "damage",
+      "path": "meanings[1].register",
+      "before": [
+        "искусство",
+        "юридическое",
+        "британское"
+      ],
+      "after": [
+        "юридическое",
+        "британское"
+      ],
+      "reason": "Remove false art register.",
+      "source_evidence": "Muller damage legal plural sense.",
+      "confidence": "high"
+    },
+    {
+      "word": "doctor",
+      "path": "meanings[6].register",
+      "before": [
+        "искусство"
+      ],
+      "after": [],
+      "reason": "Remove false art register.",
+      "source_evidence": "Muller doctor artificial fly.",
+      "confidence": "high"
+    },
+    {
+      "word": "machine",
+      "path": "meanings[7].partOfSpeech",
+      "before": "noun",
+      "after": "adjective",
+      "reason": "Restore attr. POS.",
+      "source_evidence": "Muller machine attr.",
+      "confidence": "high"
+    },
+    {
+      "word": "spot",
+      "path": "meanings[5].translation",
+      "before": "позор, пятно",
+      "after": "место в списке, программе и т. п.",
+      "reason": "Restore source spot sense 6.",
+      "source_evidence": "Muller spot p.765.",
+      "confidence": "high"
+    },
+    {
+      "word": "spot",
+      "path": "meanings[9].translation",
+      "before": "короткая теле- или радиопередача (между основными программами)",
+      "after": "прожектор для подсветки; центр внимания",
+      "reason": "Restore source spotlight sense.",
+      "source_evidence": "Muller spot p.765.",
+      "confidence": "high"
+    },
+    {
+      "word": "broken",
+      "path": "meanings[0].register",
+      "before": [
+        "жаргон"
+      ],
+      "after": [],
+      "reason": "Remove unsupported slang register.",
+      "source_evidence": "Muller broken stone.",
+      "confidence": "high"
+    },
+    {
+      "word": "broken",
+      "path": "meanings[8].register",
+      "before": [
+        "жаргон"
+      ],
+      "after": [],
+      "reason": "Remove unsupported slang register.",
+      "source_evidence": "Muller broken spirits.",
+      "confidence": "high"
+    },
+    {
+      "word": "challenge",
+      "path": "meanings[1].register",
+      "before": [
+        "жаргон"
+      ],
+      "after": [],
+      "reason": "Remove unsupported slang register.",
+      "source_evidence": "Muller challenge difficult task.",
+      "confidence": "high"
+    },
+    {
+      "word": "excuse",
+      "path": "meanings[4].register",
+      "before": [
+        "жаргон"
+      ],
+      "after": [],
+      "reason": "Remove unsupported slang register.",
+      "source_evidence": "Muller excuse verb.",
+      "confidence": "high"
+    },
+    {
+      "word": "nation",
+      "path": "meanings[3].register",
+      "before": [
+        "библеизм",
+        "британское"
+      ],
+      "after": [
+        "библеизм"
+      ],
+      "reason": "Remove unsupported British register.",
+      "source_evidence": "Muller nation the nations.",
+      "confidence": "high"
+    },
+    {
+      "word": "shop",
+      "path": "meanings[8].translation",
+      "before": "донести в полицию (на кого-либо)",
+      "after": "искать работу, место",
+      "reason": "Restore shop around translation.",
+      "source_evidence": "Muller shop II.",
+      "confidence": "high"
+    },
+    {
+      "word": "theory",
+      "path": "meanings[1].translation",
+      "before": "необоснованное предположение",
+      "after": "версия, предположение",
+      "reason": "Remove unsupported qualifier.",
+      "source_evidence": "Muller theory.",
+      "confidence": "high"
+    },
+    {
+      "word": "mass",
+      "path": "meanings[5].examples[0].en",
+      "before": "mass of manreuvre",
+      "after": "mass of manoeuvre",
+      "reason": "Repair spelling.",
+      "source_evidence": "Muller mass.",
+      "confidence": "high"
+    },
+    {
+      "word": "mission",
+      "path": "meanings[2].register",
+      "before": [
+        "коммерческое"
+      ],
+      "after": [],
+      "reason": "Remove unsupported commercial register.",
+      "source_evidence": "Muller mission.",
+      "confidence": "high"
+    },
+    {
+      "word": "therefore",
+      "path": "meanings[0].register",
+      "before": [
+        "поэтическое"
+      ],
+      "after": [],
+      "reason": "Remove unsupported poetic register.",
+      "source_evidence": "Muller therefore.",
+      "confidence": "high"
+    },
+    {
+      "word": "complex",
+      "path": "meanings[0].register",
+      "before": [
+        "коммерческое"
+      ],
+      "after": [],
+      "reason": "Remove false commercial register.",
+      "source_evidence": "Muller complex noun.",
+      "confidence": "high"
+    },
+    {
+      "word": "complex",
+      "path": "meanings[1].register",
+      "before": [
+        "коммерческое"
+      ],
+      "after": [],
+      "reason": "Remove false commercial register.",
+      "source_evidence": "Muller complex noun.",
+      "confidence": "high"
+    },
+    {
+      "word": "complex",
+      "path": "meanings[2].register",
+      "before": [
+        "жаргон"
+      ],
+      "after": [],
+      "reason": "Remove false slang register.",
+      "source_evidence": "Muller complex adjective.",
+      "confidence": "high"
+    },
+    {
+      "word": "complex",
+      "path": "meanings[3].register",
+      "before": [
+        "жаргон"
+      ],
+      "after": [],
+      "reason": "Remove false slang register.",
+      "source_evidence": "Muller complex adjective.",
+      "confidence": "high"
+    },
+    {
+      "word": "complex",
+      "path": "meanings[4].register",
+      "before": [
+        "математика",
+        "коммерческое"
+      ],
+      "after": [
+        "математика"
+      ],
+      "reason": "Remove false commercial register; retain mathematics.",
+      "source_evidence": "Muller complex mathematical adjective.",
+      "confidence": "high"
+    },
+    {
+      "word": "trial",
+      "path": "meanings[2].examples[2].ru",
+      "before": "путём проб и ошибок испытывать (прибор, машину и т. п.) взятый на пробу (о предметах)",
+      "after": "методом проб и ошибок",
+      "reason": "Repair glued translation.",
+      "source_evidence": "Muller trial and error.",
+      "confidence": "high"
+    },
+    {
+      "word": "receive",
+      "path": "meanings[0].examples[0].ru",
+      "before": "укрывать краденное",
+      "after": "принимать краденое",
+      "reason": "Correct semantic translation and spelling.",
+      "source_evidence": "Muller receive stolen goods.",
+      "confidence": "high"
+    },
+    {
+      "word": "serve",
+      "path": "meanings[11].translation",
+      "before": "у жить службу",
+      "after": "служить службу",
+      "reason": "Repair OCR corruption.",
+      "source_evidence": "Muller serve.",
+      "confidence": "high"
+    },
+    {
+      "word": "lie",
+      "path": "phrases[10].partOfSpeech",
+      "before": "verb",
+      "after": "noun",
+      "reason": "Correct white lie POS.",
+      "source_evidence": "Muller lie I.",
+      "confidence": "high"
+    },
+    {
+      "word": "partner",
+      "path": "phrases[0].partOfSpeech",
+      "before": "noun",
+      "after": "verb",
+      "reason": "Correct verbal POS.",
+      "source_evidence": "Muller partner verb.",
+      "confidence": "high"
+    },
+    {
+      "word": "structure",
+      "path": "meanings[1].register",
+      "before": [
+        "строительное"
+      ],
+      "after": [],
+      "reason": "Remove unsupported register.",
+      "source_evidence": "Muller structure.",
+      "confidence": "high"
+    },
+    {
+      "word": "wind1",
+      "path": "meanings[3].register",
+      "before": [
+        "медицинское",
+        "ветеринария"
+      ],
+      "after": [
+        "медицинское"
+      ],
+      "reason": "Remove unsupported veterinary register.",
+      "source_evidence": "Muller wind I medical.",
+      "confidence": "high"
+    },
+    {
+      "word": "wind1",
+      "path": "meanings[6].translation",
+      "before": "запах, дух; чутьё, нюх",
+      "after": "запах, дух",
+      "reason": "Restore source gloss.",
+      "source_evidence": "Muller wind I sense 7.",
+      "confidence": "high"
+    },
+    {
+      "word": "wind1",
+      "path": "meanings[6].register",
+      "before": [
+        "охота"
+      ],
+      "after": [],
+      "reason": "Remove unsupported hunting register.",
+      "source_evidence": "Muller wind I sense 7.",
+      "confidence": "high"
+    },
+    {
+      "word": "fourth",
+      "path": "meanings[0].partOfSpeech",
+      "before": "noun",
+      "after": "adjective",
+      "reason": "Restore ordinal POS.",
+      "source_evidence": "Muller fourth.",
+      "confidence": "high"
+    },
+    {
+      "word": "scale",
+      "path": "meanings[4].partOfSpeech",
+      "before": "verb",
+      "after": "noun",
+      "reason": "Restore dental noun POS.",
+      "source_evidence": "Muller scale I.",
+      "confidence": "high"
+    },
+    {
+      "word": "scale",
+      "path": "meanings[12].partOfSpeech",
+      "before": "verb",
+      "after": "noun",
+      "reason": "Restore Libra noun POS.",
+      "source_evidence": "Muller scale II.",
+      "confidence": "high"
+    },
+    {
+      "word": "scale",
+      "path": "meanings[17].partOfSpeech",
+      "before": "verb",
+      "after": "noun",
+      "reason": "Restore scale noun POS.",
+      "source_evidence": "Muller scale III.",
+      "confidence": "high"
+    },
+    {
+      "word": "throw",
+      "path": "meanings[23].register",
+      "before": [
+        "американский английский",
+        "военное",
+        "охотничий термин",
+        "парламентское",
+        "разговорное",
+        "спортивное",
+        "техническое",
+        "химия",
+        "юридическое"
+      ],
+      "after": [],
+      "reason": "Remove unrelated register bundle.",
+      "source_evidence": "Muller throw sense 14.",
+      "confidence": "high"
+    },
+    {
+      "word": "meaning",
+      "path": "meanings[1]",
+      "before": {
+        "partOfSpeech": "adjective",
+        "translation": "значащий; (много)значительный, выразительный",
+        "examples": [],
+        "register": [],
+        "id": 2,
+        "primary": true
+      },
+      "after": null,
+      "reason": "Remove adjective contamination from standalone meaning noun article.",
+      "source_evidence": "Muller standalone meaning article: noun значение; смысл.",
+      "confidence": "high"
+    }
+  ],
+  "deferred": [
+    "fan/fighting/imagine/impact/lack/latest/learning/multiple/operation/organization/protect/secret/senior/spring/Sunday/wear/address/analysis/anyway/choose; luck/marriage/closed/necessary/rich/sweet remaining/commission remaining/direct remaining; otherwise/primary; carry; library glued subentry; northern broader coverage; screen structural; speech; trial legal examples; optional phrase duplication and project-wide pl-to-British policy."
+  ],
+  "before_sha256": "383f7f48cbd0a886d801490bc71c19f65391519e886e7110da3e925e3a43f1a2",
+  "after_sha256": "5532c6c8ac860d295cbf9a504414e88c55417bd45efd69bd9d318161e2fa225d"
+}

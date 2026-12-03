@@ -1,0 +1,18 @@
+{
+  "scope":"final_recheck_remaining_five",
+  "source":"tmp/muller_full_text.txt",
+  "changes":[
+    {"word":"make","path":"meanings[18].translation","before":"подготовить расклад (в бридже: make the board)","after":"тасовать (карты)","source_line":111002},
+    {"word":"make","path":"meanings[18].examples","before":[{"en":"Please make the board before we play.","ru":"Пожалуйста, перетасуй колоду перед игрой."}],"after":[],"source_line":111002},
+    {"word":"over","path":"phrases[0].partOfSpeech","before":"noun","after":"preposition","source_line":125107},
+    {"word":"over","path":"phrases[1].partOfSpeech","before":"noun","after":"verb","source_line":125155},
+    {"word":"over","path":"phrases[2].partOfSpeech","before":"noun","after":"adverb","source_line":125155},
+    {"word":"most","path":"meanings[0].translation","before":"превосх. ст. от much 1 и","after":"превосх. ст. от much 1 и many 1; наибольший","source_line":118046},
+    {"word":"most","path":"phrases[0].partOfSpeech","before":"noun","after":"adverb","source_line":118060},
+    {"word":"road","op":"insert_many","path":"meanings","index":3,"before_count":5,"after":[{"id":4,"partOfSpeech":"noun","translation":"штрек","examples":[],"register":["горное дело"]},{"id":5,"partOfSpeech":"noun","translation":"амер. железная дорога","examples":[],"register":["американский английский"]}],"source_line":155590}
+  ],
+  "unresolved":[
+    {"word":"back","reason":"Source confirms separate back I and back II homonyms; current schema has no safe homonym identity representation."},
+    {"word":"most","reason":"Separate most II (амер. разг. почти) remains a homonym/article addition and is not appended without schema policy."}
+  ]
+}

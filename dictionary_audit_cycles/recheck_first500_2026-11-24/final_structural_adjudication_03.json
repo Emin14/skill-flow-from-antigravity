@@ -1,0 +1,74 @@
+{
+  "cases_requested": 15,
+  "cases_checked": ["cut", "run", "country", "season", "thank", "full-time", "air", "line-up", "within", "post", "design", "film", "social", "talk", "catch"],
+  "changes": [
+    {
+      "word": "design",
+      "operation": "append_meaning",
+      "path": "meanings",
+      "before": "source article has four verb senses represented canonically as meanings 7-10",
+      "after": {"partOfSpeech": "verb", "translation": "проектировать, быть конструктором", "examples": [], "register": []},
+      "source_anchor": "Muller article design, verb sense 5: проектировать, быть конструктором",
+      "reason": "The standalone article contains a distinct fifth verb sense omitted from the canonical record; schema represents it without loss."
+    },
+    {
+      "word": "film",
+      "operation": "append_meanings",
+      "path": "meanings",
+      "before": "canonical record has noun meanings 1-5 and verb meanings 6-7",
+      "after": [
+        {"partOfSpeech": "noun", "translation": "тонкая нить", "examples": [], "register": []},
+        {"partOfSpeech": "verb", "translation": "сниматься в кино", "examples": [], "register": ["кинематография"]},
+        {"partOfSpeech": "verb", "translation": "быть фотогеничным", "examples": [{"en": "she films well", "ru": "она фотогенична"}], "register": ["кинематография"]}
+      ],
+      "source_anchor": "Muller article film: noun sense 5 тонкая нить; verb senses 2-3 сниматься в кино and she films well она фотогенична",
+      "reason": "Three distinct source senses are absent and can be represented as separate meanings; preserve existing meanings."
+    },
+    {
+      "word": "talk",
+      "operation": "append_meaning",
+      "path": "meanings",
+      "before": "verb meaning 7-12 cover source senses 1-5 and particle constructions",
+      "after": {"partOfSpeech": "verb", "translation": "связываться (по радио)", "examples": [], "register": ["радио"]},
+      "source_anchor": "Muller article talk, verb sense 6: связываться (по радио)",
+      "reason": "The source marks a separate radio-use verb sense omitted from the canonical meanings; nested register is representable."
+    },
+    {
+      "word": "catch",
+      "operation": "append_meanings",
+      "path": "meanings",
+      "before": "canonical verb meanings 7-15 omit source senses 6 and 8",
+      "after": [
+        {"partOfSpeech": "verb", "translation": "догнать", "examples": [], "register": []},
+        {"partOfSpeech": "verb", "translation": "ударить; попасть", "examples": [{"en": "I caught him one in the eye", "ru": "я подставил ему синяк под глазом"}], "register": []}
+      ],
+      "source_anchor": "Muller article catch, verb senses 6 and 8",
+      "reason": "Both are distinct source constructions not represented by the current meanings and fit the existing schema."
+    }
+  ],
+  "keep_current": [
+    {"word": "cut", "reason": "Complete standalone article coverage is structurally adequate; no source-confirmed move or omission requiring repair."},
+    {"word": "run", "reason": "Canonical record preserves the separate senses and phrase inventory; apparent repetition is source sense structure, not a safe merge."},
+    {"word": "country", "reason": "Canonical meanings map to all eight source noun/attributive senses; no structural loss found."},
+    {"word": "season", "reason": "Canonical record maps the six noun and five verb source senses; omitted idiomatic coverage is optional, not a structural defect."},
+    {"word": "thank", "reason": "Noun/preposition/verb structure matches the isolated source article; phrase duplication is useful lookup coverage."},
+    {"word": "full-time", "reason": "Current adjective/adverb split is the correct schema representation; source article is not a structural expansion case."},
+    {"word": "air", "reason": "Current noun, attributive adjective, and verb meanings preserve the source article's distinct constructions; no loss requiring structural edit."},
+    {"word": "line-up", "reason": "Current three noun meanings preserve the source construction distinctions; no confirmed omitted structural block."},
+    {"word": "within", "reason": "Current preposition, adverb, and noun meanings exactly cover the isolated article."},
+    {"word": "post", "reason": "Current meanings preserve the three homonymous source articles within one canonical record without a safe schema-level split; no source-backed destructive edit."},
+    {"word": "social", "reason": "Current adjective/noun senses and social welfare phrase preserve the relevant source structures; no mandatory structural repair."}
+  ],
+  "rejected": [],
+  "unresolved": [],
+  "metrics": {
+    "cases_requested": 15,
+    "cases_checked": 15,
+    "changes_count": 4,
+    "keep_current_count": 11,
+    "rejected_count": 0,
+    "unresolved_count": 0,
+    "every_case_exactly_once": true,
+    "canonical_modified": false
+  }
+}

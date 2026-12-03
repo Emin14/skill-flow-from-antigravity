@@ -1,0 +1,141 @@
+{
+  "model_route": "parent_model_direct_audit",
+  "words": [
+    "just",
+    "like",
+    "about",
+    "out",
+    "what",
+    "when",
+    "more",
+    "up",
+    "who",
+    "their",
+    "there",
+    "her",
+    "which",
+    "time",
+    "get",
+    "would",
+    "she",
+    "new",
+    "no",
+    "people"
+  ],
+  "findings": [
+    {
+      "word": "out",
+      "path": "phrases[5]",
+      "decision": "review_required",
+      "before": {
+        "phrase": "to fill out",
+        "partOfSpeech": "verb",
+        "translation": "заполнять(ся), расширять(ся)"
+      },
+      "after": null,
+      "reason": "The construction is source-confirmed inside meaning 2 and is also stored as a phrase. The project policy treats duplicate storage between meanings[].examples and phrases[] as unresolved until representation policy is explicit; do not delete either copy in this audit.",
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": 124381,
+        "quote": "2. adv ... to fill out а) заполнять(ся); б) расширять(ся)"
+      }
+    },
+    {
+      "word": "get",
+      "path": "meanings[3].examples",
+      "decision": "review_required",
+      "before": [
+        {
+          "en": "I get letters every day",
+          "ru": "я получаю письма каждый день"
+        },
+        {
+          "en": "to get leave",
+          "ru": "получить, взять отпуск"
+        },
+        {
+          "en": "to get singing lessons",
+          "ru": "брать уроки пения"
+        }
+      ],
+      "after": [],
+      "reason": "These three examples are exact duplicates of examples already retained in meanings[0]. The source has a separate numbered sense for receiving/taking, so removing the duplicated list is a structural representation decision rather than an automatic deletion; the source article must be adjudicated before changing it.",
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": 75522,
+        "quote": "get ... 1) получать; доставать, добывать ... 4) получать; брать; I get letters every day ... to get leave ... to get singing lessons"
+      }
+    },
+    {
+      "word": "get",
+      "path": "meanings[4]",
+      "decision": "review_required",
+      "before": {
+        "id": 5,
+        "partOfSpeech": "verb",
+        "translation": "сесть, попасть (на поезд и т. п.)",
+        "examples": [
+          {
+            "en": "We must get the next train.",
+            "ru": "нам надо сесть на следующий поезд"
+          }
+        ]
+      },
+      "after": null,
+      "reason": "This meaning is an exact duplicate of meanings[2], including translation and example. The source article shows the train sense once; removing the duplicate requires an ID-renumbering/structural decision, so it is deferred rather than silently applied.",
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": 75522,
+        "quote": "get ... 5) сесть, попасть (на поезд и т. п.)"
+      }
+    },
+    {
+      "word": "new",
+      "path": "meanings[9].examples[0]",
+      "decision": "accept_candidate",
+      "before": {
+        "en": "We bought some new-laid eggs.",
+        "ru": "Мы купили несколько свежеснесённых яиц.",
+        "origin": "generated"
+      },
+      "after": null,
+      "reason": "The example uses new-laid as a compound attributive adjective, not the standalone adverb sense recorded in meanings[9]. The source explicitly limits standalone adverbial new to old usage and compounds; removing this misplaced example preserves the source-backed adverb sense without generating a replacement.",
+      "source": {
+        "file": "tmp/muller_full_text.txt",
+        "line": 118112,
+        "quote": "2. adv уст. (в современном употреблении т. в. в сложных словах) 1) недавно, только что 2) заново"
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "word": "out",
+      "path": "phrases[5]",
+      "blocker": "Duplicate source-backed representation between meanings[1].examples and phrases[5]; project policy for duplicate lookup paths is not explicit."
+    },
+    {
+      "word": "get",
+      "path": "meanings[3].examples",
+      "blocker": "Exact duplicate examples occur in a distinct source-numbered sense; deletion would alter sense representation and needs structural adjudication."
+    },
+    {
+      "word": "get",
+      "path": "meanings[4]",
+      "blocker": "Exact duplicate meaning object; removing it requires structural cleanup and ID renumbering."
+    }
+  ],
+  "metrics": {
+    "records_requested": 20,
+    "records_audited": 20,
+    "distinct_words_audited": 20,
+    "keep_current_records": 16,
+    "records_with_findings": 4,
+    "accept_candidate_count": 1,
+    "review_required_count": 3,
+    "unresolved_count": 3,
+    "canonical_modified": false,
+    "source_file": "tmp/muller_full_text.txt",
+    "canonical_file": "src/data/oxford_5000.json",
+    "input_file": "dictionary_audit_cycles/recheck_first500_2026-11-24/batch_03/input.json"
+  }
+}

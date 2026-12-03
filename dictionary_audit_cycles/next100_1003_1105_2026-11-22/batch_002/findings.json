@@ -1,0 +1,307 @@
+{
+  "batch": 2,
+  "words_reviewed": [
+    "planning", "professor", "sit", "trip", "associated", "basic", "captain", "carry", "crime", "effective",
+    "explain", "fully", "highly", "male", "plant", "reality", "spot", "winter", "worse", "advice"
+  ],
+  "findings": [
+    {
+      "word": "planning",
+      "path": "meanings[0].primary",
+      "before": "true",
+      "after": "true",
+      "decision": "keep_current",
+      "confidence": "high",
+      "reason": "Отдельной статьи planning в источнике нет; запись проверена как производная форма, дефектов по имеющимся данным не подтверждено.",
+      "source_quote": "no standalone headword match in the extracted text",
+      "source_page": null
+    },
+    {
+      "word": "professor",
+      "path": "meanings[1].primary",
+      "before": "true",
+      "after": "false",
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "В записи три значения помечены primary, но источник даёт одну статью с последовательными значениями; главным должно оставаться первое учебное значение.",
+      "source_quote": "professor ... n 1) профессор (университета) 2) амер. преподаватель (университета) 3) исповедующий (религию)",
+      "source_page": 630
+    },
+    {
+      "word": "professor",
+      "path": "meanings[2].primary",
+      "before": "true",
+      "after": "false",
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "В записи три значения помечены primary; значение 3 не является главным учебным значением.",
+      "source_quote": "professor ... n 1) профессор (университета) 2) амер. преподаватель (университета) 3) исповедующий (религию)",
+      "source_page": 630
+    },
+    {
+      "word": "sit",
+      "path": "meanings[1].primary",
+      "before": "true",
+      "after": "false",
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "В canonical пять значений помечены primary; источник перечисляет значения без такого статуса. Главным должно быть первое базовое значение.",
+      "source_quote": "sit ... v (sat) 1) сидеть; ... 2) сажать, усаживать",
+      "source_page": 740
+    },
+    {
+      "word": "sit",
+      "path": "meanings[3].primary",
+      "before": "true",
+      "after": "false",
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "Второе основное значение уже покрывает базовую запись; primary ошибочно выставлен у дополнительных значений.",
+      "source_quote": "sit ... 4) сажать на яйца (птицу)",
+      "source_page": 740
+    },
+    {
+      "word": "sit",
+      "path": "phrases[0].register",
+      "before": "[\"устаревшее\"]",
+      "after": "[]",
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "Источник не помечает sit back как устаревшее; регистр в canonical не подтверждён источником.",
+      "source_quote": "¬ ~ back а) откидываться (на спинку стула и т. п.); б) бездельничать",
+      "source_page": 740
+    },
+    {
+      "word": "trip",
+      "path": "meanings[1].primary",
+      "before": "true",
+      "after": "false",
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "Два значения помечены primary; главным учебным является первое значение journey/trip.",
+      "source_quote": "trip ... 1. n 1) путешествие; поездка, экскурсия, рейс 2) спотыкание, падение",
+      "source_page": 846
+    },
+    {
+      "word": "associated",
+      "path": "meanings[1].primary",
+      "before": "true",
+      "after": "false",
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "Оба adjective-значения помечены primary; источник даёт первое общее значение как базовое, а military example — как второе.",
+      "source_quote": "associated ... 2. a 1) связанный; объединённый 2) действующий совместно; взаимодействующий; ~ arms воен.",
+      "source_page": 53
+    },
+    {
+      "word": "basic",
+      "path": "meanings[1].primary",
+      "before": "true",
+      "after": "false",
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "Значение basic в химии не должно быть primary одновременно с общеупотребительным значением.",
+      "source_quote": "basic ... a 1) основной ... 2) хим. основный",
+      "source_page": 70
+    },
+    {
+      "word": "captain",
+      "path": "meanings[1].primary",
+      "before": "true",
+      "after": "false",
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "Несколько значений помечены primary; источник даёт одно базовое значение captain как руководитель/магнат.",
+      "source_quote": "captain ... 1. n 1) руководитель; магнат; ... 2) спорт. капитан команды",
+      "source_page": 122
+    },
+    {
+      "word": "carry",
+      "path": "meanings[8].translation",
+      "before": "передавать (по, телевидению)",
+      "after": "передавать (по радио, телевидению)",
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "В русском переводе пропущено слово «радио», хотя источник явно указывает оба канала передачи; это OCR/редакционная ошибка.",
+      "source_quote": "9) передавать (по радио, телевидению)",
+      "source_page": 125
+    },
+    {
+      "word": "crime",
+      "path": "meanings[1].primary",
+      "before": "true",
+      "after": "false",
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "Все три значения помечены primary; главным должно быть первое общеупотребительное значение.",
+      "source_quote": "crime ... 1. n 1) преступление; злодеяние ... 2) преступность 2. v воен.",
+      "source_page": 192
+    },
+    {
+      "word": "effective",
+      "path": "meanings[1].primary",
+      "before": "true",
+      "after": "false",
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "Основное общее adjective-значение единственное primary; effectful/impressive — отдельное вторичное значение.",
+      "source_quote": "effective ... 1. a 1) действительный, эффективный, результативный 2) эффектный",
+      "source_page": 266
+    },
+    {
+      "word": "explain",
+      "path": "meanings[1].primary",
+      "before": "true",
+      "after": "false",
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "Оба значения помечены primary; первое является базовым учебным значением.",
+      "source_quote": "explain ... v 1) объяснять, толковать (значение) 2) оправдывать, объяснять (поведение)",
+      "source_page": 288
+    },
+    {
+      "word": "highly",
+      "path": "meanings[1].primary",
+      "before": "true",
+      "after": "false",
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "Четыре значения помечены primary; главным является первое общее значение.",
+      "source_quote": "highly ... adv 1) очень, весьма, чрезвычайно, сильно 2) благоприятно; благосклонно",
+      "source_page": 383
+    },
+    {
+      "word": "male",
+      "path": "meanings[1].primary",
+      "before": "true",
+      "after": "false",
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "Все четыре значения помечены primary; главным должно быть первое noun-значение.",
+      "source_quote": "male ... 1. n 1) мужчина 2) самец 2. a 1) мужской",
+      "source_page": 489
+    },
+    {
+      "word": "plant",
+      "path": "meanings",
+      "before": "[18 meaning objects including plant I and plant II]",
+      "after": "разделить на отдельные статьи plant I и plant II с сохранением source ownership",
+      "decision": "review_required",
+      "confidence": "high",
+      "reason": "Источник содержит две отдельные статьи plant I (растение/глагольные значения) и plant II (завод/оборудование). Canonical объединяет их в один массив meanings; точечная правка небезопасна, требуется структурное разделение.",
+      "source_quote": "plant I ... 1. n ... 2. v ... ¬ ~ on ... ~ out ...; plant II ... n 1) завод, фабрика ... 2) оборудование ... 3) агрегат",
+      "source_page": 605
+    },
+    {
+      "word": "reality",
+      "path": "meanings[1].primary",
+      "before": "true",
+      "after": "false",
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "Все четыре значения помечены primary; главным должно быть первое общеупотребительное значение.",
+      "source_quote": "reality ... n 1) действительность, реальность; нечто реальное ... 2) истинность",
+      "source_page": 659
+    },
+    {
+      "word": "spot",
+      "path": "meanings[5]",
+      "before": "{\"translation\":\"позор, пятно\",\"examples\":[{\"en\":\"without a spot on his reputation\",\"ru\":\"с незапятнанной репутацией\"}]} ",
+      "after": "удалить как точный дубль meanings[2] после редакторской проверки индексов",
+      "decision": "review_required",
+      "confidence": "high",
+      "reason": "В canonical два полностью одинаковых значения и одинаковый пример; источник даёт этот sense один раз. Удаление элемента требует структурной правки с перенумерацией.",
+      "source_quote": "3) позор, пятно; without a ~ on his reputation с незапятнанной репутацией",
+      "source_page": 765
+    },
+    {
+      "word": "spot",
+      "path": "phrases[1].partOfSpeech",
+      "before": "noun",
+      "after": "adverbial phrase",
+      "decision": "review_required",
+      "confidence": "medium",
+      "reason": "on the spot — предложная/наречная конструкция, а не noun phrase; текущая POS-разметка не отражает конструкцию. Требуется сверка с допустимым POS-списком проекта.",
+      "source_quote": "on the ~ а) на месте (события и т. п.)",
+      "source_page": 765
+    },
+    {
+      "word": "winter",
+      "path": "meanings[2].partOfSpeech",
+      "before": "noun",
+      "after": "adjective",
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "Источник прямо маркирует значения winter со значением определения как attr.; canonical ошибочно хранит их как noun.",
+      "source_quote": "winter ... 1. n 1) зима ... 3) attr. зимний 4) attr. озимый",
+      "source_page": 910
+    },
+    {
+      "word": "winter",
+      "path": "meanings[3].partOfSpeech",
+      "before": "noun",
+      "after": "adjective",
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "Источник прямо маркирует второе attributive значение как attr.; canonical ошибочно хранит его как noun.",
+      "source_quote": "winter ... 3) attr. зимний 4) attr. озимый",
+      "source_page": 910
+    },
+    {
+      "word": "worse",
+      "path": "meanings[1].translation",
+      "before": "(сравн. ст. от badly) хуже; сильнее",
+      "after": "(сравн. ст. от badly) хуже; сильнее",
+      "decision": "keep_current",
+      "confidence": "high",
+      "reason": "Латинское badly является частью грамматической пометы, а не ошибкой перевода; источник содержит ту же формулу.",
+      "source_quote": "2. adv (сравн. ст. от badly) хуже; сильнее",
+      "source_page": 915
+    },
+    {
+      "word": "advice",
+      "path": "meanings[1].primary",
+      "before": "true",
+      "after": "false",
+      "decision": "accept_candidate",
+      "confidence": "high",
+      "reason": "Все четыре значения помечены primary; главным должно быть первое общеупотребительное значение.",
+      "source_quote": "advice ... n 1) совет ... 2) консультация (юриста, врача)",
+      "source_page": 25
+    }
+  ],
+  "structural": [
+    {
+      "word": "plant",
+      "issue": "Смешаны два самостоятельных омонимичных источниковых заголовка plant I и plant II.",
+      "why_structural": "Нужно разделить article ownership, meanings, primary и порядок идентификаторов; точечное удаление/перемещение может потерять или присвоить неверной статье значения plant II."
+    },
+    {
+      "word": "spot",
+      "issue": "В canonical продублированы meaning 3 и его пример в meanings[2] и meanings[5].",
+      "why_structural": "Удаление дубликата требует безопасного удаления объекта и проверки перенумерации, а не замены одной строки."
+    }
+  ],
+  "word_verdicts": [
+    {"word":"planning","verdict":"ok","note":"Производная форма; отдельной статьи нет, дефектов не подтверждено."},
+    {"word":"professor","verdict":"text_fix","note":"Снять лишние primary у meanings[1] и meanings[2]."},
+    {"word":"sit","verdict":"text_fix","note":"Снять лишние primary; убрать неподтверждённый регистр у sit back."},
+    {"word":"trip","verdict":"text_fix","note":"Снять лишний primary у meanings[1]."},
+    {"word":"associated","verdict":"text_fix","note":"Снять лишний primary у meanings[1]."},
+    {"word":"basic","verdict":"text_fix","note":"Снять лишний primary у химического значения."},
+    {"word":"captain","verdict":"text_fix","note":"Снять лишние primary у вторичных значений."},
+    {"word":"carry","verdict":"text_fix","note":"Исправить пропуск «радио» в переводе."},
+    {"word":"crime","verdict":"text_fix","note":"Снять лишние primary у meanings[1] и meanings[2]."},
+    {"word":"effective","verdict":"text_fix","note":"Снять лишний primary у meanings[1]."},
+    {"word":"explain","verdict":"text_fix","note":"Снять лишний primary у meanings[1]."},
+    {"word":"fully","verdict":"ok","note":"Статья и пример соответствуют источнику; пустых meanings не исправлять."},
+    {"word":"highly","verdict":"text_fix","note":"Снять лишние primary у meanings[1], [2], [3]."},
+    {"word":"male","verdict":"text_fix","note":"Снять лишние primary у вторичных значений."},
+    {"word":"plant","verdict":"structural","note":"Разделить plant I и plant II."},
+    {"word":"reality","verdict":"text_fix","note":"Снять лишние primary у meanings[1], [2], [3]."},
+    {"word":"spot","verdict":"structural","note":"Проверить и удалить точный дубль; отдельно пересмотреть POS фраз on the spot."},
+    {"word":"winter","verdict":"text_fix","note":"Исправить POS attr. meanings на adjective."},
+    {"word":"worse","verdict":"ok","note":"Грамматическая помета совпадает с источником; латинское badly не дефект."},
+    {"word":"advice","verdict":"text_fix","note":"Снять лишние primary у meanings[1], [2], [3]."}
+  ]
+}
