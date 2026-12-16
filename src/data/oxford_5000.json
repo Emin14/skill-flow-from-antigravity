@@ -170349,8 +170349,8 @@
     "meanings": [
       {
         "id": 1,
-        "partOfSpeech": "pronoun",
-        "translation": "его, её (о неодушевлённых предметах и животных)",
+        "partOfSpeech": "determiner",
+        "translation": "его, её, свой (о неодушевлённых предметах, организациях и животных)",
         "examples": [
           {
             "en": "the cat washed its face",
@@ -172894,62 +172894,6 @@
     },
     "meanings": [
       {
-        "partOfSpeech": "adjective",
-        "translation": "справедливый, беспристрастный",
-        "examples": [
-          {
-            "en": "a just decision",
-            "ru": "справедливое решение"
-          }
-        ],
-        "register": [],
-        "id": 1,
-        "primary": true
-      },
-      {
-        "partOfSpeech": "adjective",
-        "translation": "обоснованный; имеющий основания; заслуженный",
-        "examples": [
-          {
-            "en": "just fear",
-            "ru": "справедливое опасение"
-          },
-          {
-            "en": "a just reward",
-            "ru": "заслуженная награда"
-          }
-        ],
-        "register": [],
-        "id": 2,
-        "primary": true
-      },
-      {
-        "partOfSpeech": "adjective",
-        "translation": "верный, точный",
-        "examples": [
-          {
-            "en": "just proportion",
-            "ru": "верное соотношение, правильная пропорция"
-          }
-        ],
-        "register": [],
-        "id": 3,
-        "primary": true
-      },
-      {
-        "partOfSpeech": "adverb",
-        "translation": "точно, как раз, именно",
-        "examples": [
-          {
-            "en": "just what I needed",
-            "ru": "как раз то, что мне было нужно"
-          }
-        ],
-        "register": [],
-        "id": 4,
-        "primary": true
-      },
-      {
         "partOfSpeech": "adverb",
         "translation": "только что",
         "examples": [
@@ -172978,15 +172922,71 @@
       },
       {
         "partOfSpeech": "adverb",
+        "translation": "точно, как раз, именно",
+        "examples": [
+          {
+            "en": "just what I needed",
+            "ru": "как раз то, что мне было нужно"
+          }
+        ],
+        "register": [],
+        "id": 4,
+        "primary": true
+      },
+      {
+        "partOfSpeech": "adverb",
         "translation": "едва",
         "examples": [
           {
             "en": "I just caught the train",
-            "ru": "я едва, еле-еле поспел на поезд"
+            "ru": "я едва, еле-еле успел на поезд"
           }
         ],
         "register": [],
         "id": 7,
+        "primary": true
+      },
+      {
+        "partOfSpeech": "adjective",
+        "translation": "справедливый, беспристрастный",
+        "examples": [
+          {
+            "en": "a just decision",
+            "ru": "справедливое решение"
+          }
+        ],
+        "register": [],
+        "id": 1,
+        "primary": true
+      },
+      {
+        "partOfSpeech": "adjective",
+        "translation": "обоснованный; имеющий основания; заслуженный",
+        "examples": [
+          {
+            "en": "just fear",
+            "ru": "обоснованное опасение"
+          },
+          {
+            "en": "a just reward",
+            "ru": "заслуженная награда"
+          }
+        ],
+        "register": [],
+        "id": 2,
+        "primary": true
+      },
+      {
+        "partOfSpeech": "adjective",
+        "translation": "верный, точный",
+        "examples": [
+          {
+            "en": "just proportion",
+            "ru": "верное соотношение, правильная пропорция"
+          }
+        ],
+        "register": [],
+        "id": 3,
         "primary": true
       }
     ],
@@ -173012,7 +173012,7 @@
       {
         "phrase": "just now",
         "partOfSpeech": "adverb",
-        "translation": "сейчас",
+        "translation": "только что; сейчас",
         "examples": [],
         "register": [],
         "id": 3
@@ -224121,7 +224121,7 @@
       {
         "id": 1,
         "partOfSpeech": "determiner",
-        "translation": "наш, наша, наше, наши (притяжательный детерминатив; ср. ours для самостоятельного употребления)",
+        "translation": "наш, наша, наше, наши (притяжательное определяющее слово перед существительным; ср. ours для самостоятельного употребления)",
         "register": [],
         "examples": [
           {
@@ -339226,7 +339226,7 @@
     "meanings": [
       {
         "partOfSpeech": "noun",
-        "translation": "благодарность",
+        "translation": "благодарность (в устойчивых выражениях)",
         "examples": [
           {
             "en": "thanks",
@@ -339242,7 +339242,7 @@
           },
           {
             "en": "to return thanks",
-            "ru": "прочитать молитву (до или после еды)"
+            "ru": "выразить благодарность; воздать благодарность"
           },
           {
             "en": "thank goodness (or God, heaven)",
@@ -339348,7 +339348,7 @@
       {
         "id": 1,
         "partOfSpeech": "noun",
-        "translation": "(обычно во мн. ч.) благодарность",
+        "translation": "(обычно во мн. ч.) благодарность; спасибо",
         "examples": [
           {
             "en": "many thanks",
@@ -339372,38 +339372,9 @@
       },
       {
         "id": 2,
-        "partOfSpeech": "noun",
-        "translation": "благодаря",
+        "partOfSpeech": "preposition",
+        "translation": "благодаря (кому-либо, чему-либо)",
         "examples": [],
-        "register": [],
-        "primary": true
-      },
-      {
-        "id": 3,
-        "partOfSpeech": "verb",
-        "translation": "благодарить",
-        "examples": [
-          {
-            "en": "thank you",
-            "ru": "благодарю"
-          },
-          {
-            "en": "thank you ever so much",
-            "ru": "очень вам благодарен"
-          },
-          {
-            "en": "thank you for nothing!",
-            "ru": "спасибо и на том! (иронически, в ответ на отказ)"
-          },
-          {
-            "en": "you may thank yourself for that",
-            "ru": "вы сами в этом виноваты"
-          },
-          {
-            "en": "I'll thank you to mind your own business",
-            "ru": "я бы предпочёл обойтись без ваших советов (или помощи)"
-          }
-        ],
         "register": [],
         "primary": true
       }
@@ -377074,11 +377045,15 @@
       {
         "id": 1,
         "partOfSpeech": "verb",
-        "translation": "вспомогательный глагол; служит для образования будущего в прошедшем во 2 и 3 лице",
+        "translation": "вспомогательный глагол в условных и гипотетических конструкциях; было бы",
         "examples": [
           {
-            "en": "he told us he would come at two",
-            "ru": "он сказал нам, что придёт в два часа"
+            "en": "it would be better",
+            "ru": "было бы лучше"
+          },
+          {
+            "en": "I would help if I could",
+            "ru": "я бы помог, если бы мог"
           }
         ],
         "register": [],
@@ -377087,11 +377062,15 @@
       {
         "id": 2,
         "partOfSpeech": "verb",
-        "translation": "вспомогательный глагол; служит для образования условного наклонения",
+        "translation": "вспомогательный глагол для выражения будущего в прошедшем; также предположение или вероятный вывод",
         "examples": [
           {
-            "en": "it would be better",
-            "ru": "было бы лучше"
+            "en": "he told us he would come at two",
+            "ru": "он сказал нам, что придёт в два часа"
+          },
+          {
+            "en": "that would be his house",
+            "ru": "вероятно, это его дом"
           }
         ],
         "register": [],
@@ -377100,11 +377079,19 @@
       {
         "id": 3,
         "partOfSpeech": "verb",
-        "translation": "служебный глагол, выражающий привычное действие, относящееся к прошедшему времени",
+        "translation": "модальный глагол в вежливых просьбах, предложениях и выражениях желания или предпочтения",
         "examples": [
           {
-            "en": "he would stand for hours watching the machine work",
-            "ru": "он, бывало, целыми часами наблюдал за работой машины"
+            "en": "would you help me, please?",
+            "ru": "не могли бы вы мне помочь?"
+          },
+          {
+            "en": "I would like some coffee",
+            "ru": "я бы хотел кофе"
+          },
+          {
+            "en": "I would rather stay at home",
+            "ru": "я бы предпочёл остаться дома"
           }
         ],
         "register": [],
@@ -377113,31 +377100,15 @@
       {
         "id": 4,
         "partOfSpeech": "verb",
-        "translation": "модальный глагол, выражающий: упорство, настойчивость; желание; вероятность; вежливую просьбу",
+        "translation": "модальный глагол, выражающий привычное действие в прошлом; иногда — настойчивость или нежелание",
         "examples": [
           {
-            "en": "come when you would",
-            "ru": "приходите, когда захотите"
+            "en": "he would stand for hours watching the machine work",
+            "ru": "он бывало целыми часами наблюдал за работой машины"
           },
           {
             "en": "I warned you, but you would do it",
-            "ru": "я предостерегал вас, но вы непременно хотели поступить так"
-          },
-          {
-            "en": "would I were a child",
-            "ru": "хотел бы я снова стать ребёнком"
-          },
-          {
-            "en": "I would rather (or sooner), I would just as soon",
-            "ru": "я бы предпочёл"
-          },
-          {
-            "en": "that would be his house",
-            "ru": "это, вероятно, его дом"
-          },
-          {
-            "en": "would you help me, please?",
-            "ru": "не поможете ли вы мне?"
+            "ru": "я предупреждал вас, но вы всё равно настояли на своём"
           }
         ],
         "register": [],
