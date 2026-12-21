@@ -1,3 +1,4 @@
+import { denyUnauthorizedApi } from '@/shared/lib/owner-access';
 import { NextResponse } from 'next/server';
 import { prisma } from '@/shared/lib/prisma';
 import { CEFRLevel, getOxfordDictionary, SessionWordCard } from '@/entities/english';
@@ -9,6 +10,8 @@ export const dynamic = 'force-dynamic';
 const CEFR_ORDER: readonly CEFRLevel[] = ['A1', 'A2', 'B1', 'B2', 'C1'];
 
 export async function GET(request: Request) {
+  const denial = await denyUnauthorizedApi();
+  if (denial) return denial;
   try {
     const { searchParams } = new URL(request.url);
     const count = parseInt(searchParams.get('count') || '5', 10);

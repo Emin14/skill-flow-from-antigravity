@@ -1,3 +1,4 @@
+import { denyUnauthorizedApi } from '@/shared/lib/owner-access';
 import { NextResponse } from 'next/server';
 import { prisma } from '@/shared/lib/prisma';
 import { EnglishSettingsConfig } from '@/entities/english/model/types';
@@ -5,6 +6,8 @@ import { EnglishSettingsConfig } from '@/entities/english/model/types';
 export const dynamic = 'force-dynamic';
 
 export async function GET() {
+  const denial = await denyUnauthorizedApi();
+  if (denial) return denial;
   try {
     let settings = await prisma.englishSettings.findUnique({
       where: { id: 'default' },
@@ -39,6 +42,8 @@ export async function GET() {
 }
 
 export async function PUT(req: Request) {
+  const denial = await denyUnauthorizedApi(true);
+  if (denial) return denial;
   try {
     const body = await req.json();
 

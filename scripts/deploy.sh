@@ -12,7 +12,7 @@ set -euo pipefail
 cd /opt/skillflow
 
 BACKUP_SCRIPT=/opt/skillflow/scripts/backup-db.sh
-APP_URL=http://127.0.0.1:3000/
+APP_URL=http://127.0.0.1:3000/api/auth/health
 
 # --- 1. Бэкап ДО любых изменений схемы -------------------------------------
 # Провал бэкапа останавливает деплой: без точки отката миграции не применяем.

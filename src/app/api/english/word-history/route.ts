@@ -1,9 +1,12 @@
+import { denyUnauthorizedApi } from '@/shared/lib/owner-access';
 import { NextResponse } from 'next/server';
 import { prisma } from '@/shared/lib/prisma';
 
 export const dynamic = 'force-dynamic';
 
 export async function GET(req: Request) {
+  const denial = await denyUnauthorizedApi();
+  if (denial) return denial;
   try {
     const { searchParams } = new URL(req.url);
     const wordId = searchParams.get('wordId');

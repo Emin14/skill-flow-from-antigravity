@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useEffect } from 'react';
+import { useRouter } from 'next/navigation';
 import { Card, Typography, Button } from '@/shared/ui';
 
 export default function GlobalError({
@@ -10,6 +11,7 @@ export default function GlobalError({
   error: Error & { digest?: string };
   reset: () => void;
 }) {
+  const router = useRouter();
   useEffect(() => {
     console.error('Unhandled runtime error:', error);
   }, [error]);
@@ -28,7 +30,7 @@ export default function GlobalError({
           <Button variant="primary" onClick={() => reset()}>
             🔄 Попробовать снова
           </Button>
-          <Button variant="secondary" onClick={() => (window.location.href = '/')}>
+          <Button variant="secondary" onClick={() => router.push('/')}>
             🏠 На главную
           </Button>
         </div>

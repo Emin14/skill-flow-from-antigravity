@@ -1,3 +1,4 @@
+import { denyUnauthorizedApi } from '@/shared/lib/owner-access';
 import { NextResponse } from 'next/server';
 import { prisma } from '@/shared/lib/prisma';
 import { getTodayStr } from '@/shared/lib/dateUtils';
@@ -14,6 +15,8 @@ interface ReviewBody {
 const VALID_RATINGS: ReviewRating[] = ['again', 'hard', 'good', 'easy', 'already_know'];
 
 export async function POST(req: Request) {
+  const denial = await denyUnauthorizedApi(true);
+  if (denial) return denial;
   try {
     const body: ReviewBody = await req.json();
     const { wordId, rating } = body;

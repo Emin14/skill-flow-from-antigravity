@@ -1,3 +1,4 @@
+import { denyUnauthorizedApi } from '@/shared/lib/owner-access';
 import { NextResponse } from 'next/server';
 import { z } from 'zod';
 import { prismaBacklogTopicRepository } from '@/entities/backlog/api/prisma-backlog-topic.repository';
@@ -17,20 +18,28 @@ function errorResponse(error: unknown) {
   return NextResponse.json({ error: 'Не удалось сохранить или загрузить темы' }, { status: 500 });
 }
 export async function GET() {
+  const denial = await denyUnauthorizedApi();
+  if (denial) return denial;
   try { return NextResponse.json(await prismaBacklogTopicRepository.getAll()); }
   catch (error) { return errorResponse(error); }
 }
 export async function POST(request: Request) {
+  const denial = await denyUnauthorizedApi(true);
+  if (denial) return denial;
   try { return NextResponse.json(await prismaBacklogTopicRepository.create(topicSchema.parse(await request.json())), { status: 201 }); }
   catch (error) { return errorResponse(error); }
 }
 export async function PUT(request: Request) {
+  const denial = await denyUnauthorizedApi(true);
+  if (denial) return denial;
   try {
     const { id, ...data } = topicSchema.extend({ id: z.string().min(1) }).parse(await request.json());
     return NextResponse.json(await prismaBacklogTopicRepository.update(id, data));
   } catch (error) { return errorResponse(error); }
 }
 export async function DELETE(request: Request) {
+  const denial = await denyUnauthorizedApi(true);
+  if (denial) return denial;
   try {
     const id = new URL(request.url).searchParams.get('id');
     if (!id) return NextResponse.json({ error: 'Не указан идентификатор темы' }, { status: 400 });
