@@ -1,0 +1,25 @@
+.screen {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 1.25rem;
+  color: #eef2ff;
+  background: #101525;
+}
+
+.card {
+  width: min(100%, 24rem);
+  padding: 1.5rem;
+  border: 1px solid #49546e;
+  border-radius: 0.875rem;
+  background: #192136;
+}
+
+.card h1 { margin: 0 0 1.25rem; font-size: 1.45rem; }
+.card form { display: grid; gap: 0.75rem; }
+.card input, .card button { min-height: 2.75rem; padding: 0.55rem 0.8rem; border-radius: 0.45rem; font: inherit; }
+.card input { width: 100%; color: inherit; background: #101525; border: 1px solid #7583a5; }
+.card button { color: #101525; background: #b7c8ff; border: 0; cursor: pointer; font-weight: 650; }
+.card :focus-visible { outline: 2px solid #d5e0ff; outline-offset: 3px; }
+.card small { color: #c9d2ec; }
+.card p[role="alert"] { margin: 0; color: #ffb7bb; }

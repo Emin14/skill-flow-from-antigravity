@@ -1,3 +1,4 @@
+import { denyUnauthorizedApi } from '@/shared/lib/owner-access';
 import { NextResponse } from 'next/server';
 import { prisma } from '@/shared/lib/prisma';
 import { getTodayStr } from '@/shared/lib/dateUtils';
@@ -5,6 +6,8 @@ import { getTodayStr } from '@/shared/lib/dateUtils';
 export const dynamic = 'force-dynamic';
 
 export async function POST(req: Request) {
+  const denial = await denyUnauthorizedApi(true);
+  if (denial) return denial;
   try {
     let clientDate: string | null = null;
     let tzOffsetMinutes: number | null = null;

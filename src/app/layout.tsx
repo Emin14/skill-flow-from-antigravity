@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from 'next';
-import { MainLayout } from '@/widgets/layout/ui/MainLayout';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -30,7 +29,7 @@ export default function RootLayout({
         />
       </head>
       <body style={{ margin: 0, padding: 0, fontFamily: 'system-ui, -apple-system, sans-serif' }}>
-        <MainLayout>{children}</MainLayout>
+        {children}
       </body>
     </html>
   );

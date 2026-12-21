@@ -1,3 +1,4 @@
+import { denyUnauthorizedApi } from '@/shared/lib/owner-access';
 import { NextResponse } from 'next/server';
 import { prisma } from '@/shared/lib/prisma';
 import { getOxfordDictionary } from '@/entities/english';
@@ -5,6 +6,8 @@ import { getOxfordDictionary } from '@/entities/english';
 export const dynamic = 'force-dynamic';
 
 export async function GET(req: Request) {
+  const denial = await denyUnauthorizedApi();
+  if (denial) return denial;
   try {
     const { searchParams } = new URL(req.url);
     const q = (searchParams.get('q') || '').trim().toLowerCase();

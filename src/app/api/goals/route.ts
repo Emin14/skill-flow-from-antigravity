@@ -1,7 +1,10 @@
+import { denyUnauthorizedApi } from '@/shared/lib/owner-access';
 import { NextResponse } from 'next/server';
 import { prismaGoalRepository } from '@/entities/goal/api/prisma-goal.repository';
 
 export async function GET() {
+  const denial = await denyUnauthorizedApi();
+  if (denial) return denial;
   try {
     const goals = await prismaGoalRepository.getAll();
     return NextResponse.json(goals);
@@ -12,6 +15,8 @@ export async function GET() {
 }
 
 export async function POST(request: Request) {
+  const denial = await denyUnauthorizedApi(true);
+  if (denial) return denial;
   try {
     const body = await request.json();
     const created = await prismaGoalRepository.save(body);
@@ -23,6 +28,8 @@ export async function POST(request: Request) {
 }
 
 export async function PUT(request: Request) {
+  const denial = await denyUnauthorizedApi(true);
+  if (denial) return denial;
   try {
     const body = await request.json();
     const { id, ...updates } = body;
@@ -35,6 +42,8 @@ export async function PUT(request: Request) {
 }
 
 export async function DELETE(request: Request) {
+  const denial = await denyUnauthorizedApi(true);
+  if (denial) return denial;
   try {
     const { searchParams } = new URL(request.url);
     const id = searchParams.get('id');

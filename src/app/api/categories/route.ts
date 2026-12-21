@@ -1,7 +1,10 @@
+import { denyUnauthorizedApi } from '@/shared/lib/owner-access';
 import { NextResponse } from 'next/server';
 import { prisma } from '@/shared/lib/prisma';
 
 export async function GET() {
+  const denial = await denyUnauthorizedApi();
+  if (denial) return denial;
   try {
     const categories = await prisma.category.findMany({
       orderBy: { createdAt: 'asc' },
@@ -14,6 +17,8 @@ export async function GET() {
 }
 
 export async function POST(request: Request) {
+  const denial = await denyUnauthorizedApi(true);
+  if (denial) return denial;
   try {
     const body = await request.json();
     const { name, color, excludeFromStats } = body;
@@ -43,6 +48,8 @@ export async function POST(request: Request) {
 }
 
 export async function PUT(request: Request) {
+  const denial = await denyUnauthorizedApi(true);
+  if (denial) return denial;
   try {
     const body = await request.json();
     const { id, name, color, excludeFromStats } = body;
@@ -70,6 +77,8 @@ export async function PUT(request: Request) {
 }
 
 export async function DELETE(request: Request) {
+  const denial = await denyUnauthorizedApi(true);
+  if (denial) return denial;
   try {
     const { searchParams } = new URL(request.url);
     const id = searchParams.get('id');

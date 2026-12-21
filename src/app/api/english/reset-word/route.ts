@@ -1,3 +1,4 @@
+import { denyUnauthorizedApi } from '@/shared/lib/owner-access';
 import { NextResponse } from 'next/server';
 import { prisma } from '@/shared/lib/prisma';
 
@@ -8,6 +9,8 @@ export const dynamic = 'force-dynamic';
  * Progress and review history are both removed so it can re-enter the NEW pool.
  */
 export async function POST(req: Request) {
+  const denial = await denyUnauthorizedApi(true);
+  if (denial) return denial;
   try {
     const body = await req.json().catch(() => null);
     const wordId = typeof body?.wordId === 'string' ? body.wordId.trim() : '';

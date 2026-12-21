@@ -1,3 +1,4 @@
+import { denyUnauthorizedApi } from '@/shared/lib/owner-access';
 import { NextResponse } from 'next/server';
 import { prisma } from '@/shared/lib/prisma';
 import { getTodayStr, formatLocalDateStr } from '@/shared/lib/dateUtils';
@@ -47,6 +48,8 @@ const ALL_CEFR_LEVELS: { level: CEFRLevel; title: string }[] = [
 ];
 
 export async function GET(req: Request) {
+  const denial = await denyUnauthorizedApi();
+  if (denial) return denial;
   const dictionary = getOxfordDictionary();
   const dictionaryMap = getOxfordDictionaryMap();
 
