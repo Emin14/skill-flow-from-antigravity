@@ -80,6 +80,8 @@ export interface OxfordWord {
   cefrLevel: CEFRLevel;
   frequencyRank: number;
   meanings: WordMeaningItem[];
+  /** Необязательная короткая подсказка для запоминания многозначного слова (не значение, не карточка). */
+  memoryHint?: string;
   translations: TranslationMeaning[];
   wordForms: WordForms;
   relatedWords?: RelatedWord[];

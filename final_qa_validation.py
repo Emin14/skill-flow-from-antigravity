@@ -24,6 +24,8 @@ def validate(data):
             errors.append(f'duplicate word: {word}')
         words.add(word)
         assert isinstance(entry.get('meanings'), list) and entry['meanings'], f'{word}: missing meanings'
+        if 'memory_hint' in entry:
+            assert isinstance(entry['memory_hint'], str) and entry['memory_hint'].strip(), f'{word}: invalid memory_hint'
 
         def walk(value, path):
             if isinstance(value, dict):

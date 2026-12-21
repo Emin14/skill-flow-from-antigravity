@@ -45,6 +45,7 @@ interface RawEntry {
     oxford5000?: boolean;
   };
   topics?: string[];
+  memory_hint?: string;
   meanings?: RawMeaning[];
   phrases?: RawPhrase[];
 }
@@ -237,6 +238,7 @@ function buildOxford5000(): OxfordWord[] {
       antonyms: [],
       lists: entry.lists,
       topics: entry.topics || [],
+      memoryHint: typeof entry.memory_hint === 'string' && entry.memory_hint.trim() ? entry.memory_hint.trim() : undefined,
     };
   });
 

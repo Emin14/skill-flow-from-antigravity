@@ -4,7 +4,7 @@ import React, { useState, useRef, useEffect } from 'react';
 import { BaseWordCardProps } from './types';
 import { speakEnglishWord, triggerHapticFeedback } from '@/entities/english';
 import { copyToClipboard } from '@/shared/lib/clipboard';
-import { Volume2, ChevronLeft, ChevronRight, Copy, Check, Layers, Sparkles, ArrowUpRight, X, Eye } from 'lucide-react';
+import { Volume2, ChevronLeft, ChevronRight, Copy, Check, Layers, Sparkles, ArrowUpRight, X, Eye, Lightbulb } from 'lucide-react';
 import styles from './Variant14SegmentedPillCard.module.css';
 
 /**
@@ -469,6 +469,25 @@ export const Variant14SegmentedPillCard: React.FC<BaseWordCardProps> = ({
                 {activeMeaning.translation}
               </div>
             </div>
+
+            {/* Memory hint: one short note for the whole word (shown only after the answer is revealed) */}
+            {currentCard.memoryHint && (
+              <div
+                style={{
+                  display: 'flex',
+                  alignItems: 'flex-start',
+                  gap: '5px',
+                  margin: '4px 0 2px 0',
+                  fontSize: '11.5px',
+                  lineHeight: 1.3,
+                  color: 'var(--color-text-muted)',
+                }}
+                title="Подсказка для запоминания"
+              >
+                <Lightbulb size={11} style={{ flexShrink: 0, marginTop: '2px' }} />
+                <span>{currentCard.memoryHint}</span>
+              </div>
+            )}
 
             {/* Synonyms Section */}
             {activeMeaning.synonyms && activeMeaning.synonyms.length > 0 && (
