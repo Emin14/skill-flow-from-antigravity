@@ -1,0 +1,47 @@
+{
+  "purpose": "parent-approved audit changes; not a final_qa_validation manifest",
+  "changes": [
+    {
+      "word": "set",
+      "path": "meanings[9].register",
+      "before": ["устаревшее"],
+      "after": [],
+      "type": "textual-register-array-edit"
+    },
+    {
+      "word": "under",
+      "path": "meanings[1].translation",
+      "before": "указывает на нахождение под бременем, тяжестью чего-либо под",
+      "after": "указывает на нахождение под бременем, тяжестью чего-либо",
+      "type": "text-edit"
+    },
+    {
+      "word": "last",
+      "path": "meanings[13]",
+      "before": null,
+      "after": {"id": 14, "partOfSpeech": "verb", "translation": "длиться; сохраняться; хватать", "examples": [{"en": "that’ll last me for a week", "ru": "мне хватит этого на неделю"}], "register": []},
+      "type": "source-confirmed-meaning-addition"
+    },
+    {
+      "word": "long",
+      "path": "meanings[19]",
+      "before": null,
+      "after": {"id": 20, "partOfSpeech": "verb", "translation": "стремиться; жаждать; тосковать, томиться (по)", "examples": [], "register": []},
+      "type": "source-confirmed-meaning-addition"
+    },
+    {
+      "word": "face",
+      "path": "phrases[4]",
+      "before": null,
+      "after": {"id": 5, "phrase": "in the face of", "partOfSpeech": "preposition", "translation": "вопреки, наперекор", "examples": [], "register": []},
+      "type": "source-confirmed-phrase-addition"
+    },
+    {
+      "word": "might",
+      "path": "meanings[5]",
+      "before": null,
+      "after": {"id": 6, "partOfSpeech": "noun", "translation": "могущество; сила", "examples": [], "register": []},
+      "type": "source-confirmed-homonym-addition"
+    }
+  ]
+}

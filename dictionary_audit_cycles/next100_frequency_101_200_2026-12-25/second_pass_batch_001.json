@@ -1,0 +1,241 @@
+{
+  "reviewed": [
+    {
+      "dataset_index": 2735,
+      "word": "may",
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:5515-5516",
+      "source_quote": "May [meK] n май; ~ Day Первое мая; may [meK] v (might) мочь",
+      "checks": "Rechecked all 5 meanings, their verb POS labels, translations, 8 examples, register arrays, primary flags, and the be that as it may phrase. The source confirms the modal verb and does not contradict the separate probability, permission, optative, interrogative, or subordinate-clause treatments. The source's May noun article is a different headword; no cross-article addition was made."
+    },
+    {
+      "dataset_index": 2115,
+      "word": "here",
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:4403-4404",
+      "source_quote": "here [hK@] adv 1) здесь, тут 2) сюда; ~ you are! вот, пожалуйста!",
+      "checks": "Rechecked all 5 adverb meanings, translations, 8 examples, registers, primary flags, and article boundary. The source confirms the core locative, directional, and here-you-are uses. The expanded pragmatic and discourse uses are not disproved by this concise article, so no deletion or merge is safe."
+    },
+    {
+      "dataset_index": 2925,
+      "word": "need",
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:5835-5837",
+      "source_quote": "need [ni:d] 1 n надобность, потребность; нужда; be in ~ of нуждаться в чём-л 2 v нуждаться",
+      "checks": "Rechecked all 9 meanings, noun/verb POS labels, translations, 10 examples, registers, primary flags, and article boundary. The source confirms the noun/verb split and core need/in-need construction. The plural, shortage, modal, and other expanded distinctions are not safely adjudicated from the short block. The British register attached to the plural note was not changed because this is a project-level artifact risk, not word-local source evidence."
+    },
+    {
+      "dataset_index": 3596,
+      "word": "really",
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:6909-6910",
+      "source_quote": "really ['rK@lK] adv действительно, в самом деле",
+      "checks": "Rechecked both adverb meanings, translations, 3 examples, registers, primary flags, and article boundary. The source confirms the core adverb and does not disprove the conversational/pragmatic use. No safe correction found."
+    },
+    {
+      "dataset_index": 3788,
+      "word": "right",
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:7166-7171",
+      "source_quote": "right [raKt] 1 adj 1) правильный, верный; you are ~ вы правы; ~ you are! правильно! 2) правый 3) прямой; ~ angle прямой угол 2 n 1) право 2) правая сторона; turn to the ~ поверните направо 3 adv 1) правильно; all ~ хорошо 2) прямо 3) направо",
+      "checks": "Rechecked all 24 meanings, their noun/adjective/adverb/verb POS labels, translations, 33 examples, 9 phrases, registers including scoped nested registers, primary flags, and sequential IDs. The source confirms the principal POS groups and core senses. The expanded political, technical, material-side, military, and phrase inventory cannot be safely reduced or reassigned from this concise article."
+    },
+    {
+      "dataset_index": 1756,
+      "word": "feel",
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:3409-3410",
+      "source_quote": "feel [fÖl] v (felt; felt) 1) чувствовать 2) щупать; прощупывать",
+      "checks": "Rechecked all 7 noun/verb meanings, translations, 8 examples, 5 phrases, registers, primary flags, forms, and article boundary. The source confirms the verb POS, felt forms, and core feel/touch senses. The noun and constructional expansions are not contradicted by the short source block and were preserved."
+    },
+    {
+      "dataset_index": 4935,
+      "word": "work",
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:9080-9081",
+      "source_quote": "work [wÆ:k] 1 n 1) работа; труд 2) произведение 2 v работать; трудиться",
+      "checks": "Rechecked all 32 meanings, noun/verb POS labels, translations, 46 examples, 16 phrases, registers, primary flags, and sequential IDs. The source confirms the core noun/verb article. The expanded constructional and domain senses cannot be safely removed or moved on this short evidence. Suspect register labels tied to plural notes were retained pending project-level handling."
+    },
+    {
+      "dataset_index": 4965,
+      "word": "year",
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:9121-9123",
+      "source_quote": "year [jK@] n год; yearly ...",
+      "checks": "Rechecked both noun meanings, translations, 7 examples, registers, primary flags, and article boundary. The source confirms the noun and year/yearly relationship. The age and plural construction is not safely disproved; no correction made."
+    },
+    {
+      "dataset_index": 435,
+      "word": "being",
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:913-915",
+      "source_quote": "being ['bÖKÎ] n 1) существо 2) бытие, существование",
+      "checks": "Rechecked all 3 noun meanings, translations, 6 examples, registers, primary flags, and article boundary. The source confirms the human-being and existence senses. The current finer distinction for essence/being and the in-being construction was preserved because the concise source does not establish a safe merge."
+    },
+    {
+      "dataset_index": 1133,
+      "word": "day",
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:2379-2381",
+      "source_quote": "day [deK] n день; ~ оff выходной день; the ~ before yesterday позавчера; the ~ after tomorrow",
+      "checks": "Rechecked all 9 noun meanings, translations, 37 examples, 3 phrases, registers including nested example register, primary flags, and article boundary. The source confirms the core day and day-off material. The example 'May D.' under this record is not source-owned by the day article: the source places '~ Day Первое мая' under the separate May noun article. It was not deleted because the confirmed destination is not represented by the modal may record in this batch; this remains an unresolved cross-article contamination mapping."
+    },
+    {
+      "dataset_index": 4563,
+      "word": "too",
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:8435-8436",
+      "source_quote": "too [tü] adv 1) также, тоже; к тому же 2) слишком, чересчур",
+      "checks": "Rechecked all 4 adverb meanings, translations, 7 examples, registers, primary flags, and article boundary. The source confirms the also and excessive-degree senses. The intensifier and emphatic uses are not safely disproved by the compact source block."
+    },
+    {
+      "dataset_index": 427,
+      "word": "before",
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:890-892",
+      "source_quote": "before [bK'fþ] 1 prep перед; до 2 adv 1) впереди 2) раньше; ~ long вскоре; long ~ задолго до 3 conj прежде чем",
+      "checks": "Rechecked all 9 meanings, adverb/preposition/conjunction POS labels, translations, 10 examples, registers, primary flags, and article boundary. The source confirms the three POS groups and core senses. The current separation of forward/preceding constructions is not safe to merge solely from this compressed source wording."
+    },
+    {
+      "dataset_index": 3032,
+      "word": "off",
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:6003-6007",
+      "source_quote": "off [O:f, Áf] 1 prep с, со; от; take the book ~ the table сними книгу со стола 2 adv: hands ~! руки прочь!",
+      "checks": "Rechecked all 28 meanings, adverb/preposition/adjective/noun/verb/interjection POS labels, translations, 35 examples, 4 phrases, registers including technical and regional labels, primary flags, and article boundary. The source confirms the core preposition/adverb uses but is too short to adjudicate the expanded article. No safe change found."
+    },
+    {
+      "dataset_index": 4895,
+      "word": "why",
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:9025-9027",
+      "source_quote": "why [waK] 1 adv почему 2 int да ведь, но ведь",
+      "checks": "Rechecked all 9 meanings, adverb/interjection/noun POS labels, translations, 7 examples, registers, primary flags, and article boundary. The source confirms the adverb and interjection groups. The noun senses are not safely removable from the concise article."
+    },
+    {
+      "dataset_index": 4243,
+      "word": "still",
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:search returned no standalone heading; nearest lexical hit is not a standalone still article",
+      "source_quote": "No standalone 'still [' article was located in tmp/muller_full_text_poppler.txt.",
+      "checks": "Rechecked all 16 meanings, their adjective/noun/verb/adverb POS labels, translations, 15 examples, 2 phrases, registers, primary flags, and article boundary against the live dataset. Because the standalone source article is absent from the extraction, no source-confirmed change is safe."
+    },
+    {
+      "dataset_index": 4406,
+      "word": "take",
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:8221-8224",
+      "source_quote": "take [teKk] v (took; taken) брать; взять; ~ off снимать; ~ out вынимать; ~ care (по)-заботиться; ~ place случаться",
+      "checks": "Rechecked all 35 meanings, verb/noun POS labels, translations, 43 examples, 15 phrases, forms, memory_hint, registers, primary flags, and article boundary. The source confirms the verb, inflections, and several core phrasal constructions. The current example translation 'я поведу её в' is visibly incomplete, but the available source block does not contain that sentence or a destination translation, so it remains unresolved rather than receiving an unsourced repair."
+    },
+    {
+      "dataset_index": 2700,
+      "word": "many",
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:5453-5455",
+      "source_quote": "many ['menK] 1 adj многие; много; how ~? сколько?; as ~ as столько же сколько 2 n: a great ~ множество",
+      "checks": "Rechecked both adjective/noun meanings, translations, 10 examples, 1 phrase, registers, forms, primary flags, and article boundary. The source confirms the POS split and core quantifier/noun uses. No exact source-backed correction was found."
+    },
+    {
+      "dataset_index": 600,
+      "word": "call",
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:1304-1306",
+      "source_quote": "call [kþl] 1 n 1) зов, оклик 2) (телефонный) вызов 3) визит, посещение 2 v 1) звать; окликать 2) называть 3) будить; ~ for ...; ~ on ...; ~ up ...",
+      "checks": "Rechecked all 21 meanings, noun/verb POS labels, translations, 35 examples, 14 phrases, registers, primary flags, and article boundary. The source confirms the core noun/verb senses and phrasal constructions. The expanded call-of-animal, signal, market, and other learner distinctions were preserved because the compact article does not prove them wrong."
+    },
+    {
+      "dataset_index": 2941,
+      "word": "never",
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:5830",
+      "source_quote": "never ['nev@] adv никогда",
+      "checks": "Rechecked all 4 adverb meanings, translations, 8 examples, 1 phrase, registers, primary flags, and article boundary. The source confirms the core adverb. The emphatic and conversational constructions are not disproved by the one-line source article."
+    },
+    {
+      "dataset_index": 2683,
+      "word": "make-up",
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:5388",
+      "source_quote": "make-up ['meKköp] n макияж",
+      "checks": "Rechecked all 6 noun meanings, translations, 5 examples, registers, primary flags, and article boundary. The source confirms the makeup noun and does not provide enough article detail to delete the current printing, character, composition, fiction, or makeup-person senses. No addition or deletion is source-safe."
+    }
+  ],
+  "safe_changes": [],
+  "unresolved": [
+    {
+      "dataset_index": 1133,
+      "word": "day",
+      "type": "cross_article_contamination_mapping",
+      "path": "meanings[6].examples[0]",
+      "detail": "The source assigns '~ Day Первое мая' to the standalone May noun article, while the canonical day record contains 'May D.' / 'Первое мая'. Removing it without creating or confirming the correct May noun destination would discard source-owned content; the current modal may record cannot safely serve as that destination."
+    },
+    {
+      "dataset_index": 4406,
+      "word": "take",
+      "type": "malformed_translation_without_source_replacement",
+      "path": "meanings[9].examples[1].ru",
+      "detail": "The live value 'я поведу её в' is incomplete, but the local Muller block does not contain that example or its destination. A completion such as 'в театр' would be inferred from the English sentence rather than source-confirmed."
+    },
+    {
+      "dataset_index": 4243,
+      "word": "still",
+      "type": "article_boundary",
+      "detail": "No standalone still article is present in tmp/muller_full_text_poppler.txt, so the 16-meaning expanded record cannot be source-adjudicated safely."
+    },
+    {
+      "dataset_index": 3788,
+      "word": "right",
+      "type": "source_coverage_gap",
+      "detail": "The source confirms only the compact core adjective/noun/adverb inventory; the canonical record's 24 meanings, registers, and phrases require a fuller standalone source article for exact structural decisions."
+    },
+    {
+      "dataset_index": 4935,
+      "word": "work",
+      "type": "source_coverage_gap",
+      "detail": "The source confirms the compact core noun/verb article but not the full 32-meaning and 16-phrase inventory. Expanded senses and suspicious plural-related registers remain unresolved."
+    },
+    {
+      "dataset_index": 4406,
+      "word": "take",
+      "type": "source_coverage_gap",
+      "detail": "The source confirms a few core constructions but not the full 35-meaning, 15-phrase record, so no source-backed structural reduction or addition is safe."
+    },
+    {
+      "dataset_index": 2925,
+      "word": "need",
+      "type": "source_coverage_gap",
+      "detail": "The source exposes a compact noun/verb article while the canonical record contains nine meanings and a suspect plural-related register; exact source ownership of the expanded senses is not established."
+    },
+    {
+      "dataset_index": 3032,
+      "word": "off",
+      "type": "source_coverage_gap",
+      "detail": "The source exposes only the core preposition/adverb block; the expanded 28-meaning article cannot be safely rewritten from it."
+    },
+    {
+      "dataset_index": 4895,
+      "word": "why",
+      "type": "source_coverage_gap",
+      "detail": "The source confirms adverb and interjection uses but does not independently settle the two noun meanings or all example ownership."
+    },
+    {
+      "dataset_index": 1756,
+      "word": "feel",
+      "type": "source_coverage_gap",
+      "detail": "The source is a concise verb-only article; the noun meanings and expanded phrase inventory remain unverified against the local source."
+    },
+    {
+      "dataset_index": 1133,
+      "word": "day",
+      "type": "source_coverage_gap",
+      "detail": "The source confirms core day material but not the full nine-meaning article, phrase inventory, or all register assignments."
+    },
+    {
+      "dataset_index": 2683,
+      "word": "make-up",
+      "type": "source_coverage_gap",
+      "detail": "The source provides only the makeup sense; the additional noun meanings cannot be safely deleted or confirmed from this extraction."
+    }
+  ]
+}

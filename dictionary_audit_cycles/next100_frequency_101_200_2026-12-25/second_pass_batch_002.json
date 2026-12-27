@@ -1,0 +1,353 @@
+{
+  "reviewed": [
+    {
+      "dataset_index": 218,
+      "word": "any more",
+      "frequency_rank": 117,
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt: no standalone English article found",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR/contamination"],
+      "source_quote": null,
+      "finding": "The live one-meaning adverb record is internally coherent, but this extraction does not contain a standalone source article for any more. No source-confirmed correction or addition is safe."
+    },
+    {
+      "dataset_index": 2581,
+      "word": "life",
+      "frequency_rank": 118,
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:5353-5354",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR/contamination"],
+      "source_quote": "life [laKf] n жизнь; that’s ~ это жизнь, такова жизнь",
+      "finding": "The source confirms the core noun article and does not establish a safe replacement for the expanded learner senses, phrases, or adjective construction. Distinct current senses were preserved."
+    },
+    {
+      "dataset_index": 3869,
+      "word": "say",
+      "frequency_rank": 119,
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:7479-7480",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR/contamination"],
+      "source_quote": "say [seK] v (said; said) говорить, сказать",
+      "finding": "The source confirms the verb and inflections. It does not independently justify changing the expanded verb, noun, phrase, register, or primary-flag inventory."
+    },
+    {
+      "dataset_index": 4942,
+      "word": "world",
+      "frequency_rank": 120,
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:9266",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR/contamination"],
+      "source_quote": "world [wÆ:ld] 1 n мир; свет 2 adj мировой",
+      "finding": "The source confirms the noun/adjective article boundary, but is too compact to prove deletion or rewriting of the current distinct senses, examples, and register assignment."
+    },
+    {
+      "dataset_index": 1381,
+      "word": "down",
+      "frequency_rank": 121,
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:2899-2901",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR/contamination"],
+      "source_quote": "down I [daUn] 1 adv 1) вниз 2) внизу 2 prep вниз; по\ndown II [daUn] n пух",
+      "finding": "The source confirms the core adverb/preposition and down-noun blocks. It does not safely adjudicate the many constructional senses, phrases, or scoped registers in the live record."
+    },
+    {
+      "dataset_index": 2019,
+      "word": "great",
+      "frequency_rank": 122,
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:4232-4234",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR/contamination"],
+      "source_quote": "great [greKt] adj 1) великий 2) большой; a ~ deal много",
+      "finding": "The source confirms the adjective article and core senses. The compact article does not safely support removing or rewriting the current learner distinctions, noun uses, phrase, or obsolete register."
+    },
+    {
+      "dataset_index": 4524,
+      "word": "through",
+      "frequency_rank": 123,
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:8536-8539",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR/contamination"],
+      "source_quote": "through [Trü] adv 1) через, сквозь; see ~ a telescope видеть в телескоп 2) посредством, благодаря",
+      "finding": "The source hit confirms core through uses but is not a complete article block for safe field-level changes to the current preposition, adverb, adjective, and phrase records."
+    },
+    {
+      "dataset_index": 2515,
+      "word": "last",
+      "frequency_rank": 124,
+      "decision": "accept_candidate",
+      "source_location": "tmp/muller_full_text_poppler.txt:5235-5237",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR/contamination"],
+      "source_quote": "last I [lA:st] 1 adj 1) последний 2) прошлый 2 n: at ~ наконец; to the ~ до конца; last II [lA:st] v 1) длиться 2) сохраняться; хватать; that’ll ~ me for a week мне хватит этого на неделю",
+      "finding": "The standalone source explicitly contains a second homonym, last II verb, which is absent from the live record. The added meaning preserves the source's distinct verb and exact example."
+    },
+    {
+      "dataset_index": 4884,
+      "word": "while",
+      "frequency_rank": 125,
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:9165-9166",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR/contamination"],
+      "source_quote": "while [waKl] 1 conj пока; в то время как 2 n время, промежуток времени; for a ~ на время",
+      "finding": "The source confirms the conjunction/noun core. It does not prove that the current while away verb or expanded constructions are misplaced, duplicated, or incorrectly registered."
+    },
+    {
+      "dataset_index": 153,
+      "word": "all right",
+      "frequency_rank": 126,
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:11914",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR/contamination"],
+      "source_quote": "ла дно all right, véry well; ókáy (амер)",
+      "finding": "Only a Russian-index cross-reference was found, not a standalone English article. The live record was not changed without article-level evidence."
+    },
+    {
+      "dataset_index": 453,
+      "word": "best",
+      "frequency_rank": 127,
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:984-985",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR/contamination"],
+      "source_quote": "best [best] 1 adj (наи)лучший 2 adv лучше всего",
+      "finding": "The source confirms the adjective/adverb core. It does not safely settle the current noun, verb, phrase, or example inventory, so useful distinctions were retained."
+    },
+    {
+      "dataset_index": 4314,
+      "word": "such",
+      "frequency_rank": 128,
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:8252",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR/contamination"],
+      "source_quote": "such [sö¶] pron такой",
+      "finding": "The source uses a compact pron label, while the live record separates determiner-like/adjectival constructions. A blanket POS rewrite would erase the constructional distinction and is not safe from this one-line article."
+    },
+    {
+      "dataset_index": 2651,
+      "word": "love",
+      "frequency_rank": 129,
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:5465-5466",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR/contamination"],
+      "source_quote": "love [löv] 1 n любовь; in ~ with влюблённый в; make ~ to уст ухаживать 2 v любить",
+      "finding": "The source confirms noun/verb ownership and the core constructions. It does not justify removing the current distinct sporting, figurative, address, or phrase senses."
+    },
+    {
+      "dataset_index": 2687,
+      "word": "man",
+      "frequency_rank": 130,
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:5512-5513",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR/contamination"],
+      "source_quote": "man [m{n] n 1) человек 2) мужчина",
+      "finding": "The source confirms the noun article but is materially shorter than the live record. Expanded plural, register-scoped, idiomatic, and verb senses were preserved rather than deleted on insufficient evidence."
+    },
+    {
+      "dataset_index": 2151,
+      "word": "home",
+      "frequency_rank": 131,
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:4528-4531",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR/contamination"],
+      "source_quote": "home [h@Um] 1 n жилище; дом; at ~ дома 2 adj 1) домашний 2) внутренний; Home Office министерство внутренних дел 3 adv домой",
+      "finding": "The source confirms the noun/adjective/adverb groups and core meanings. It does not safely adjudicate the expanded technical, sports, botanical, and verbal learner senses."
+    },
+    {
+      "dataset_index": 2634,
+      "word": "long",
+      "frequency_rank": 132,
+      "decision": "accept_candidate",
+      "source_location": "tmp/muller_full_text_poppler.txt:5392-5395",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR/contamination"],
+      "source_quote": "long I [lÁÎ] 1 adj 1) длинный 2) долгий 2 adv долго; ~ ago давно\nlong II [lÁÎ] v 1) стремиться 2) (for) жаждать 3) (to) тосковать, томиться (по)",
+      "finding": "The standalone source explicitly contains long II as a verb, which is absent from the live record. The new meaning is added without deleting any existing adjective, adverb, noun, or phrase distinction."
+    },
+    {
+      "dataset_index": 2638,
+      "word": "look",
+      "frequency_rank": 133,
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:5401-5405",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR/contamination"],
+      "source_quote": "look [lUk] 1 v 1) смотреть 2) выглядеть 3) выходить на (о комнате, окнах); ~ after заботиться; ~ for искать; ~ on наблюдать; ~ out остерегаться; ~ over просматривать; ~ up справляться (по книге) 2 n 1) взгляд",
+      "finding": "The source confirms the noun/verb boundary and several phrasal verbs. It does not support a safe rewrite of the expanded current example, phrase, or register inventory."
+    },
+    {
+      "dataset_index": 4122,
+      "word": "something",
+      "frequency_rank": 134,
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:7945-7946",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR/contamination"],
+      "source_quote": "something [sömTKÎ] pron что-то, кое-что, нечто",
+      "finding": "The source confirms the pronoun article and core translation. The additional adverbial and idiomatic distinctions are not disproved by this compact block and were retained."
+    },
+    {
+      "dataset_index": 4735,
+      "word": "use",
+      "frequency_rank": 136,
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:8902-8905",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR/contamination"],
+      "source_quote": "use 1 n [jüs] 1) польза 2) пользование, употребление 2 v [jüz] 1) употреблять; пользоваться 2) обращаться; ~ up использовать",
+      "finding": "The source confirms that use has separate noun and verb articles. The live verb record at index 4735 is internally coherent and no source-confirmed field correction was found."
+    },
+    {
+      "dataset_index": 4736,
+      "word": "use",
+      "frequency_rank": 136,
+      "decision": "keep_current",
+      "source_location": "tmp/muller_full_text_poppler.txt:8902-8905",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR/contamination"],
+      "source_quote": "use 1 n [jüs] 1) польза 2) пользование, употребление 2 v [jüz] 1) употреблять; пользоваться 2) обращаться; ~ up использовать",
+      "finding": "The source confirms the noun/verb split and the live noun record at index 4736 preserves the noun meanings. No exact source-backed correction was found."
+    }
+  ],
+  "safe_changes": [
+    {
+      "dataset_index": 2515,
+      "word": "last",
+      "path": "meanings[13]",
+      "before": null,
+      "after": {
+        "id": 14,
+        "partOfSpeech": "verb",
+        "translation": "длиться; сохраняться; хватать",
+        "examples": [
+          {
+            "en": "that’ll last me for a week",
+            "ru": "мне хватит этого на неделю"
+          }
+        ],
+        "register": []
+      },
+      "rationale": "Adds the distinct last II verb from the standalone source article. The current record has adjective, adverb, and noun meanings but no verb meaning; the source-to-canonical mapping is unambiguous and the example is exact source text.",
+      "verbatim_evidence": "last I [lA:st] 1 adj 1) последний 2) прошлый 2 n: at ~ наконец; to the ~ до конца; last II [lA:st] v 1) длиться 2) сохраняться; хватать; that’ll ~ me for a week мне хватит этого на неделю",
+      "location": "tmp/muller_full_text_poppler.txt:5235-5237"
+    },
+    {
+      "dataset_index": 2634,
+      "word": "long",
+      "path": "meanings[19]",
+      "before": null,
+      "after": {
+        "id": 20,
+        "partOfSpeech": "verb",
+        "translation": "стремиться; жаждать; тосковать, томиться (по)",
+        "examples": [],
+        "register": []
+      },
+      "rationale": "Adds the distinct long II verb explicitly present in the standalone source article. No current meaning has verb POS, and the source-to-canonical mapping is unambiguous; no unsourced example was invented because this source block supplies glosses but no sentence example.",
+      "verbatim_evidence": "long I [lÁÎ] 1 adj 1) длинный 2) долгий 2 adv долго; ~ ago давно; long II [lÁÎ] v 1) стремиться 2) (for) жаждать 3) (to) тосковать, томиться (по)",
+      "location": "tmp/muller_full_text_poppler.txt:5392-5395"
+    }
+  ],
+  "unresolved": [
+    {
+      "dataset_index": 218,
+      "word": "any more",
+      "type": "missing_standalone_source_article",
+      "detail": "No standalone English any more article is present in the local extraction; article-level source ownership cannot be verified."
+    },
+    {
+      "dataset_index": 2581,
+      "word": "life",
+      "type": "source_coverage_gap",
+      "detail": "The source is a compact noun article and does not settle the expanded noun/adjective sense inventory, phrases, examples, or register."
+    },
+    {
+      "dataset_index": 3869,
+      "word": "say",
+      "type": "source_coverage_gap",
+      "detail": "The source confirms the verb and forms but not the complete expanded noun/verb/phrase inventory."
+    },
+    {
+      "dataset_index": 4942,
+      "word": "world",
+      "type": "source_coverage_gap",
+      "detail": "The source confirms only compact noun/adjective cores; the current distinct senses, examples, and register cannot be safely rewritten from it."
+    },
+    {
+      "dataset_index": 1381,
+      "word": "down",
+      "type": "source_coverage_gap",
+      "detail": "The source confirms down I/down II core blocks but not the expanded constructional meanings, phrases, and registers."
+    },
+    {
+      "dataset_index": 2019,
+      "word": "great",
+      "type": "source_coverage_gap",
+      "detail": "The source confirms the core adjective but not the full learner sense, noun, phrase, and register inventory."
+    },
+    {
+      "dataset_index": 4524,
+      "word": "through",
+      "type": "source_coverage_gap",
+      "detail": "The source hit is an adverb summary and cannot independently adjudicate every current preposition/adverb/adjective/phrase field."
+    },
+    {
+      "dataset_index": 4884,
+      "word": "while",
+      "type": "source_coverage_gap",
+      "detail": "The source confirms conjunction and noun cores but does not settle the expanded while away construction and phrase record."
+    },
+    {
+      "dataset_index": 153,
+      "word": "all right",
+      "type": "article_boundary",
+      "detail": "Only a Russian-index cross-reference was found; no standalone English article is available for exact comparison."
+    },
+    {
+      "dataset_index": 453,
+      "word": "best",
+      "type": "source_coverage_gap",
+      "detail": "The source confirms adjective/adverb cores but not the current noun, verb, phrase, register, and example inventory."
+    },
+    {
+      "dataset_index": 4314,
+      "word": "such",
+      "type": "POS_mapping_scope",
+      "detail": "The source gives a broad pron label, while the live record separates constructional uses. A blanket POS replacement would be an unsupported schema-level change."
+    },
+    {
+      "dataset_index": 2651,
+      "word": "love",
+      "type": "source_coverage_gap",
+      "detail": "The source confirms noun/verb ownership and core constructions but not the full expanded sense, register, example, and phrase inventory."
+    },
+    {
+      "dataset_index": 2687,
+      "word": "man",
+      "type": "source_coverage_gap",
+      "detail": "The source is materially shorter than the live article and does not prove safe removal or reassignment of expanded plural, idiomatic, register-scoped, or verb senses."
+    },
+    {
+      "dataset_index": 2151,
+      "word": "home",
+      "type": "source_coverage_gap",
+      "detail": "The source confirms noun/adjective/adverb cores but not the expanded technical, sports, botanical, and verbal senses."
+    },
+    {
+      "dataset_index": 2638,
+      "word": "look",
+      "type": "source_coverage_gap",
+      "detail": "The source confirms the noun/verb boundary and several phrasal verbs but not the complete current example, phrase, and register inventory."
+    },
+    {
+      "dataset_index": 4122,
+      "word": "something",
+      "type": "source_coverage_gap",
+      "detail": "The source confirms the pronoun core but not every expanded adverbial and idiomatic distinction."
+    },
+    {
+      "dataset_index": 4735,
+      "word": "use",
+      "type": "source_coverage_gap",
+      "detail": "The source confirms the verb article but not every current verb sense and phrase field."
+    },
+    {
+      "dataset_index": 4736,
+      "word": "use",
+      "type": "source_coverage_gap",
+      "detail": "The source confirms the noun/verb split but does not provide enough detail to rewrite the full noun record safely."
+    }
+  ]
+}

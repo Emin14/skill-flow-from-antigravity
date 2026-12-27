@@ -1,0 +1,29 @@
+{
+  "scope": "frequency selections 101-200, 100 records in five batches",
+  "source": "tmp/muller_full_text_poppler.txt",
+  "reports": [
+    "audit_batch_001.json",
+    "audit_batch_002.json",
+    "audit_batch_003.json",
+    "audit_batch_004.json",
+    "audit_batch_005.json",
+    "second_pass_batch_001.json",
+    "second_pass_batch_002.json",
+    "second_pass_batch_003.json",
+    "second_pass_batch_004.json",
+    "second_pass_batch_005.json"
+  ],
+  "reviewed_records": 100,
+  "second_pass_safe_changes": 4,
+  "total_applied_changes": 6,
+  "applied": [
+    {"word": "set", "path": "meanings[9].register", "change": "removed unsupported obsolete register"},
+    {"word": "under", "path": "meanings[1].translation", "change": "removed dangling duplicate final token"},
+    {"word": "last", "path": "meanings[13]", "change": "added source-confirmed last II verb meaning with exact example"},
+    {"word": "long", "path": "meanings[19]", "change": "added source-confirmed long II verb meaning"},
+    {"word": "face", "path": "phrases", "change": "added source-confirmed phrase in the face of"},
+    {"word": "might", "path": "meanings[5]", "change": "added source-confirmed noun homonym might II"}
+  ],
+  "second_pass_unresolved": 57,
+  "unresolved_cases": "The remaining cases require article-boundary, homonym ownership, or source-to-canonical mapping decisions; no deletion was made merely because a compact source article omitted a sense."
+}

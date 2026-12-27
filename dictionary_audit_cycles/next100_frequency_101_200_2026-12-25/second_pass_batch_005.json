@@ -1,0 +1,240 @@
+{
+  "batch": {
+    "id": "005",
+    "input": "dictionary_audit_cycles/next100_frequency_101_200_2026-12-25/batch_005.json",
+    "source": "tmp/muller_full_text_poppler.txt",
+    "canonical_edited": false,
+    "audit_type": "independent_second_pass"
+  },
+  "reviewed": [
+    {
+      "dataset_index": 4867,
+      "word": "well-being",
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt", "quote": "No standalone well-being headword match in the supplied extraction."}],
+      "note": "Both noun meanings and their examples are internally coherent, but the supplied Muller extraction has no standalone article. No source-confirmed correction or exact addition is safe."
+    },
+    {
+      "dataset_index": 2637,
+      "word": "long-time",
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt", "quote": "No standalone long-time headword article; long time occurs only in an index-style Russian line."}],
+      "note": "The adjective record is plausible, but the source does not isolate this headword. The unhyphenated example cannot be source-corrected from Muller."
+    },
+    {
+      "dataset_index": 118,
+      "word": "against",
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:359", "quote": "against [@'genst] prep против"}],
+      "note": "The source confirms the preposition and core gloss only. The seven canonical construction-level meanings, including the temporal example, cannot be individually accepted, merged, or corrected from this compact article."
+    },
+    {
+      "dataset_index": 1873,
+      "word": "found",
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:3778-3779", "quote": "found I [faUnd] past и p p от find\nfound II [faUnd] v основывать"}],
+      "note": "The source separates the past/participle homonym from the founding verb. The canonical form_of already records the find relationship, while the record also contains expanded founding, metalworking, and adjective material whose ownership is not source-resolved. No safe atomic edit was selected."
+    },
+    {
+      "dataset_index": 2894,
+      "word": "must",
+      "status": "keep_current",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:5898-5899", "quote": "must [möst] v быть обязанным; I ~ go я должен идти"}],
+      "note": "The source confirms the modal obligation sense. It is too compact to source-correct the canonical inferential modal or noun construction, and no definite POS or register error was proven."
+    },
+    {
+      "dataset_index": 4009,
+      "word": "show",
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:7742-7744", "quote": "show [S@U] 1 v (showed; shown) показывать(ся); ~ in ввести (в дом, в комнату); ~ off хвастаться 2 n 1) выставка 2) спектакль"}],
+      "note": "The source confirms the core verb, show in/show off constructions, and two noun senses. The expanded canonical noun/verb inventory and phrase list require a complete mapping; no destructive edit or exact addition is safe in this pass."
+    },
+    {
+      "dataset_index": 462,
+      "word": "big",
+      "status": "keep_current",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:1008", "quote": "big [bKg] adj большой"}],
+      "note": "The source confirms the adjective core. The additional adjective, adverb, and phrase senses are useful learner coverage and are not source-proven defects."
+    },
+    {
+      "dataset_index": 4353,
+      "word": "sure",
+      "status": "keep_current",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:8315-8317", "quote": "sure [Sþ] 1 adj уверенный; несомненный; be ~ быть уверенным; a ~ way надёжный способ 2 adv несомненно, наверняка"}],
+      "note": "The source supports the core adjective and adverb. It does not source-resolve the expanded adverb/interjection distinctions or phrase registers, so the current useful inventory is retained."
+    },
+    {
+      "dataset_index": 4425,
+      "word": "team",
+      "status": "keep_current",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:8284-8285", "quote": "team [tÖm] n 1) упряжка 2) спорт команда\n3) бригада рабочих 4) экипаж судна"}],
+      "note": "The source confirms the core noun senses, including harness, sports team, work brigade, and ship crew. The canonical ordering and verb senses are not contradicted, and no safe source-confirmed correction was found."
+    },
+    {
+      "dataset_index": 3166,
+      "word": "part-time",
+      "status": "keep_current",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:6254-6256", "quote": "part-time [\"pA:t'taKm] adj занимающий не всё время; a ~ student учащийся без отрыва от работы"}],
+      "note": "The adjective, translation, and example express the source meaning. No safe correction is required."
+    },
+    {
+      "dataset_index": 1605,
+      "word": "ever",
+      "status": "keep_current",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:3178", "quote": "ever ['ev@] adv когда-либо; for ~ навсегда"}],
+      "note": "The source confirms the core adverb and for ever construction. The canonical expanded constructions are not disproved by this compact article, and no exact source-backed repair was found."
+    },
+    {
+      "dataset_index": 1723,
+      "word": "family",
+      "status": "keep_current",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:3346-3349", "quote": "family ['f{mKlK] n 1) семья 2) род\nfamily planning [...] n планирование семьи\nfamily tree [...] n родословная"}],
+      "note": "The source confirms the noun core and the two named phrases. The canonical adjective and additional learner senses are distinct coverage, not source-proven contamination."
+    },
+    {
+      "dataset_index": 2471,
+      "word": "keep",
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:5059", "quote": "keep [ki:p] v (kept; kept) 1) хранить"}],
+      "note": "The source hit is only a compact verb gloss, while the canonical record contains 25 meanings, noun homonyms, and phrases. No structural deletion, register correction, or exact addition is safe without full mapping."
+    },
+    {
+      "dataset_index": 2794,
+      "word": "might",
+      "status": "accept_candidate",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:5688-5689", "quote": "might I [maKt] past от may\nmight II [maKt] n могущество; сила"}],
+      "note": "The isolated source has a distinct noun homonym that is absent from the canonical article. Add only the exact noun meaning; do not invent an example or other fields."
+    },
+    {
+      "dataset_index": 3288,
+      "word": "please",
+      "status": "keep_current",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:6595-6596", "quote": "please [pli:z] v доставлять удовольствие; be ~d быть довольным; ~ пожалуйста"}],
+      "note": "The source confirms the verb core and please interjection construction. The canonical distinctions are useful construction-level coverage; no source-backed atomic correction was established."
+    },
+    {
+      "dataset_index": 3527,
+      "word": "put",
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:6891-6893", "quote": "put [pUt] v (put; put) класть; ставить; ~ down записывать; ~ in вставлять; ~ off откладывать; ~ on надевать; ~ out тушить"}],
+      "note": "The source confirms several core constructions, but the canonical record has a very large expanded inventory. Individual example, phrase, and register ownership cannot be reconstructed safely from this compact block."
+    },
+    {
+      "dataset_index": 2846,
+      "word": "money",
+      "status": "keep_current",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:5781-5782", "quote": "money ['mönK] n деньги; ~ order денежный перевод"}],
+      "note": "The source confirms the noun core and money order. The plural, legal, and racing senses are not disproved by the compact article, so no safe deletion or register change was made."
+    },
+    {
+      "dataset_index": 1887,
+      "word": "free",
+      "status": "keep_current",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:3769-3771", "quote": "free [fri:] 1 adj 1) свободный 2) бесплатный 3) открытый (о конкурсе и т п) 2 v освобождать"}],
+      "note": "The source confirms the core adjective and verb. The expanded canonical senses are retained because the compact source does not establish a safe reduction."
+    },
+    {
+      "dataset_index": 3903,
+      "word": "second",
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:7543-7545", "quote": "second I ['sek@nd] 1 adj второй 2 v поддерживать (предложение)\nsecond II ['sek@nd] n секунда"}],
+      "note": "The source confirms separate adjective/verb and noun articles. The canonical noun meaning is restricted to a musical example, while the source gloss is general; broadening or splitting it requires an explicit source-to-canonical decision, so no atomic change is applied."
+    },
+    {
+      "dataset_index": 4121,
+      "word": "someone",
+      "status": "keep_current",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary flags", "article boundary", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:7944", "quote": "someone ['sömwön] см somebody"}],
+      "note": "The canonical pronoun entry matches the source cross-reference. No correction is required."
+    }
+  ],
+  "safe_changes": [
+    {
+      "dataset_index": 2794,
+      "word": "might",
+      "path": "meanings",
+      "before": [
+        {"id": 1, "partOfSpeech": "verb", "translation": "прошедшая форма may; в косвенной речи — «мочь, возможно»", "examples": [{"en": "she said she might arrive at six", "ru": "она сказала, что может приехать в шесть"}], "register": [], "primary": true},
+        {"id": 2, "partOfSpeech": "verb", "translation": "модальный глагол: выражает сомнение, предположение, неуверенность", "examples": [{"en": "we might see her again, or we might not", "ru": "возможно, мы её ещё увидим, а может быть и нет"}], "register": [], "primary": true},
+        {"id": 3, "partOfSpeech": "verb", "translation": "модальный глагол: выражает просьбу в вежливой форме", "examples": [{"en": "might I keep your book for a day or two? — Yes, you may", "ru": "могу я подержать Вашу книгу день или два? — Можете"}], "register": [], "primary": true},
+        {"id": 4, "partOfSpeech": "verb", "translation": "выражает желательность или упрёк", "examples": [{"en": "you might write letters to your mother once a month at least", "ru": "Вы могли бы писать Вашей матери хотя бы раз в месяц"}], "register": [], "primary": true},
+        {"id": 5, "partOfSpeech": "verb", "translation": "вспомогательный глагол (сослагательное наклонение: мог бы)", "examples": [{"en": "if it were summer, they might invite us", "ru": "если бы было лето, они могли бы пригласить нас"}], "register": [], "primary": true}
+      ],
+      "after": [
+        {"id": 1, "partOfSpeech": "verb", "translation": "прошедшая форма may; в косвенной речи — «мочь, возможно»", "examples": [{"en": "she said she might arrive at six", "ru": "она сказала, что может приехать в шесть"}], "register": [], "primary": true},
+        {"id": 2, "partOfSpeech": "verb", "translation": "модальный глагол: выражает сомнение, предположение, неуверенность", "examples": [{"en": "we might see her again, or we might not", "ru": "возможно, мы её ещё увидим, а может быть и нет"}], "register": [], "primary": true},
+        {"id": 3, "partOfSpeech": "verb", "translation": "модальный глагол: выражает просьбу в вежливой форме", "examples": [{"en": "might I keep your book for a day or two? — Yes, you may", "ru": "могу я подержать Вашу книгу день или два? — Можете"}], "register": [], "primary": true},
+        {"id": 4, "partOfSpeech": "verb", "translation": "выражает желательность или упрёк", "examples": [{"en": "you might write letters to your mother once a month at least", "ru": "Вы могли бы писать Вашей матери хотя бы раз в месяц"}], "register": [], "primary": true},
+        {"id": 5, "partOfSpeech": "verb", "translation": "вспомогательный глагол (сослагательное наклонение: мог бы)", "examples": [{"en": "if it were summer, they might invite us", "ru": "если бы было лето, они могли бы пригласить нас"}], "register": [], "primary": true},
+        {"id": 6, "partOfSpeech": "noun", "translation": "могущество; сила", "examples": [], "register": []}
+      ],
+      "rationale": "Muller has a separate homonym headed might II and explicitly labels it noun with the translation «могущество; сила». The canonical record has no noun meaning. This is an exact source-backed structural addition; no example or extra field is invented.",
+      "verbatim_evidence": "might II [maKt] n могущество; сила",
+      "location": "tmp/muller_full_text_poppler.txt:5689"
+    }
+  ],
+  "unresolved": [
+    {
+      "dataset_index": 4867,
+      "word": "well-being",
+      "issue": "No standalone Muller article occurs in the supplied extraction.",
+      "required_action": "Use an explicitly approved source edition or leave unchanged."
+    },
+    {
+      "dataset_index": 2637,
+      "word": "long-time",
+      "issue": "No standalone long-time article occurs; the visible long time text is an index-style line.",
+      "required_action": "Do not alter the adjective or normalize its spelling without an explicit source article."
+    },
+    {
+      "dataset_index": 118,
+      "word": "against",
+      "issue": "The compact source confirms only the core preposition, not the ownership or translations of all seven canonical construction meanings.",
+      "required_action": "Map each construction to a complete source block before merging, deleting, or correcting examples."
+    },
+    {
+      "dataset_index": 1873,
+      "word": "found",
+      "issue": "Muller separates found I (past/participle of find) and found II (founding verb), while the canonical record also contains expanded founding, metalworking, and adjective material.",
+      "required_action": "Resolve homonym ownership and the role of form_of before adding, removing, or splitting meanings."
+    },
+    {
+      "dataset_index": 4009,
+      "word": "show",
+      "issue": "The compact article confirms only a subset of the expanded noun, verb, and phrase inventory.",
+      "required_action": "Perform a complete article-level mapping before structural edits or register changes."
+    },
+    {
+      "dataset_index": 2471,
+      "word": "keep",
+      "issue": "The source hit is a one-gloss verb article, while the canonical record contains many verb constructions, noun homonyms, and phrases.",
+      "required_action": "Re-isolate the complete article before structural changes."
+    },
+    {
+      "dataset_index": 3903,
+      "word": "second",
+      "issue": "The source confirms the noun homonym «секунда», but the canonical noun meaning is scoped to a musical example and the broader 23-meaning inventory is not source-mapped.",
+      "required_action": "Decide whether the general noun sense should replace or supplement the musical construction, preserving both only if the schema and source mapping support it."
+    }
+  ]
+}

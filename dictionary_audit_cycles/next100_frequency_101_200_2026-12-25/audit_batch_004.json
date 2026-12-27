@@ -1,0 +1,257 @@
+{
+  "batch": 4,
+  "source": "tmp/muller_full_text_poppler.txt",
+  "canonical_dataset": "src/data/oxford_5000.json",
+  "reviewed": [
+    {
+      "word": "set",
+      "dataset_index": 3950,
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "primary marks", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:7610-7619", "quote": "set [set] 1 v (set; set) 1) ставить, класть 2) вправлять (кость) 3) приводить (в порядок, в движение); ~ free освобождать 4) полигр набирать 5) садиться (о солнце) 2 n 1) набор, комплект 2) группа; круг (лиц) 3) сет (в теннисе) 4) прибор, аппарат"}],
+      "note": "The complete canonical article contains substantially more senses and different ordering than the compact Muller block. The core verb/noun coverage is present, but the source does not safely map every expanded meaning, phrase, register, and example to a source boundary; no structural rewrite was made."
+    },
+    {
+      "word": "since",
+      "dataset_index": 4040,
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "primary marks", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:7791-7798", "quote": "since [sKns] 1 prep c; she hasn’t seen him ~ last year она не видела его с прошлого года 2 conj 1) с тех пор как; where have you been ~ I saw you last? где вы были с тех пор, как я вас видел в последний раз? 2) так как; sit down ~ you are here садитесь, раз уж вы тут 3 adv с тех пор; I’ve never been there ~ с тех пор я там не был"}],
+      "note": "The canonical article preserves the learner-relevant prepositional, conjunction, and adverbial uses but orders and splits them differently from Muller. The source does not provide a safe one-to-one mapping for all five canonical meanings, so no reordering or POS rewrite was made."
+    },
+    {
+      "word": "another",
+      "dataset_index": 212,
+      "status": "keep_current",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "primary marks", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:560", "quote": "another [@'nöD@] pron другой"}],
+      "note": "The canonical determiner and pronoun senses retain the directly supported core meaning; the additional learner distinction for another Shakespeare is not contradicted by the compact source line."
+    },
+    {
+      "word": "own",
+      "dataset_index": 3130,
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "primary marks", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:6252-6255", "quote": "own [@Un] 1 v 1) обладать; владеть 2) признавать(ся); ~ one’s faults признать свои ошибки 2 adj 1) собственный 2): my ~ мой дорогой"}],
+      "note": "Muller clearly separates verb and adjective blocks, while the canonical article places adjective meanings before verb meanings and expands the adjective inventory. The source is insufficient to remap the individual expanded meanings without risking loss of useful distinctions."
+    },
+    {
+      "word": "under",
+      "dataset_index": 4680,
+      "status": "keep_current",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "primary marks", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:8797-8801", "quote": "under ['önd@] prep 1) под 2) при; ~ modern conditions при современных условиях; ~ no circumstances ни при каких обстоятельствах 3) меньше (чем); ниже; he is ~ fifty ему нет и 50"}],
+      "note": "The source confirms the core prepositional senses and does not establish a safe reconstruction of the canonical expanded inventory. The dangling final translation token in canonical meaning 2 is recorded as a safe text repair below."
+    },
+    {
+      "word": "during",
+      "dataset_index": 1418,
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "primary marks", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:2988-2990", "quote": "during ['djU@rKÎ] adv в течение, в продолжение"}],
+      "note": "Muller labels during as an adverb, but the canonical preposition is the standard modern grammatical classification and its example is compatible with that use. This is treated as a likely source/POS artifact, not a safe canonical correction."
+    },
+    {
+      "word": "game",
+      "dataset_index": 1937,
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "primary marks", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:3864-3866", "quote": "game I [geKm] n игра\ngame II [geKm] n дичь"}],
+      "note": "Muller has two homonymous noun articles, while the canonical record combines the game and game-as-quarry inventories and adds adjective senses and phrases. Ownership and structural boundaries require an explicit homonym decision; no meanings were deleted or split."
+    },
+    {
+      "word": "thing",
+      "dataset_index": 4501,
+      "status": "keep_current",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "primary marks", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:8484-8486", "quote": "thing [TKÎ] n 1) вещь; предмет 2) дело, факт 3) pl вещи, принадлежности"}],
+      "note": "The canonical noun article contains the three directly supported core areas and retains additional idiomatic learner constructions. No source-backed safe deletion or translation correction was established."
+    },
+    {
+      "word": "give",
+      "dataset_index": 1975,
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "primary marks", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:3968-3972", "quote": "give [gKv] v (gave; given) 1) давать 2) доставлять (удовольствие и т п); причинять (боль и т п); ~ in уступать; ~ up бросить (привычку)"}],
+      "note": "The canonical article preserves the source core and substantially expands the verb's argument patterns, noun senses, and phrase inventory. The compact source block cannot safely adjudicate every expanded boundary or example ownership."
+    },
+    {
+      "word": "end",
+      "dataset_index": 1522,
+      "status": "keep_current",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "primary marks", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:3128-3131", "quote": "end [end] 1 n конец 2 v кончать(ся)"}],
+      "note": "The canonical noun/verb split agrees with the directly located Muller headword. The additional noun distinctions and phrases remain useful and are not contradicted by this compact source entry."
+    },
+    {
+      "word": "house",
+      "dataset_index": 2176,
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "primary marks", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:4577-4580", "quote": "house 1 n [haUs] 1) дом; ~ painter маляр 2) палата; the House of Commons палата общин; the House of Lords палата лордов 2 v [haUz] 1) поселить 2) приютить(ся)"}],
+      "note": "The batch contains two house records at frequency rank 164, but canonical data has one merged record at dataset index 2176. Muller explicitly contains noun and verb material in one numbered article; the batch-level duplicate identity cannot be safely normalized here."
+    },
+    {
+      "word": "house",
+      "dataset_index": 2176,
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "primary marks", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:4577-4580", "quote": "house 1 n [haUs] 1) дом; ~ painter маляр 2) палата; the House of Commons палата общин; the House of Lords палата лордов 2 v [haUz] 1) поселить 2) приютить(ся)"}],
+      "note": "The second batch record is the canonical full house object, but the preceding duplicate record is not a distinct canonical dataset object. This is an input identity/structural issue, not permission to create or delete a word record."
+    },
+    {
+      "word": "place",
+      "dataset_index": 3272,
+      "status": "keep_current",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "primary marks", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:6541-6543", "quote": "place [pleKs] 1 n место; take ~ иметь место; состояться 2 v класть; помещать"}],
+      "note": "The canonical article contains the directly supported noun and verb cores. The larger construction inventory was retained because the compact source entry does not prove a safe deletion or reassignment."
+    },
+    {
+      "word": "school",
+      "dataset_index": 3884,
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "primary marks", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:7532-7537", "quote": "school [skül] n школа"}],
+      "note": "Muller provides only the compact noun headword, while the canonical article includes several noun senses and three verb senses. No safe source-to-canonical mapping for those expanded boundaries was established."
+    },
+    {
+      "word": "again",
+      "dataset_index": 117,
+      "status": "keep_current",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "primary marks", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:358-359", "quote": "again [@'geKn] adv опять, снова"}],
+      "note": "The core adverb is directly supported. The canonical contrastive and additive uses are retained as distinct learner constructions."
+    },
+    {
+      "word": "next",
+      "dataset_index": 2948,
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "primary marks", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:5977-5980", "quote": "next [nekst] 1 adj следующий (по порядку); ближайший 2 adv после этого; потом 3 prep рядом, около"}],
+      "note": "The canonical adjective, adverb, and preposition coverage agrees with Muller, but the canonical noun sense and its mixed examples are not represented in the compact source block. This requires a source-to-canonical decision rather than a guessed POS edit."
+    },
+    {
+      "word": "case",
+      "dataset_index": 640,
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "primary marks", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:1479-1482", "quote": "case I [keKs] n 1) ящик 2) футляр\ncase II [keKs] n 1) случай; in any ~ во всяком случае 2) дело (судебное) 3) грам падеж"}],
+      "note": "Muller separates case I and case II, while canonical data combines container, situation, legal, grammatical, and verb senses. The homonym ownership issue is structural; no silent split or deletion was made."
+    },
+    {
+      "word": "next to",
+      "dataset_index": 2949,
+      "status": "keep_current",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "primary marks", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:13038-13039", "quote": "около 1) near, by; next to (рядом) 2) (приблизительно) about"}],
+      "note": "The canonical prepositional phrase is directly supported by the Russian-English entry and its two translations. No safe correction was established."
+    },
+    {
+      "word": "each",
+      "dataset_index": 1423,
+      "status": "keep_current",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "primary marks", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:3030-3031", "quote": "each [ÖtS] adj каждый; ~ other друг друга"}],
+      "note": "The canonical adjective and pronoun uses preserve the directly supported meaning; the separate pronoun classification is a useful grammatical distinction and is not contradicted by Muller."
+    },
+    {
+      "word": "without",
+      "dataset_index": 4926,
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "primary marks", "OCR", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:9251-9254", "quote": "without [wK'DaUt] prep без"}],
+      "note": "The directly located source supports the core preposition, while the canonical article additionally contains adverb, noun, and conjunction senses, including historical material. The compact source line is insufficient to safely remove or remap those senses."
+    }
+  ],
+  "changes": [
+    {
+      "word": "set",
+      "dataset_index": 3950,
+      "path": "meanings[9].register",
+      "before": ["устаревшее"],
+      "after": [],
+      "rationale": "The meaning covers ordinary modern uses such as set a date and set a new record. Muller presents these as ordinary set verb senses and gives no obsolete label; retaining an obsolete register is misleading.",
+      "source_evidence": "set [set] 1 v (set; set) 1) ставить, класть 2) вправлять (кость) 3) приводить (в порядок, в движение); ~ free освобождать 4) полигр набирать 5) садиться (о солнце)",
+      "source_location": "tmp/muller_full_text_poppler.txt:7610-7613"
+    },
+    {
+      "word": "under",
+      "dataset_index": 4680,
+      "path": "meanings[1].translation",
+      "before": "указывает на нахождение под бременем, тяжестью чего-либо под",
+      "after": "указывает на нахождение под бременем, тяжестью чего-либо",
+      "rationale": "The final duplicated preposition is a dangling OCR/contamination fragment and is not part of the Russian translation. Muller confirms the underlying under meanings without such a trailing token.",
+      "source_evidence": "under ['önd@] prep 1) под 2) при; ~ modern conditions при современных условиях; ~ no circumstances ни при каких обстоятельствах 3) меньше (чем); ниже; he is ~ fifty ему нет и 50",
+      "source_location": "tmp/muller_full_text_poppler.txt:8797-8801"
+    }
+  ],
+  "unresolved": [
+    {
+      "word": "set",
+      "dataset_index": 3950,
+      "issue": "Muller orders set as verb then noun and has a compact four-sense noun inventory, while the canonical article has 16 meanings, nine phrases, and multiple adjective/verb constructions.",
+      "required_action": "Re-isolate the complete article and make an explicit source-to-canonical mapping before any structural reorder, merge, or deletion."
+    },
+    {
+      "word": "since",
+      "dataset_index": 4040,
+      "issue": "The source numbers since as preposition, conjunction, and adverb, while the canonical article splits and reorders these uses.",
+      "required_action": "Confirm whether the project intentionally orders learner senses independently of Muller; otherwise map each canonical meaning to a source block before structural edits."
+    },
+    {
+      "word": "own",
+      "dataset_index": 3130,
+      "issue": "Muller separates own verb and adjective blocks, but the canonical record expands and reorders the adjective meanings before the verb meanings.",
+      "required_action": "Resolve the POS and meaning ownership mapping against the full source article before reordering or deleting meanings."
+    },
+    {
+      "word": "during",
+      "dataset_index": 1418,
+      "issue": "Muller labels during as adv although the canonical preposition is standard modern usage.",
+      "required_action": "Verify whether the source label is an OCR/editorial error; do not change the canonical POS without independent evidence."
+    },
+    {
+      "word": "game",
+      "dataset_index": 1937,
+      "issue": "Muller separates game I (play) and game II (quarry), while canonical data combines both homonyms and adds adjective senses.",
+      "required_action": "Make an explicit homonym ownership/schema decision before splitting or deleting any meanings."
+    },
+    {
+      "word": "give",
+      "dataset_index": 1975,
+      "issue": "The compact source confirms only the core verb and two phrasal uses, not the complete 22-meaning, 14-phrase canonical inventory.",
+      "required_action": "Re-isolate the full article before structural changes to sense boundaries, examples, or phrases."
+    },
+    {
+      "word": "house",
+      "dataset_index": 2176,
+      "issue": "Batch 004 contains two house records at the same frequency rank, but the canonical dataset has one merged record. The source itself combines house noun and verb under house 1.",
+      "required_action": "Resolve the duplicate batch identity and canonical homonym policy before changing ownership or creating another record."
+    },
+    {
+      "word": "school",
+      "dataset_index": 3884,
+      "issue": "The source gives only school n школа, while the canonical article contains multiple noun senses and three verb senses.",
+      "required_action": "Re-isolate the complete source article or document the project's policy for expanded learner senses before structural edits."
+    },
+    {
+      "word": "next",
+      "dataset_index": 2948,
+      "issue": "Muller supports adjective, adverb, and preposition, but the canonical noun meaning mixes noun and adjective examples and has no direct source support in the located block.",
+      "required_action": "Verify the noun sense and example ownership against the full source article before changing POS or examples."
+    },
+    {
+      "word": "case",
+      "dataset_index": 640,
+      "issue": "Muller separates case I (container) and case II (situation, legal case, grammar), while canonical data stores all inventories together.",
+      "required_action": "Make an explicit homonym ownership/schema decision; do not silently split or delete meanings."
+    },
+    {
+      "word": "without",
+      "dataset_index": 4926,
+      "issue": "The located Muller headword supports only the core preposition, while canonical data contains additional adverb, noun, and conjunction senses including historical material.",
+      "required_action": "Re-isolate the complete article and verify each additional POS and register before any removal."
+    }
+  ]
+}

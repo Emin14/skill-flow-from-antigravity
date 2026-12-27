@@ -1,0 +1,259 @@
+{
+  "batch": 3,
+  "audit_type": "independent_second_pass",
+  "source": "tmp/muller_full_text_poppler.txt",
+  "canonical_dataset": "src/data/oxford_5000.json",
+  "reviewed": [
+    {
+      "word": "same",
+      "dataset_index": 3856,
+      "status": "keep_current",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary marks", "OCR", "article boundary", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:7452-7454", "quote": "same [seKm] adj тот же, одинаковый; it’s all the ~ to me мне это безразлично; all the ~ всё же"}],
+      "note": "The source has one compact adjective article. The four canonical grammatical senses are compatible with the source and remain pedagogically distinct; no exact source-backed correction is required."
+    },
+    {
+      "word": "used",
+      "dataset_index": 4737,
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary marks", "OCR", "article boundary", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:8906-8907", "quote": "used [jüst]: he is ~ to он привык; he ~ to work at home раньше он работал дома"}],
+      "note": "The isolated source line is the used-to construction, while the canonical record is a standalone adjective meaning ‘подержанный...’. The source-to-canonical ownership is not unambiguous, so the current useful entry is preserved and no merge or deletion is made."
+    },
+    {
+      "word": "both",
+      "dataset_index": 519,
+      "status": "keep_current",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary marks", "OCR", "article boundary", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:1130", "quote": "both [b@UT] pron оба"}],
+      "note": "The pronoun and correlative conjunction meanings are separate learner-relevant constructions. The source directly supports the pronoun and does not contradict the retained conjunction; no safe change."
+    },
+    {
+      "word": "every",
+      "dataset_index": 1606,
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary marks", "OCR", "article boundary", "contamination"],
+      "source_evidence": [],
+      "note": "No standalone every article is present in the supplied extraction. The three canonical adjective meanings and their examples were inspected, but source confirmation is insufficient for a safe edit."
+    },
+    {
+      "word": "face",
+      "dataset_index": 1702,
+      "status": "safe_change",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary marks", "OCR", "article boundary", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:3386-3392", "quote": "face [feKs] 1 n лицо; make ~s гримасничать; ~ of the clock циферблат (у часов) \u0002 in the ~ of вопреки, наперекор 2 v 1) быть обращённым к 2) встречать (трудности и т п)"}],
+      "note": "The isolated face article explicitly contains the omitted construction in the face of. The existing noun and verb senses remain intact; the exact source-backed phrase is added."
+    },
+    {
+      "word": "used to",
+      "dataset_index": 4738,
+      "status": "keep_current",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary marks", "OCR", "article boundary", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:8906-8907", "quote": "he is ~ to он привык; he ~ to work at home раньше он работал дома"}],
+      "note": "The source examples support the canonical adjective/construction record and its translation ‘привыкший’. It remains separate from the standalone used record."
+    },
+    {
+      "word": "come",
+      "dataset_index": 808,
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary marks", "OCR", "article boundary", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:1836-1837", "quote": "come [köm] v (came; come) приходить; приезжать \u0002 it didn’t ~ off! не вышло!"}],
+      "note": "The isolated source article confirms the inflection, core meanings, and come off construction, but is much shorter than the canonical inventory. Distinct current senses and phrases are preserved; no individual omitted meaning can be added safely from this compact article alone."
+    },
+    {
+      "word": "part",
+      "dataset_index": 3165,
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary marks", "OCR", "article boundary", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:6375-6377", "quote": "part-time [\"pA:t'taKm] adj занимающий не всё время; a ~ student учащийся без отрыва от работы"}],
+      "note": "The supplied extraction has no standalone part article; the visible hit is part-time and cannot validate the large canonical article. No source-to-canonical correction is safe."
+    },
+    {
+      "word": "state",
+      "dataset_index": 4222,
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary marks", "OCR", "article boundary", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:8115-8117", "quote": "state I [steKt] n 1) государство 2) штат; state II [steKt] 1 n состояние 2 v заявлять; формулировать"}],
+      "note": "The source explicitly separates state I and state II. The canonical object combines their senses, but each current sense is useful and the schema does not provide an explicit homonym split. No silent split, deletion, or reordering is made."
+    },
+    {
+      "word": "three",
+      "dataset_index": 4519,
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary marks", "OCR", "article boundary", "contamination"],
+      "source_evidence": [],
+      "note": "No standalone three article is present in the supplied extraction. The numeral and noun senses are retained pending a source block that can confirm their boundaries and register."
+    },
+    {
+      "word": "around",
+      "dataset_index": 269,
+      "status": "keep_current",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary marks", "OCR", "article boundary", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:669", "quote": "around [@'raUnd] adv вокруг, кругом"}],
+      "note": "The source directly supports the core adverb. The canonical prepositional and extended adverbial constructions are distinct and are not removed merely because the compact source line is shorter."
+    },
+    {
+      "word": "between",
+      "dataset_index": 457,
+      "status": "keep_current",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary marks", "OCR", "article boundary", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:993", "quote": "between [bK'twÖn] prep между"}],
+      "note": "The prepositional sense is directly supported. The separate adverbial construction and idiomatic phrases remain useful learner coverage; no safe correction."
+    },
+    {
+      "word": "always",
+      "dataset_index": 174,
+      "status": "keep_current",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary marks", "OCR", "article boundary", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:489", "quote": "always ['þlweKz] adv всегда"}],
+      "note": "POS and translation agree directly with the isolated source entry. The current example-free record has no source-confirmed defect."
+    },
+    {
+      "word": "better",
+      "dataset_index": 456,
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary marks", "OCR", "article boundary", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:991-992", "quote": "better ['bet@] 1 adj лучший; be ~, get ~ поправляться (о больном) 2 adv лучше"}],
+      "note": "The isolated source confirms the core adjective, predicate construction, and adverb. The canonical noun, verb, and phrase inventory is broader; no exact safe removal or addition is established without overwriting useful learner coverage."
+    },
+    {
+      "word": "form",
+      "dataset_index": 1855,
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary marks", "OCR", "article boundary", "contamination"],
+      "source_evidence": [],
+      "note": "No standalone form article is present in the supplied extraction. The extensive canonical noun and verb inventory cannot be source-mapped safely from neighboring hits."
+    },
+    {
+      "word": "find",
+      "dataset_index": 1784,
+      "status": "keep_current",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary marks", "OCR", "article boundary", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:3546-3547", "quote": "find [faKnd] v (found; found) находить; ~ out узнавать; обнаруживать"}],
+      "note": "The isolated source confirms the verb, irregular forms, and find out construction. The current additional learner senses are preserved because the compact source line does not prove they are duplicates or contamination."
+    },
+    {
+      "word": "help",
+      "dataset_index": 2110,
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary marks", "OCR", "article boundary", "contamination"],
+      "source_evidence": [],
+      "note": "No standalone help article is present in the supplied extraction. The current meanings and phrase ownership cannot be source-confirmed sufficiently for a safe edit."
+    },
+    {
+      "word": "high",
+      "dataset_index": 2126,
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary marks", "OCR", "article boundary", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:8033-8035", "quote": "spirit I ['spKrKt] n 1) дух 2) pl настроение; high ~s хорошее настроение; low ~s плохое настроение"}],
+      "note": "The only high hit is inside the spirit article's collocation block, not a standalone high article. It supports a phrase-level translation but not safe changes to the extensive high record."
+    },
+    {
+      "word": "little",
+      "dataset_index": 2614,
+      "status": "keep_current",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary marks", "OCR", "article boundary", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:5386-5387", "quote": "little [lKtl] 1 adj маленький 2 adv мало; a ~ немного"}],
+      "note": "The isolated source confirms the adjective, adverb, and a little construction. The current noun and other construction senses are retained as distinct learner coverage; no safe correction."
+    },
+    {
+      "word": "old",
+      "dataset_index": 3047,
+      "status": "review_required",
+      "checks": ["POS", "meaning boundaries", "translations", "examples", "phrases", "register", "primary marks", "OCR", "article boundary", "contamination"],
+      "source_evidence": [{"location": "tmp/muller_full_text_poppler.txt:6163-6165", "quote": "old [@Uld] adj старый; ~ age старость; ~ boy разг старина; ten years ~ десяти лет; how ~ are you? сколько вам лет?"}],
+      "note": "The isolated source confirms the adjective and several constructions, including old age and old boy. The canonical article has a larger inventory and repeated old boy coverage; no exact ownership correction is safe without a full structural mapping."
+    }
+  ],
+  "safe_changes": [
+    {
+      "dataset_index": 1702,
+      "word": "face",
+      "path": "phrases",
+      "before": [
+        {"id": 1, "phrase": "to save face", "partOfSpeech": "verb", "translation": "спасти репутацию, избежать позора", "examples": [], "register": []},
+        {"id": 2, "phrase": "to lose face", "partOfSpeech": "verb", "translation": "потерять авторитет, ударить в грязь лицом", "examples": [], "register": []},
+        {"id": 3, "phrase": "to face the music", "partOfSpeech": "verb", "translation": "мужественно встречать критику, держать ответ", "examples": [], "register": []},
+        {"id": 4, "phrase": "face up to", "partOfSpeech": "verb", "translation": "быть готовым встретить (трудности), признавать реальность", "examples": [], "register": []}
+      ],
+      "after": [
+        {"id": 1, "phrase": "to save face", "partOfSpeech": "verb", "translation": "спасти репутацию, избежать позора", "examples": [], "register": []},
+        {"id": 2, "phrase": "to lose face", "partOfSpeech": "verb", "translation": "потерять авторитет, ударить в грязь лицом", "examples": [], "register": []},
+        {"id": 3, "phrase": "to face the music", "partOfSpeech": "verb", "translation": "мужественно встречать критику, держать ответ", "examples": [], "register": []},
+        {"id": 4, "phrase": "face up to", "partOfSpeech": "verb", "translation": "быть готовым встретить (трудности), признавать реальность", "examples": [], "register": []},
+        {"id": 5, "phrase": "in the face of", "partOfSpeech": "preposition", "translation": "вопреки, наперекор", "examples": [], "register": []}
+      ],
+      "rationale": "Add the exact phrase explicitly present in the isolated face article. The phrase has an unambiguous source-to-canonical mapping and does not alter any existing meaning.",
+      "verbatim_evidence": "in the ~ of",
+      "location": "tmp/muller_full_text_poppler.txt:3386-3388"
+    }
+  ],
+  "unresolved": [
+    {
+      "word": "used",
+      "dataset_index": 4737,
+      "issue": "The isolated Muller entry is used to, not the standalone adjective stored in the canonical record.",
+      "required_action": "Resolve the source-to-canonical mapping for standalone used before changing or merging the record."
+    },
+    {
+      "word": "every",
+      "dataset_index": 1606,
+      "issue": "No standalone every article occurs in the supplied extraction.",
+      "required_action": "Obtain or locate a verified standalone source article before editing its meanings."
+    },
+    {
+      "word": "come",
+      "dataset_index": 808,
+      "issue": "The source article is compact while the canonical record has many additional meanings and phrases; the source does not map each item individually.",
+      "required_action": "Perform a full article-level mapping before structural edits."
+    },
+    {
+      "word": "part",
+      "dataset_index": 3165,
+      "issue": "No standalone part article occurs; the visible hit is part-time.",
+      "required_action": "Locate the standalone part article before changing the large inventory."
+    },
+    {
+      "word": "state",
+      "dataset_index": 4222,
+      "issue": "Muller separates state I and state II, while canonical data stores their senses in one object.",
+      "required_action": "Make an explicit homonym ownership/schema decision; do not silently split or delete meanings."
+    },
+    {
+      "word": "three",
+      "dataset_index": 4519,
+      "issue": "No standalone three article occurs in the supplied extraction.",
+      "required_action": "Locate the standalone article before changing numeral or noun senses."
+    },
+    {
+      "word": "better",
+      "dataset_index": 456,
+      "issue": "The source hit confirms only the compact adjective/adverb block, not every canonical noun, verb, and phrase item.",
+      "required_action": "Complete the source-to-canonical mapping before structural edits."
+    },
+    {
+      "word": "form",
+      "dataset_index": 1855,
+      "issue": "No standalone form article occurs in the supplied extraction.",
+      "required_action": "Locate the standalone article before editing the extensive canonical inventory."
+    },
+    {
+      "word": "help",
+      "dataset_index": 2110,
+      "issue": "No standalone help article occurs in the supplied extraction.",
+      "required_action": "Locate the standalone article before changing constructions or phrase ownership."
+    },
+    {
+      "word": "high",
+      "dataset_index": 2126,
+      "issue": "The only hit is high spirits inside the spirit article, not a standalone high article.",
+      "required_action": "Locate the isolated high article before changing its meanings or phrases."
+    },
+    {
+      "word": "old",
+      "dataset_index": 3047,
+      "issue": "The compact source confirms several constructions but not the ownership of the complete extended canonical inventory.",
+      "required_action": "Complete an article-level mapping before changing repeated constructions or meanings."
+    }
+  ]
+}

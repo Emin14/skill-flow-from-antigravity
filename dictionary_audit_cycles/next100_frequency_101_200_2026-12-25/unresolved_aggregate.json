@@ -1,0 +1,324 @@
+[
+  {
+    "word": "here",
+    "dataset_index": 2115,
+    "type": "source_coverage_gap",
+    "detail": "The local extraction exposes only the concise here entry and does not provide the full article needed to independently validate all five dataset meanings and examples.",
+    "batch": 1
+  },
+  {
+    "word": "need",
+    "dataset_index": 2925,
+    "type": "source_coverage_gap",
+    "detail": "The local extraction exposes two compact senses while the dataset contains a substantially expanded article; exact meaning boundaries and examples beyond the source block remain unverified.",
+    "batch": 1
+  },
+  {
+    "word": "right",
+    "dataset_index": 3788,
+    "type": "source_coverage_gap",
+    "detail": "The concise source block confirms core POS groups but not the full expanded technical, political, phrase and verb inventory.",
+    "batch": 1
+  },
+  {
+    "word": "feel",
+    "dataset_index": 1756,
+    "type": "source_coverage_gap",
+    "detail": "The local source block is verb-only and concise, so the noun article and expanded constructional inventory cannot be fully source-checked.",
+    "batch": 1
+  },
+  {
+    "word": "work",
+    "dataset_index": 4935,
+    "type": "source_coverage_gap",
+    "detail": "Only the basic noun/verb entry is visible in the extraction; the expanded article's many senses, phrases and registers require a fuller isolated source block.",
+    "batch": 1
+  },
+  {
+    "word": "being",
+    "dataset_index": 435,
+    "type": "source_coverage_gap",
+    "detail": "The source block exposes two compact noun senses; the dataset's additional distinctions cannot be independently confirmed from this extraction alone.",
+    "batch": 1
+  },
+  {
+    "word": "day",
+    "dataset_index": 1133,
+    "type": "source_coverage_gap",
+    "detail": "The source block is concise and does not expose the full dataset article's many period, event, register and phrase distinctions.",
+    "batch": 1
+  },
+  {
+    "word": "off",
+    "dataset_index": 3032,
+    "type": "source_coverage_gap",
+    "detail": "The source block confirms only core preposition/adverb material; the dataset's expanded adjective, noun, verb and interjection senses remain unresolved against the available extraction.",
+    "batch": 1
+  },
+  {
+    "word": "why",
+    "dataset_index": 4895,
+    "type": "source_coverage_gap",
+    "detail": "The source block confirms adverb and interjection uses but does not settle the dataset's additional noun senses.",
+    "batch": 1
+  },
+  {
+    "word": "still",
+    "dataset_index": 4243,
+    "type": "article_boundary",
+    "detail": "No standalone still heading was located in the local extraction; only standstill was found. The article cannot be adjudicated safely without a confirmed source block.",
+    "batch": 1
+  },
+  {
+    "word": "take",
+    "dataset_index": 4406,
+    "type": "source_coverage_gap",
+    "detail": "The source exposes a concise verb entry with a few constructions, not the full expanded article and phrase inventory in the dataset.",
+    "batch": 1
+  },
+  {
+    "word": "call",
+    "dataset_index": 600,
+    "type": "source_coverage_gap",
+    "detail": "The source confirms core noun/verb senses and a few constructions, but not every expanded sense, register and example in the dataset.",
+    "batch": 1
+  },
+  {
+    "dataset_index": 218,
+    "word": "any more",
+    "issue": "The local Muller extraction has no exact standalone 'any more' article, so its article-level correspondence cannot be verified from this file without inventing evidence. No change made.",
+    "batch": 2
+  },
+  {
+    "dataset_index": 4942,
+    "word": "world",
+    "issue": "The canonical record contains substantially expanded senses, examples, and a register label beyond the concise source hit at line 9266. The available source text does not independently justify removing or rewriting those fields.",
+    "batch": 2
+  },
+  {
+    "dataset_index": 1381,
+    "word": "down",
+    "issue": "The source hit at lines 2899-2901 is a compact homonym summary, while the canonical record contains many phrasal and constructional senses. No exact source block was available to safely adjudicate individual expanded senses or register labels.",
+    "batch": 2
+  },
+  {
+    "dataset_index": 2687,
+    "word": "man",
+    "issue": "The source article at lines 5512-5513 is materially shorter than the canonical article. The expanded register-scoped senses and examples were retained because the compact source does not prove a safe deletion or replacement.",
+    "batch": 2
+  },
+  {
+    "dataset_index": 2634,
+    "word": "long",
+    "issue": "The source confirms the core adjective/adverb/verb homonym structure at lines 5392-5398, but does not provide enough article text to validate every expanded phonetic, finance, cinematic, and phrase field.",
+    "batch": 2
+  },
+  {
+    "dataset_index": 2638,
+    "word": "look",
+    "issue": "The source hit at lines 5401-5405 confirms the core POS and several constructions, but does not independently support a safe field-by-field rewrite of the expanded canonical article or its register labels.",
+    "batch": 2
+  },
+  {
+    "dataset_index": 153,
+    "word": "all right",
+    "issue": "Only a Russian-index cross-reference at line 11914 was located; no standalone English article was found in the extraction.",
+    "batch": 2
+  },
+  {
+    "word": "used",
+    "dataset_index": 4737,
+    "issue": "The Muller hit is the used to construction, while the canonical standalone used record has a different adjective translation; separating or merging them requires explicit source-to-canonical mapping.",
+    "required_action": "Re-isolate the complete used/used to source article before editing.",
+    "batch": 3
+  },
+  {
+    "word": "every",
+    "dataset_index": 1606,
+    "issue": "No exact standalone every headword was found in the supplied extraction, so its three canonical sense boundaries could not be source-confirmed.",
+    "required_action": "Locate the standalone article in the source extraction or obtain a verified local extraction of the same Muller edition.",
+    "batch": 3
+  },
+  {
+    "word": "part",
+    "dataset_index": 3165,
+    "issue": "No exact standalone part headword was found; only the abbreviation legend and part-time were located.",
+    "required_action": "Locate the standalone article before assessing the large canonical inventory.",
+    "batch": 3
+  },
+  {
+    "word": "state",
+    "dataset_index": 4222,
+    "issue": "Muller separates state I and state II, while canonical data stores their senses together.",
+    "required_action": "Make an explicit homonym ownership/schema decision; do not silently split or delete meanings.",
+    "batch": 3
+  },
+  {
+    "word": "three",
+    "dataset_index": 4519,
+    "issue": "No exact standalone three headword was found in the supplied extraction.",
+    "required_action": "Locate the standalone article before changing numeral or noun senses.",
+    "batch": 3
+  },
+  {
+    "word": "form",
+    "dataset_index": 1855,
+    "issue": "No exact standalone form headword was found in the supplied extraction.",
+    "required_action": "Locate the standalone article before changing the extensive canonical inventory.",
+    "batch": 3
+  },
+  {
+    "word": "help",
+    "dataset_index": 2110,
+    "issue": "No exact standalone help headword was found in the supplied extraction.",
+    "required_action": "Locate the standalone article before changing constructions or phrase ownership.",
+    "batch": 3
+  },
+  {
+    "word": "high",
+    "dataset_index": 2126,
+    "issue": "The located high text is embedded in the spirit article's high spirits collocation, not a standalone high article.",
+    "required_action": "Locate the isolated high article before changing its 26 meanings or phrases.",
+    "batch": 3
+  },
+  {
+    "word": "come",
+    "dataset_index": 808,
+    "issue": "Only the compact core headword line was directly located; the large canonical sense and phrase inventory is not safely reconstructible from that hit alone.",
+    "required_action": "Re-isolate the complete come article before structural edits.",
+    "batch": 3
+  },
+  {
+    "word": "better",
+    "dataset_index": 456,
+    "issue": "The compact source hit confirms only the core adjective/adverb block, not the complete canonical noun/verb/phrase inventory.",
+    "required_action": "Re-isolate the complete better article before structural edits.",
+    "batch": 3
+  },
+  {
+    "word": "old",
+    "dataset_index": 3047,
+    "issue": "The compact source hit confirms the core adjective block but not the complete extended inventory or repeated old boy ownership.",
+    "required_action": "Re-isolate the complete old article before structural edits.",
+    "batch": 3
+  },
+  {
+    "word": "set",
+    "dataset_index": 3950,
+    "issue": "Muller orders set as verb then noun and has a compact four-sense noun inventory, while the canonical article has 16 meanings, nine phrases, and multiple adjective/verb constructions.",
+    "required_action": "Re-isolate the complete article and make an explicit source-to-canonical mapping before any structural reorder, merge, or deletion.",
+    "batch": 4
+  },
+  {
+    "word": "since",
+    "dataset_index": 4040,
+    "issue": "The source numbers since as preposition, conjunction, and adverb, while the canonical article splits and reorders these uses.",
+    "required_action": "Confirm whether the project intentionally orders learner senses independently of Muller; otherwise map each canonical meaning to a source block before structural edits.",
+    "batch": 4
+  },
+  {
+    "word": "own",
+    "dataset_index": 3130,
+    "issue": "Muller separates own verb and adjective blocks, but the canonical record expands and reorders the adjective meanings before the verb meanings.",
+    "required_action": "Resolve the POS and meaning ownership mapping against the full source article before reordering or deleting meanings.",
+    "batch": 4
+  },
+  {
+    "word": "during",
+    "dataset_index": 1418,
+    "issue": "Muller labels during as adv although the canonical preposition is standard modern usage.",
+    "required_action": "Verify whether the source label is an OCR/editorial error; do not change the canonical POS without independent evidence.",
+    "batch": 4
+  },
+  {
+    "word": "game",
+    "dataset_index": 1937,
+    "issue": "Muller separates game I (play) and game II (quarry), while canonical data combines both homonyms and adds adjective senses.",
+    "required_action": "Make an explicit homonym ownership/schema decision before splitting or deleting any meanings.",
+    "batch": 4
+  },
+  {
+    "word": "give",
+    "dataset_index": 1975,
+    "issue": "The compact source confirms only the core verb and two phrasal uses, not the complete 22-meaning, 14-phrase canonical inventory.",
+    "required_action": "Re-isolate the full article before structural changes to sense boundaries, examples, or phrases.",
+    "batch": 4
+  },
+  {
+    "word": "house",
+    "dataset_index": 2176,
+    "issue": "Batch 004 contains two house records at the same frequency rank, but the canonical dataset has one merged record. The source itself combines house noun and verb under house 1.",
+    "required_action": "Resolve the duplicate batch identity and canonical homonym policy before changing ownership or creating another record.",
+    "batch": 4
+  },
+  {
+    "word": "school",
+    "dataset_index": 3884,
+    "issue": "The source gives only school n школа, while the canonical article contains multiple noun senses and three verb senses.",
+    "required_action": "Re-isolate the complete source article or document the project's policy for expanded learner senses before structural edits.",
+    "batch": 4
+  },
+  {
+    "word": "next",
+    "dataset_index": 2948,
+    "issue": "Muller supports adjective, adverb, and preposition, but the canonical noun meaning mixes noun and adjective examples and has no direct source support in the located block.",
+    "required_action": "Verify the noun sense and example ownership against the full source article before changing POS or examples.",
+    "batch": 4
+  },
+  {
+    "word": "case",
+    "dataset_index": 640,
+    "issue": "Muller separates case I (container) and case II (situation, legal case, grammar), while canonical data stores all inventories together.",
+    "required_action": "Make an explicit homonym ownership/schema decision; do not silently split or delete meanings.",
+    "batch": 4
+  },
+  {
+    "word": "without",
+    "dataset_index": 4926,
+    "issue": "The located Muller headword supports only the core preposition, while canonical data contains additional adverb, noun, and conjunction senses including historical material.",
+    "required_action": "Re-isolate the complete article and verify each additional POS and register before any removal.",
+    "batch": 4
+  },
+  {
+    "dataset_index": 4867,
+    "word": "well-being",
+    "issue": "No standalone Muller article in the supplied local extraction; source-backed review cannot proceed beyond confirming absence.",
+    "required_action": "Use another explicitly approved local/source edition or leave unchanged.",
+    "batch": 5
+  },
+  {
+    "dataset_index": 2637,
+    "word": "long-time",
+    "issue": "No standalone long-time article in Muller; the extraction contains long time only as part of an index-style Russian line.",
+    "required_action": "Do not alter the adjective without an explicit source article.",
+    "batch": 5
+  },
+  {
+    "dataset_index": 1873,
+    "word": "found",
+    "issue": "Muller separates found I (past/participle of find) and found II (verb основывать), while the canonical record also carries additional homonym and adjective material. Destination/ownership of the extra material is not established by this source.",
+    "required_action": "Perform a separate article-boundary and homonym ownership review before any removal or split.",
+    "batch": 5
+  },
+  {
+    "dataset_index": 3903,
+    "word": "second",
+    "issue": "Muller confirms the core adjective/verb and noun homonym but does not source-resolve the full 23-meaning canonical inventory, including floor, education, and register-specific senses.",
+    "required_action": "Keep current data pending a full article-boundary/source mapping review.",
+    "batch": 5
+  },
+  {
+    "dataset_index": 118,
+    "word": "against",
+    "issue": "Muller provides only the compact gloss «против», so the seven canonical construction meanings cannot be individually accepted or rejected from this article alone.",
+    "required_action": "Do not collapse meanings without a source mapping for each construction.",
+    "batch": 5
+  },
+  {
+    "dataset_index": 4009,
+    "word": "show",
+    "issue": "Muller is a compact entry and does not expose enough detail to validate or reject the full canonical meaning/phrase inventory.",
+    "required_action": "Leave current article intact unless a complete source block is available.",
+    "batch": 5
+  }
+]
