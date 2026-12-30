@@ -1,8 +1,8 @@
 import { denyUnauthorizedApi } from '@/shared/lib/owner-access';
 import { NextResponse } from 'next/server';
 import { prisma } from '@/shared/lib/prisma';
-import { getTodayStr } from '@/shared/lib/dateUtils';
 import { ReviewRating } from '@/entities/english/model/types';
+import { isMasteredByReviewCriteria } from '@/entities/english/lib/masteryCriteria';
 import { addDays, format } from 'date-fns';
 
 export const dynamic = 'force-dynamic';
@@ -44,6 +44,19 @@ export async function POST(req: Request) {
       });
     } catch (dbErr) {
       console.warn('Prisma findUnique EnglishWordProgress error:', dbErr);
+    }
+
+    let recentRatings: string[] = [];
+    try {
+      const recentLogs = await prisma.englishWordReviewLog.findMany({
+        where: { wordId },
+        orderBy: { createdAt: 'desc' },
+        take: 2,
+        select: { rating: true },
+      });
+      recentRatings = recentLogs.map((log) => log.rating);
+    } catch (dbErr) {
+      console.warn('Prisma findMany EnglishWordReviewLog error:', dbErr);
     }
 
     let intervalDays = progress?.intervalDays ?? 1;
@@ -97,7 +110,8 @@ export async function POST(req: Request) {
       }
 
       repetitions += 1;
-      if (repetitions >= 5 || intervalDays >= 21) {
+      const ratingsIncludingCurrent = [rating, ...recentRatings];
+      if (isMasteredByReviewCriteria(repetitions, intervalDays, ratingsIncludingCurrent)) {
         status = 'MASTERED';
       } else {
         status = 'REVIEW';
